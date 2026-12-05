@@ -1,0 +1,2 @@
+set,id,key,corrected,reason
+OE_TO_physics_en_COMP,847,1.6e-8 (error 1e-9),1.60e-6 T·m,"∫B dr = μ0I/4π + (μ0I/2π)ln(b/a) + μ0I/(2π(c²−b²))[c² ln(c/b) − (c²−b²)/2] = 5.00e-7 + 9.16e-7 + 1.87e-7 for a = 2 cm, b = 5 cm, c = 7 cm, I = 5 A; also by numerical integration. The solution's own B(r) gives the same."

@@ -1,0 +1,15 @@
+set,id,final_answer,recomputed / verdict
+OE_TO_physics_en_COMP,844,5,correct (1/2 + 2/3 with five resistors)
+OE_TO_physics_en_COMP,847,1.6e-8,WRONG: 1.60e-6
+OE_TO_physics_en_COMP,851,3.25,correct (1/4 + 1 + 1 + 1)
+OE_TO_physics_en_COMP,853,13.1 m/s,correct (sqrt(4 + 2·0.8·9.8·10.76) = 13.1)
+OE_TO_physics_en_COMP,856,2.055,correct (5 ln5/2π + 6 ln1.5/π)
+OE_TO_physics_en_COMP,860,11.5°,correct (numerical root 11.55°)
+OE_TO_physics_en_COMP,863,1306 keV,correct (511²/200)
+OE_TO_physics_en_COMP,865,7564 m/s,correct (7566 within tolerance)
+OE_TO_physics_en_COMP,868,0.647 mm,"correct (Cantor-slit product, first side maximum 0.6468 mm)"
+OE_TO_physics_en_COMP,871,2.564e8 m/s,not recomputed
+OE_TO_physics_en_COMP,885,18.44 kN,"correct (|(15527, 9948)| N)"
+OE_TO_physics_en_COMP,893,18.71,value correct; unit field wrong
+OE_TO_physics_en_COMP,1006,3.7e-4,consistent (neutron-star data in context)
+OE_TO_physics_en_COMP,1367,-56 MeV,not recomputed
