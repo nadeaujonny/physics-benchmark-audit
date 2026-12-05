@@ -1,0 +1,14 @@
+problem,sub_question,answer
+cal_problem_00032,1,"最大平衡位置：x=3\mathrm{m}, 7\mathrm{m}"
+cal_problem_00032,2,"最小平衡位置：x=1\mathrm{m}, 5\mathrm{m}, 9\mathrm{m}"
+cal_problem_00037,3,"$v_{1}=\frac{1}{5}\sqrt{30g H}, x_{1}=\frac{26}{15}H 或者 v_{2}=\frac{1}{15}\sqrt{30g H}, x_{2}=\frac{14}{15}H$"
+cal_problem_00048,1,$v_{CD}=5(1-k)\mathrm{m/s}$ 方向向右
+cal_problem_00048,2,"$v_{AB}=\frac{10-20k}{3}\mathrm{m/s}$, 方向向右"
+cal_problem_00073,2,$x=2\sqrt{2\mu L y-{y}^{2}}$ （其中， $\mu L\leq y \leq 2\mu L$ ）
+cal_problem_00088,4,"$E_p = 2 \times 10^{-3}(10h + 3)J$, 其中 0.05 m ≤ h ≤ 0.2 m"
+cal_problem_00095,2,B先停止
+cal_problem_00103,2,油滴 $a$ 带负电，油滴 $b$ 带正电
+cal_problem_00116,1,"F=\frac{B^{2}L^{2}v_{0}}{2R}, 方向水平向左"
+cal_problem_00138,2,"E = vB, 方向垂直导体板向下"
+cal_problem_00139,3,$\frac{3}{5}n mv_{0}$，方向沿z轴负方向
+cal_problem_00147,3,B_{2}=\frac{6m\v_{0}}{5q d} \quad \text{或} \quad B_{3}=\frac{2m\v_{0}}{q d}`

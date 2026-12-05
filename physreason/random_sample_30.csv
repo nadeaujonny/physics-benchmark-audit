@@ -1,0 +1,31 @@
+draw,problem,verdict
+0,cal_problem_00037,not judged (long derivation)
+1,cal_problem_01197,keys 1-2 correct (3.2 m; T = 34/15 s); sub2 key omits L2 = 4/3 m; sub3 key malformed
+2,cal_problem_00066,not judged (data truncated in review)
+3,cal_problem_00051,correct
+4,cal_problem_01158,correct
+5,cal_problem_01306,correct
+6,comp_problem_50,not judged
+7,cal_problem_00544,correct
+8,cal_problem_00309,correct
+9,cal_problem_01543,correct
+10,comp_problem_14,not judged
+11,cal_problem_00228,correct
+12,cal_problem_00769,correct
+13,cal_problem_00405,not judged
+14,cal_problem_01619,not judged
+15,cal_problem_00077,correct
+16,cal_problem_01178,not judged
+17,cal_problem_01287,correct
+18,cal_problem_01153,not judged
+19,cal_problem_01228,correct
+20,cal_problem_00983,not judged
+21,cal_problem_00672,correct
+22,cal_problem_01003,not judged
+23,cal_problem_00286,not judged
+24,cal_problem_00127,sub1-2 correct; sub3-4 not judged
+25,cal_problem_00556,"sub1 key is ""You are a good translator.""; sub2 correct"
+26,cal_problem_00829,not judged
+27,cal_problem_00961,correct
+28,cal_problem_01548,correct
+29,comp_problem_66,correct

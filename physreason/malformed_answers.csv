@@ -1,0 +1,24 @@
+problem,sub_question,issue,answer
+cal_problem_00022,3,unbalanced braces,$\frac{m_{A}}{{m_{B}}=2$ or $\frac{m_{A}}{m_{B}}=5$
+cal_problem_00107,2,unbalanced braces,"$I=\{\begin{array}{c l}{0, \quad 0 \leq t \leq \frac{\pi}{3\omega}} {-\frac{6\omega B_{0}S}{\pi R} \quad \frac{\pi}{3\omega}< t \leq \frac{2\pi}{3\omega}}\end{array}$"
+cal_problem_00981,2,unbalanced braces,$\frac{B^{2}L^{2}d}{8R}(2v_{1}-\frac{B^{2}L^{2}d}}{2mR})$
+cal_problem_01197,3,unbalanced braces,$s\frac{20}{3}}\mathrm{m}$
+comp_problem_17,4,unbalanced braces,$\lambda_{\text{dB}}=\frac{h}{\sqrt{3 m k_{B T}}$
+comp_problem_59,5,unbalanced braces,$L = \frac{\pi (D_o^2 - D_i^2)}{4 d_o}}  = 33 m$
+cal_problem_00102,2,\v used for v or nu (renders as an accent),\frac{3m\v_{0}}{32e B}
+cal_problem_00127,1,\v used for v or nu (renders as an accent),E_{km}=h\v-W_{0}
+cal_problem_00127,4,\v used for v or nu (renders as an accent),"E_{max}=B_{1}\sqrt{\frac{2(h\v+e U-W_{0})}{m}}, B_{2}=\frac{2\sqrt{2m(h\v-W_{0})}}{e a}"
+cal_problem_00147,1,\v used for v or nu (renders as an accent),B=\frac{2m\v_{0}}{q d}
+cal_problem_00147,2,\v used for v or nu (renders as an accent),t=\frac{(11\pi+3\sqrt{3})d}{3\v_{0}}
+cal_problem_00147,3,\v used for v or nu (renders as an accent),B_{2}=\frac{6m\v_{0}}{5q d} \quad \text{或} \quad B_{3}=\frac{2m\v_{0}}{q d}`
+cal_problem_00757,1,\v used for v or nu (renders as an accent),$v = \frac{1}{4}\v_{0}$
+cal_problem_00757,2,\v used for v or nu (renders as an accent),$x = \frac{1}{4}\v_{0}\sqrt{\frac{2h}{g}}$
+cal_problem_00757,3,\v used for v or nu (renders as an accent),$\Delta E = \frac{5m\v_{0}^{2}}{16}$
+cal_problem_00758,1,\v used for v or nu (renders as an accent),$\frac{M-m}{M+m}\v_{0}$
+cal_problem_00758,2,\v used for v or nu (renders as an accent),$\frac{2{M\v_{0}}^{2}}{\mu(M+m)g}$
+cal_problem_00758,3,\v used for v or nu (renders as an accent),$\frac{(M+m){\v_{0}}^{2}}{2\mu m g}$
+cal_problem_00939,2,\v used for v or nu (renders as an accent),$(1-\frac{1}{\lambda})\frac{2m\v_{0}}{B_{0}q}$
+cal_problem_01562,1,\v used for v or nu (renders as an accent),$m\frac{\v_{0}^{2}}{r} + m g - \frac{k Q q}{r^{2}}$
+cal_problem_00101,4,stray backtick,$(1+\sqrt{3})v_{1}$`
+cal_problem_00132,2,stray backtick,P=3.1 \times 10^{4}W`
+cal_problem_00147,3,stray backtick,B_{2}=\frac{6m\v_{0}}{5q d} \quad \text{或} \quad B_{3}=\frac{2m\v_{0}}{q d}`

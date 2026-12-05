@@ -1,0 +1,13 @@
+problem,step,as written,note (key is unaffected)
+cal_problem_00270,sub2 step_6,T = sqrt(4 + 2 sqrt5) s ≈ 8.8 s,T = 4 + 2 sqrt6 ≈ 8.8 s (root of T^2 - 8T - 8 = 0)
+cal_problem_00566,sub1 step_1-2,R1 = 1/2 = 1 m; (R2 - 1)^2 + 1^2 = R2^2 gives R2 = 5,R1 = l2/2 = 1 m; (R2 - l2)^2 + l1^2 = R2^2 gives R2 = 5
+cal_problem_00610,sub3 step_4,t' = x'/v = 22/22 = 2 s,for uniform deceleration to rest t = 2x/v = 2 s
+cal_problem_00827,sub2 step_4,n = 12.9/1.12 = 10 3/4,T = 1.2 s: 12.9/1.2 = 10.75
+cal_problem_00947,sub1 step_1,220 sqrt2 / sqrt2 V = 200 V,the graph peak is 200 sqrt2 V
+cal_problem_01159,sub2 steps 11-12,x0 = 5^2/(2×0.5) = 18 m; x3 = 6×(10-6-1) = 25 m,the two values are swapped (25 m and 18 m)
+cal_problem_01187,sub2 step_5,x1 = (v1/2) t1 = 14/2 m = 49 m,should use t2 = 7 s: 7 × 7 = 49 m
+cal_problem_01271,sub3 steps 19-24,block decelerates to rest; board displacement 0.125 + 0.5 = 0.20 m,"after the common speed (0.4 m/s at t = 0.4 s) block and board move together with a = -2/3 m/s^2 for 0.12 m; 0.08 + 0.12 = 0.20 m, so the key is right but steps 19-24 are not"
+cal_problem_01293,sub1 step_2,v1 = sqrt(2 × 16) = 8 m/s,sqrt(2 × 2 × 16) = 8
+cal_problem_01469,sub1 step_3,v = 50 m / 5 s = 5 m/s,the total time is 10 s
+cal_problem_00386,sub1 step_3,sin45/sin30 = sqrt2/(1/2) = sqrt2,(sqrt2/2)/(1/2) = sqrt2
+"cal_problem_01406, cal_problem_01579",sub1,L = h/tan30 = sqrt3/(sqrt3/3) cm = 10 sqrt3 cm,numerator should be h = 10 cm

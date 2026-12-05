@@ -1,0 +1,4 @@
+problem,sub_question,key,corrected,reason
+cal_problem_00535,4,1.22W,1.32 W,Output power = input 1.44 W minus heat 0.12 W = 1.32 W; the solution writes 1.44 - 0.12 = 1.22.
+cal_problem_00740,2,0.625 Ω,0.5 Ω,"With the stated 11 kW motor and ΔP = 200 W (the key of sub-question 1), P1 = 11,200 W and I1 = P1/U1 = 11,200/280 = 40 A, so r = (300 - 280)/40 = 0.5 Ω. The solution switches to 8,800 W + 160 W = 8,960 W and I1 = 32 A, which matches neither the problem nor its own sub-question 1."
+cal_problem_00740,3,64J,240 J,"W = E I1 T = 300 V × 40 A × 0.02 s = 240 J. The solution writes 300 × 32 × 0.02 = 64 J, which is also wrong on its own terms (= 192 J)."

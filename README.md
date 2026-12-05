@@ -1,13 +1,14 @@
 # Physics benchmark answer-key audit
 
-Corrections for three public physics benchmarks used to evaluate language models:
-**42 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+Corrections for four public physics benchmarks used to evaluate language models:
+**45 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
 
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
 | [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 23 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
 | [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 16 unusable questions or keys | 5 of 40 (12.5%, 95% CI 4–27%) |
 | [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 5 | 1 known error explained | not sampled |
+| [PhysReason](https://github.com/zhang-xinyu-1204/PhysReason) (Zhang et al. 2025), 1,200 problems | 3 (in 2 problems) | 16 answers are leftovers of the translation prompt ("You are a good translator."), 13 answers still in Chinese, 1 incomplete key, ~12 slips in worked solutions that do not reach the key | 0 of 18 judged |
 
 Each `confirmed_key_errors.csv` gives the problem id, the published key, the corrected value, and a one-line derivation.
 
@@ -29,10 +30,11 @@ The automated checks produce leads, most of them false alarms; the CSVs here lis
 ugphysics/  confirmed_key_errors.csv  reused_solution_problems.csv  missing_figure_problems.csv  other_issues.csv  random_sample_48.csv
 physics/    confirmed_key_errors.csv  other_issues.csv  random_sample_40.csv
 prism/      confirmed_key_errors.csv  other_issues.csv  cross_benchmark_pairs.csv
-code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  prism_crosscheck.py
+physreason/ confirmed_key_errors.csv  translation_artifacts.csv  untranslated_answers.csv  other_issues.csv  explanation_slips.csv  malformed_answers.csv  random_sample_30.csv
+code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  prism_crosscheck.py  ug_physics_crosscheck.py  physreason_check.py
 ```
 
-Ids: UGPhysics `index` field of the English `.jsonl` files; PHYSICS `id` in `data/test.jsonl`; PRISM-Physics `file:id` (e.g. `05_cleaned_dag:1125`). The benchmark data themselves are not redistributed here; download them from the links above. Running the code needs Python 3 with sympy (and antlr4-python3-runtime 4.11), numpy and scikit-learn.
+Ids: UGPhysics `index` field of the English `.jsonl` files; PHYSICS `id` in `data/test.jsonl`; PRISM-Physics `file:id` (e.g. `05_cleaned_dag:1125`); PhysReason the problem folder name in `PhysReason-full.zip` (e.g. `cal_problem_00535`). The benchmark data themselves are not redistributed here; download them from the links above. Running the code needs Python 3 with sympy (and antlr4-python3-runtime 4.11), numpy and scikit-learn.
 
 ## Related work
 
