@@ -31,3 +31,7 @@ What was checked and found clean: no problem has a missing or empty key in all t
 ## Reproduce
 
 `python code/ugmathbench_check.py <folder with the 16 subject .json files> <out folder>` regenerates the four CSVs. The data are on Hugging Face at [UGMathBench/ugmathbench](https://huggingface.co/datasets/UGMathBench/ugmathbench). Every flagged problem was read by hand.
+
+## Status
+
+Reported 2026-12-05 as [UGMathBench #1](https://github.com/YangLabHKUST/UGMathBench/issues/1).
