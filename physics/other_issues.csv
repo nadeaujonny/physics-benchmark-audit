@@ -17,3 +17,4 @@ id,note
 5080,"Question says 'liquid ammonia' (Chinese original 液氨); the solution uses 77 K and calls it liquid hydrogen. 77 K is liquid nitrogen; the key 3.34e-3 m^2/s is right for 77 K but not for liquid ammonia (~240 K, D about 1.0e-2 m^2/s)."
 5179,Question names 'argon and nitrogen' but gives m = 4 with subscript He: the gas is helium (Chinese original has 氮 for 氦). The key 2.83 is right for argon/helium.
 5789,Same nitrogen/helium mix-up as 5179; the key 0.112 is right for argon/helium.
+417,"English question starts with ""The translation you need is:"" (leftover of the translation step)."

@@ -6,7 +6,7 @@ Corrections for four public physics benchmarks used to evaluate language models:
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
 | [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 23 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
-| [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 16 unusable questions or keys | 5 of 40 (12.5%, 95% CI 4–27%) |
+| [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 17 unusable questions or keys; 22 English answers still in Chinese | 5 of 40 (12.5%, 95% CI 4–27%) |
 | [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 5 | 1 known error explained | not sampled |
 | [PhysReason](https://github.com/zhang-xinyu-1204/PhysReason) (Zhang et al. 2025), 1,200 problems | 3 (in 2 problems) | 16 answers are leftovers of the translation prompt ("You are a good translator."), 13 answers still in Chinese, 1 incomplete key, ~12 slips in worked solutions that do not reach the key | 0 of 18 judged |
 
@@ -28,7 +28,7 @@ The automated checks produce leads, most of them false alarms; the CSVs here lis
 
 ```
 ugphysics/  confirmed_key_errors.csv  reused_solution_problems.csv  missing_figure_problems.csv  other_issues.csv  random_sample_48.csv
-physics/    confirmed_key_errors.csv  other_issues.csv  random_sample_40.csv
+physics/    confirmed_key_errors.csv  other_issues.csv  untranslated_answers.csv  random_sample_40.csv
 prism/      confirmed_key_errors.csv  other_issues.csv  cross_benchmark_pairs.csv
 physreason/ confirmed_key_errors.csv  translation_artifacts.csv  untranslated_answers.csv  other_issues.csv  explanation_slips.csv  malformed_answers.csv  random_sample_30.csv
 code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  prism_crosscheck.py  ug_physics_crosscheck.py  physreason_check.py
