@@ -10,3 +10,5 @@ index,subject,note
 1172,Atomic Physics,"cross-check: PRISM-Physics 04:1009 has the coupling squared, matching our correction"
 3408,Classical/Thermo,"PRISM-Physics 05:1125 (same source problem, Gaussian units) has the same factor-2 error: phi^2/(4 pi r^2) instead of phi^2/(8 pi r^2)"
 5487,Thermodynamics,"Same source problem as PHYSICS 4705, same key 8.2 K. The question gives no absorption bandwidth or emission model; the solution uses delta-lambda = 0.05 um and refers to a 'previous question' that is not in the benchmark. We could not reproduce 8.2 K: with that bandwidth and blackbody emission at all wavelengths we get about 31 K; with emission only in the same band, about 247 K."
+158,Classical Electromagnetism,Asks for the current through the capacitor but gives no plate area; the key is the current density sigma1 sigma2 V/(d1 sigma2 + d2 sigma1) (A/m^2).
+5343,Wave Optics,"Key is the bare symbol ""S"" (the sphere's cross-section area from the solution), not a pressure or force in terms of the intensity."
