@@ -1,12 +1,12 @@
 # Physics benchmark answer-key audit
 
 Corrections for five public physics benchmarks used to evaluate language models:
-**70 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+**71 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
 
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
 | [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 45 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
-| [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 17 unusable questions or keys; 22 English answers still in Chinese | 5 of 40 (12.5%, 95% CI 4–27%) |
+| [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 15 | 17 unusable questions or keys; 22 English answers still in Chinese | 5 of 40 (12.5%, 95% CI 4–27%) |
 | [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 7 | 1 known error explained | not sampled |
 | [PhysReason](https://github.com/zhang-xinyu-1204/PhysReason) (Zhang et al. 2025), 1,200 problems | 3 (in 2 problems) | 16 answers are leftovers of the translation prompt ("You are a good translator."), 13 answers still in Chinese, 1 incomplete key, ~12 slips in worked solutions that do not reach the key | 0 of 18 judged |
 | [OlympiadBench](https://github.com/OpenBMB/OlympiadBench) (He et al. 2024), English text-only open-ended physics, 236 problems | 1 | 1 wrong unit field; the 14 answers not found in their own solutions were recomputed and the rest agree | not sampled |
