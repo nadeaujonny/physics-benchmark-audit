@@ -1,7 +1,7 @@
 # Physics benchmark answer-key audit
 
 Corrections for five public physics benchmarks used to evaluate language models:
-**71 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+**72 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
 
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Corrections for five public physics benchmarks used to evaluate language models:
 | [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 15 | 17 unusable questions or keys; 22 English answers still in Chinese | 5 of 40 (12.5%, 95% CI 4–27%) |
 | [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 7 | 1 known error explained | not sampled |
 | [PhysReason](https://github.com/zhang-xinyu-1204/PhysReason) (Zhang et al. 2025), 1,200 problems | 3 (in 2 problems) | 16 answers are leftovers of the translation prompt ("You are a good translator."), 13 answers still in Chinese, 1 incomplete key, ~12 slips in worked solutions that do not reach the key | 0 of 18 judged |
-| [OlympiadBench](https://github.com/OpenBMB/OlympiadBench) (He et al. 2024), English text-only open-ended physics, 236 problems | 1 | 1 wrong unit field; the 14 answers not found in their own solutions were recomputed and the rest agree | not sampled |
+| [OlympiadBench](https://github.com/OpenBMB/OlympiadBench) (He et al. 2024), English open-ended physics, 236 text-only + 456 with images | 2 | 1 wrong unit field; the 14 answers not found in their own solutions were recomputed and the rest agree | not sampled |
 
 **Math (added 2026-12-05):** [UGMathBench](https://github.com/YangLabHKUST/UGMathBench) (Xu et al., ICLR 2025), the same group's math benchmark with 5,061 problems. Its keys hold up: 20 of 20 in a random sample were correct. The WeBWorK-to-text conversion, however, left 42 problems that its rule-based grader cannot mark correct. In 24, an answer blank was replaced by stray text or raw markup; 2 are code with no question; in 5, a multiple-choice answer was dropped from the key; in 11, the multiple-choice key is not among the listed options. See [`ugmathbench/`](ugmathbench/).
 
