@@ -15,6 +15,8 @@ Corrections for five public physics benchmarks used to evaluate language models:
 
 OlympiadBench math, text-only (674 English competition and 1,240 Chinese gaokao problems), passed the same screens almost cleanly. Every numeric key matches its own official solution, and 19 of 20 sampled keys re-solved correctly. The sample's 20th problem (2862) refers to a part (a) that the dataset doesn't include. Overall: 1 key wrong as written (zh 4659, `2^n +1 - 2` for 2^{n+1}−2), 2 questions that depend on a missing part (a) (1645, 2862), and 4 malformed keys. See `olympiadbench/math_findings.csv`.
 
+UGPhysics' Chinese split uses the same `index` values. All 45 wrong English keys appear identically in the Chinese files, and so do the reused-solution groups, so every correction applies to both languages (checked 2026-12-05).
+
 Each `confirmed_key_errors.csv` gives the problem id, the published key, the corrected value, and a one-line derivation.
 
 ## How the errors were found
