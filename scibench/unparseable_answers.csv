@@ -1,0 +1,5 @@
+set,problemid,answer_number,problem,reason
+diff,page 61-10,"89,034.79",max loan,"Comma in the number. eval code calls float(answer) with no comma removal, so the problem can never be scored correct."
+diff,page61-10,"102,965.21",total interest,"Same: comma in answer_number."
+diff,page144-21,−2,,"Unicode minus sign (U+2212); float() fails, so the problem is always scored wrong."
+diff,Page 40 28,−1.642876,,"Same: Unicode minus sign."
