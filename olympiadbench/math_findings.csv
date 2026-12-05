@@ -1,0 +1,8 @@
+file,id,issue,published_key,note
+OE_TO_maths_zh_CEE,4659,key wrong as written,{b_n = 2^n}，{S_n = 2^n +1 - 2},"With b_n=2^n, S_n = 2(2^n-1) = 2^{n+1}-2. The key (and the end of the solution) reads 2^n+1-2 = 2^n-1: lost braces on the exponent. A correct 2^{n+1}-2 is graded wrong."
+OE_TO_maths_en_COMP,1645,question incomplete,0,"Asks for a_2015*a_2016 ""for a cubic sequence satisfying the condition in part (a)"", but part (a) and its condition are not in the question or the context field."
+OE_TO_maths_en_COMP,2862,question incomplete,"41352,42351,51342","""Find another 5-label with the same 3-signature as in part (a)"": the 5-label from part (a) is not given, so the answer cannot be derived."
+OE_TO_maths_en_COMP,2045,malformed key,"t(0,4]","Stray ""t"": should be the interval (0,4]."
+OE_TO_maths_zh_CEE,4770,malformed key,(x-1)^2+y^2=1，\rho \\sin (\left(\theta +\frac{\pi }{4}\right)=\frac{1}{2},"Unbalanced parenthesis and a stray ""\\""; the intended second answer is rho*sin(theta+pi/4) = 1/2 (correct)."
+OE_TO_maths_zh_CEE,5975,malformed key,"(-\infin, +\infin), ...","""\infin"" is not LaTeX and does not parse; should be (-\infty,+\infty)."
+OE_TO_maths_zh_CEE,4107,malformed key,"\begin{matrix} b=-2,\\ c=-3 \end{matrix}","Key is a LaTeX matrix environment rather than the two values b=-2, c=-3 (values correct)."

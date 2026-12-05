@@ -13,6 +13,8 @@ Corrections for five public physics benchmarks used to evaluate language models:
 
 **Math (added 2026-12-05):** [UGMathBench](https://github.com/YangLabHKUST/UGMathBench) (Xu et al., ICLR 2025), the same group's math benchmark with 5,061 problems. Its keys hold up: 20 of 20 in a random sample were correct. The WeBWorK-to-text conversion, however, left 42 problems that its rule-based grader cannot mark correct. In 24, an answer blank was replaced by stray text or raw markup; 2 are code with no question; in 5, a multiple-choice answer was dropped from the key; in 11, the multiple-choice key is not among the listed options. See [`ugmathbench/`](ugmathbench/).
 
+OlympiadBench math, text-only (674 English competition and 1,240 Chinese gaokao problems), passed the same screens almost cleanly. Every numeric key matches its own official solution, and 19 of 20 sampled keys re-solved correctly. The sample's 20th problem (2862) refers to a part (a) that the dataset doesn't include. Overall: 1 key wrong as written (zh 4659, `2^n +1 - 2` for 2^{n+1}−2), 2 questions that depend on a missing part (a) (1645, 2862), and 4 malformed keys. See `olympiadbench/math_findings.csv`.
+
 Each `confirmed_key_errors.csv` gives the problem id, the published key, the corrected value, and a one-line derivation.
 
 ## How the errors were found
@@ -33,10 +35,10 @@ The automated checks produce leads, most of them false alarms; the CSVs here lis
 ugphysics/  confirmed_key_errors.csv  reused_solution_problems.csv  missing_figure_problems.csv  other_issues.csv  random_sample_48.csv
 physics/    confirmed_key_errors.csv  other_issues.csv  untranslated_answers.csv  random_sample_40.csv
 prism/      confirmed_key_errors.csv  other_issues.csv  cross_benchmark_pairs.csv
-olympiadbench/ confirmed_key_errors.csv  other_issues.csv  checked_problems.csv
+olympiadbench/ confirmed_key_errors.csv  other_issues.csv  checked_problems.csv  math_findings.csv  math_random_sample_20.csv
 physreason/ confirmed_key_errors.csv  translation_artifacts.csv  untranslated_answers.csv  other_issues.csv  explanation_slips.csv  malformed_answers.csv  random_sample_30.csv
 ugmathbench/ README.md  missing_blanks.csv  code_only.csv  dropped_mc_answer.csv  mc_key_not_option.csv  random_sample_20.csv
-code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  prism_crosscheck.py  ug_physics_crosscheck.py  physreason_check.py  olympiadbench_check.py  ugmathbench_check.py
+code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  prism_crosscheck.py  ug_physics_crosscheck.py  physreason_check.py  olympiadbench_check.py  olympiadbench_math_check.py  ugmathbench_check.py
 ```
 
 Ids: UGPhysics `index` field of the English `.jsonl` files; PHYSICS `id` in `data/test.jsonl`; PRISM-Physics `file:id` (e.g. `05_cleaned_dag:1125`); PhysReason the problem folder name in `PhysReason-full.zip` (e.g. `cal_problem_00535`). The benchmark data themselves are not redistributed here; download them from the links above. Running the code needs Python 3 with sympy (and antlr4-python3-runtime 4.11), numpy and scikit-learn.

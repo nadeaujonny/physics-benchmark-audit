@@ -1,0 +1,21 @@
+id,key,check,agrees
+1747,9/32*sqrt2,IMO 2006 Problem 3 (known result),yes
+2891,"(2+sqrt2, 1+sqrt2)",solved numerically in coordinates,yes
+1838,1/2,known IMO Shortlist result; matches the official solution in the dataset,yes
+1807,"-2,0,2","known IMO Shortlist result; matches the official solution in the dataset",yes
+2852,12,count = 2^(k-1)+1 special tuples; k=12 gives 2049,yes
+2948,222/13,"coordinates: A(0,0) B(5,12) D(30,0); AF=13/6, AC=sqrt(1369)=37",yes
+2525,631,brute force over 2^10 strings,yes
+2343,26,g(g-1)=650,yes
+3041,-32/9,"f=a(x-2)(x-r): vertex (5,2), a=-2/9, r=8",yes
+3100,1,sin^2 x + cos^2 x,yes
+2266,1,4r-4 = 4r^2-4r,yes
+2664,96,brute force over squares avoiding the centre,yes
+2426,600/7,0.3v = v-60,yes
+3097,9.5,"bases 7 and 10, leg 2.5",yes
+1847,1,known IMO Shortlist result; matches the official solution in the dataset,yes
+2862,"41352,42351,51342",question refers to a missing part (a),cannot check
+2922,24,2*4*1*3,yes
+2850,23,brute force over divisors of lcm(1..30),yes
+2901,19,9+25-15,yes
+2771,"sqrt2-1, (3-sqrt2)/7",solved numerically: alpha=45 deg and 135 deg both satisfy,yes
