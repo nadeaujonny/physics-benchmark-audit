@@ -1,0 +1,13 @@
+id,note
+2893,"Question text contains no data or question (it reads like the start of a solution); the needed bulb volume, temperature change and capillary radius are missing."
+7871,"Question is part (b) of a multi-part problem; the flow rate, column diameter and water content it needs are not in the question."
+6000,"Ratio 4.08/2683 = 1.5e-3; to one significant figure that is 2e-3, while the key says 1e-3 (it used the rounded 3e3 m/s). Borderline."
+3590,key is not an answer (Modern Physics): Key restates the decay; the answer (strong interaction) is only in the solution.
+1533,"key is not an answer (Thermodynamics): Key is the list of symbols M, rho, p_i, rho_i; question gives no composition or conditions."
+6337,incomplete question (Modern Physics): F2 and F3 are never defined in the question.
+5007,incomplete question (Thermodynamics): Refers to 'a similar relationship' and to part (1); gamma not given.
+7508,"answer in question; partial key (Mechanics): Question text ends with 'Answer i=2, j=2, k=5, l=7, m=1'; key covers 3 of 5 parts."
+2905,question text is the worked solution; there is no question
+2446,question calls x both the coordinate and a positive constant in F = k/x^2 exp(-t/x); key copies it
+1556,"mistranslated question (part 1): calls e1, e2 emissivities; the source (cf. PRISM-Physics 05:1025) defines them as the plates' actual emissive powers, for which the stated formula and key are correct"
+2623,"cross-check: PRISM-Physics 04:1009 (same source problem) has E_I with the coupling squared, matching our correction"

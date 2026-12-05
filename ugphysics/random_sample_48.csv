@@ -1,0 +1,49 @@
+index,outcome
+5140,key correct
+1443,key correct
+2860,key correct; solution belongs to another problem
+4419,key correct
+5188,key correct
+1064,key correct
+4873,key correct
+1085,key correct
+5012,borderline (sign; 'up to an overall constant')
+4565,key correct
+2983,key correct
+1645,key correct
+3132,key correct
+2106,key correct
+5281,key correct; reused solution
+3159,key correct
+2446,key correct
+4044,key correct
+1238,not verified
+5129,key correct; reused solution
+4944,key correct
+2971,key correct
+5258,key correct; reused solution
+3629,key correct
+338,KEY ERROR
+5336,key correct
+3921,"borderline (key neglects zero-point motion; with it the ratio is 0.044, not 0.0069)"
+4165,key correct
+4939,key correct
+1224,key correct
+2990,key correct
+4992,question underspecified (exponent lambda never defined)
+1103,key correct
+989,key correct
+1030,key correct
+5091,reused solution (key not checked)
+579,key correct
+1344,key correct
+190,key correct
+3797,key correct
+5261,key correct
+4090,key correct
+1034,key correct
+4859,key correct
+3787,key correct
+1986,key correct
+2732,KEY ERROR
+3241,key correct

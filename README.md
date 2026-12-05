@@ -1,0 +1,48 @@
+# Physics benchmark answer-key audit
+
+Corrections for three public physics benchmarks used to evaluate language models:
+**41 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+
+| benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
+|---|---|---|---|
+| [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 22 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
+| [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 10 unusable questions or keys | 5 of 40 (12.5%, 95% CI 4–27%) |
+| [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 5 | 1 known error explained | not sampled |
+
+Each `confirmed_key_errors.csv` gives the problem id, the published key, the corrected value, and a one-line derivation.
+
+## How the errors were found
+
+1. **Arithmetic re-evaluation** (`code/ugcheck.py`, `code/prism_crosscheck.py`): find "numeric expression = number" steps in each worked solution, evaluate the expression with SymPy, and flag mismatches over 2% that are not powers of ten.
+2. **Key vs. own solution**: a numeric key that never appears in its own solution.
+3. **Duplicate solutions** (`code/screen_ugphysics.py`): group problems by identical solution text.
+4. **Units** (`code/dimcheck.py`): give each symbol a few plausible dimensions and flag formula keys that cannot be made dimensionally consistent, or whose units can't match the quantity asked for.
+5. **Cross-benchmark comparison** (`code/prism_crosscheck.py`): the three sets draw on the same source books (the "Major American Universities Ph.D. Qualifying Questions and Solutions" series), so matching problems across sets and comparing their answers finds errors and independently confirms corrections. 357 matched pairs, 257 agree; the disagreements were read one by one (`prism/cross_benchmark_pairs.csv`).
+6. **Random samples** for rate estimates (`*/random_sample_*.csv`), worked by hand.
+
+The automated checks produce leads, most of them false alarms; the CSVs here list only items that survived hand review.
+
+## Files
+
+```
+ugphysics/  confirmed_key_errors.csv  reused_solution_problems.csv  missing_figure_problems.csv  other_issues.csv  random_sample_48.csv
+physics/    confirmed_key_errors.csv  other_issues.csv  random_sample_40.csv
+prism/      confirmed_key_errors.csv  other_issues.csv  cross_benchmark_pairs.csv
+code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  prism_crosscheck.py
+```
+
+Ids: UGPhysics `index` field of the English `.jsonl` files; PHYSICS `id` in `data/test.jsonl`; PRISM-Physics `file:id` (e.g. `05_cleaned_dag:1125`). The benchmark data themselves are not redistributed here; download them from the links above. Running the code needs Python 3 with sympy (and antlr4-python3-runtime 4.11), numpy and scikit-learn.
+
+## Related work
+
+Ansari et al., "How Good Are Frontier Models at Physics?" (arXiv 2609.13009; [github.com/Allliance/physics-benchmarks](https://github.com/Allliance/physics-benchmarks)) audited 100-problem samples of UGPhysics and PRISM-Physics, among others. Their 18 UGPhysics and 26 PRISM-Physics benchmark-error labels do not overlap the errors listed here. They did not audit Zheng et al.'s PHYSICS.
+
+## Status
+
+Reported to the maintainers: [links to the three GitHub issues once posted].
+
+The screening code and the re-derivations were done with Claude (Anthropic); Jonny Nadeau reviewed the results. Corrections and disagreements are welcome as issues.
+
+## License
+
+Code: MIT. Tables: CC BY 4.0.

@@ -1,0 +1,11 @@
+index,subject,note
+2860,Statistical Mechanics,Solution text belongs to a different problem (Maxwell-distribution collision rate); the key 48.57 is correct for the ice-and-water problem.
+5012,Quantum Mechanics,"Second-order Stark shift of the ground state is negative (-9/4 a0^3 E^2); the key gives +9/4 E^2. The problem says 'accurate to an overall constant', so this may be acceptable. The stated wave function normalization 4 sqrt(1/a0^3) is also wrong."
+4955,Quantum Mechanics,"Solution text belongs to a different problem (tunnelling transmission and reflectance); the key (3/(2 sqrt 2), sqrt(3)/2) is right for the harmonic-oscillator question."
+1609,Classical Mechanics,"key is not an answer: just the symbols omega_s, R_e"
+2205,Classical Mechanics,"key is not an answer: just the symbols omega_s, R_m"
+2276,Classical Mechanics,unanswerable as given (R_s/R_e needs the Earth-Sun distance); key 720 pi/(180 l) has units of 1/length
+2027,Classical Mechanics,"cross-check: PRISM-Physics 1025 (same problem) gives a and T with g, matching our correction"
+2732,Classical Mechanics,"cross-check: PRISM-Physics 1205 (same problem) gives 3g/8 as the hinge acceleration, matching our diagnosis"
+1172,Atomic Physics,"cross-check: PRISM-Physics 04:1009 has the coupling squared, matching our correction"
+3408,Classical/Thermo,"PRISM-Physics 05:1125 (same source problem, Gaussian units) has the same factor-2 error: phi^2/(4 pi r^2) instead of phi^2/(8 pi r^2)"

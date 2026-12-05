@@ -1,0 +1,3 @@
+id,note
+05_cleaned_dag:1137,"Already labeled a benchmark error by the Yale audit. Cause: L_vap = 3063 R = 2.55e4 J/mol is converted to 6037 cal/mol (should be 6087), so L_m = 1471 instead of about 1421-1425 cal/mol (UGPhysics 2919 has 1425)."
+05_cleaned_dag:1047,Borderline: Delta S = 0.97 cal/K; recomputation gives 0.95 (PHYSICS 1569 has 0.95). 2% off.
