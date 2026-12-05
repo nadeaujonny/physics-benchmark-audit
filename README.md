@@ -1,11 +1,11 @@
 # Physics benchmark answer-key audit
 
 Corrections for five public physics benchmarks used to evaluate language models:
-**72 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+**73 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
 
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
-| [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 45 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
+| [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 46 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
 | [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 15 | 17 unusable questions or keys; 22 English answers still in Chinese | 5 of 40 (12.5%, 95% CI 4–27%) |
 | [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 7 | 1 known error explained | not sampled |
 | [PhysReason](https://github.com/zhang-xinyu-1204/PhysReason) (Zhang et al. 2025), 1,200 problems | 3 (in 2 problems) | 16 answers are leftovers of the translation prompt ("You are a good translator."), 13 answers still in Chinese, 1 incomplete key, ~12 slips in worked solutions that do not reach the key | 0 of 18 judged |
@@ -15,7 +15,7 @@ Corrections for five public physics benchmarks used to evaluate language models:
 
 OlympiadBench math, text-only (674 English competition and 1,240 Chinese gaokao problems), passed the same screens almost cleanly. Every numeric key matches its own official solution, and 19 of 20 sampled keys re-solved correctly. The sample's 20th problem (2862) refers to a part (a) that the dataset doesn't include. Overall: 1 key wrong as written (zh 4659, `2^n +1 - 2` for 2^{n+1}−2), 2 questions that depend on a missing part (a) (1645, 2862), and 4 malformed keys. See `olympiadbench/math_findings.csv`.
 
-UGPhysics' Chinese split uses the same `index` values. All 45 wrong English keys appear identically in the Chinese files, and so do the reused-solution groups, so every correction applies to both languages (checked 2026-12-05).
+UGPhysics' Chinese split uses the same `index` values. All 46 wrong English keys appear identically in the Chinese files, and so do the reused-solution groups, so every correction applies to both languages (checked 2026-12-05).
 
 Each `confirmed_key_errors.csv` gives the problem id, the published key, the corrected value, and a one-line derivation.
 
@@ -31,6 +31,8 @@ Each `confirmed_key_errors.csv` gives the problem id, the published key, the cor
 8. **Random samples** for rate estimates (`*/random_sample_*.csv`), worked by hand.
 
 The automated checks produce leads, most of them false alarms; the CSVs here list only items that survived hand review.
+
+CMPhysBench (Wang et al., ICLR 2026; 520 condensed-matter problems, only the first 100 with public answers): the 100 public keys passed the units and key-vs-solution screens (`code/cmphysbench_check.py`) with nothing to report. Matching them against UGPhysics found one more UGPhysics error (4400).
 
 ## Files
 
