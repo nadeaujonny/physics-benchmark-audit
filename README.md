@@ -1,11 +1,11 @@
 # Physics benchmark answer-key audit
 
 Corrections for five public physics benchmarks used to evaluate language models:
-**61 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+**70 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
 
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
-| [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 36 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
+| [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 45 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
 | [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 17 unusable questions or keys; 22 English answers still in Chinese | 5 of 40 (12.5%, 95% CI 4–27%) |
 | [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 7 | 1 known error explained | not sampled |
 | [PhysReason](https://github.com/zhang-xinyu-1204/PhysReason) (Zhang et al. 2025), 1,200 problems | 3 (in 2 problems) | 16 answers are leftovers of the translation prompt ("You are a good translator."), 13 answers still in Chinese, 1 incomplete key, ~12 slips in worked solutions that do not reach the key | 0 of 18 judged |
@@ -25,7 +25,7 @@ Each `confirmed_key_errors.csv` gives the problem id, the published key, the cor
 4. **Units** (`code/dimcheck.py`): give each symbol a few plausible dimensions and flag formula keys that cannot be made dimensionally consistent, or whose units can't match the quantity asked for.
 5. **Cross-benchmark comparison** (`code/prism_crosscheck.py`): the three sets draw on the same source books (the "Major American Universities Ph.D. Qualifying Questions and Solutions" series), so matching problems across sets and comparing their answers finds errors and independently confirms corrections. 357 matched pairs, 257 agree; the disagreements were read one by one (`prism/cross_benchmark_pairs.csv`).
 6. **UGPhysics vs. PHYSICS** (`code/ug_physics_crosscheck.py`, added 2026-12-05): the same comparison between the two benchmarks directly. 648 matched pairs; the disagreements that were not different sub-parts gave one more UGPhysics key error (3447) and six PHYSICS question defects.
-7. **Units vs. the question** (`code/ug_dimcheck.py`, `code/ug_units_question_check.py`, added 2026-12-05): for UGPhysics formula keys, flag keys whose possible units can't match the quantity the question asks for. 182 such flags, each read by hand, gave 13 more UGPhysics key errors. The same idea applied to PRISM-Physics' final equations (`code/prism_dimcheck.py`, 103 flags read) gave 2 more. Several keys turned out to be an intermediate step of the solution rather than the answer, or to drop a factor that the solution itself keeps.
+7. **Units vs. the question** (`code/ug_dimcheck.py`, `code/ug_units_question_check.py`, added 2026-12-05): for UGPhysics formula keys, flag keys whose possible units can't match the quantity the question asks for. 182 such flags, each read by hand, gave 13 more UGPhysics key errors. Keys written as equations were checked for consistency between the two sides (`code/ug_equation_dimcheck.py`), which gave 9 more. The same idea applied to PRISM-Physics' final equations (`code/prism_dimcheck.py`, 103 flags read) gave 2 more. Several keys turned out to be an intermediate step of the solution rather than the answer, or to drop a factor that the solution itself keeps.
 8. **Random samples** for rate estimates (`*/random_sample_*.csv`), worked by hand.
 
 The automated checks produce leads, most of them false alarms; the CSVs here list only items that survived hand review.
@@ -39,7 +39,7 @@ prism/      confirmed_key_errors.csv  other_issues.csv  cross_benchmark_pairs.cs
 olympiadbench/ confirmed_key_errors.csv  other_issues.csv  checked_problems.csv  math_findings.csv  math_random_sample_20.csv
 physreason/ confirmed_key_errors.csv  translation_artifacts.csv  untranslated_answers.csv  other_issues.csv  explanation_slips.csv  malformed_answers.csv  random_sample_30.csv
 ugmathbench/ README.md  missing_blanks.csv  code_only.csv  dropped_mc_answer.csv  mc_key_not_option.csv  random_sample_20.csv
-code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  ug_dimcheck.py  ug_units_question_check.py  prism_crosscheck.py  prism_dimcheck.py  ug_physics_crosscheck.py  physreason_check.py  olympiadbench_check.py  olympiadbench_math_check.py  ugmathbench_check.py
+code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  ug_dimcheck.py  ug_units_question_check.py  prism_crosscheck.py  prism_dimcheck.py  ug_equation_dimcheck.py  ug_physics_crosscheck.py  physreason_check.py  olympiadbench_check.py  olympiadbench_math_check.py  ugmathbench_check.py
 ```
 
 Ids: UGPhysics `index` field of the English `.jsonl` files; PHYSICS `id` in `data/test.jsonl`; PRISM-Physics `file:id` (e.g. `05_cleaned_dag:1125`); PhysReason the problem folder name in `PhysReason-full.zip` (e.g. `cal_problem_00535`). The benchmark data themselves are not redistributed here; download them from the links above. Running the code needs Python 3 with sympy (and antlr4-python3-runtime 4.11), numpy and scikit-learn.
