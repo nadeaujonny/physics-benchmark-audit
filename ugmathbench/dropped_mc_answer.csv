@@ -1,0 +1,6 @@
+id,blanks_in_text,answers_in_key,mc_labels
+Linear_algebra_0194,20,18,"2 typed MCS, options ['Lower triangular', 'Upper triangular', 'Symmetric', 'Skew-symmetric', 'None of these'] | 3 typed MCS, options ['Lower triangular', 'Upper triangular', 'Symmetric', 'Skew-symmetric', 'None of these']"
+Linear_algebra_0202,10,9,"1 typed MCS, options ['Yes', 'No']"
+Linear_algebra_0208,33,32,"0 typed MCS, options ['A', 'B', 'C']"
+Linear_algebra_0228,9,8,"0 typed MCS, options ['diagonalizable', 'not diagonalizable']"
+Linear_algebra_0500,3,2,"-1 typed MCS, options ['unique', 'not unique']"

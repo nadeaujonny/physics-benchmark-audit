@@ -1,0 +1,21 @@
+id,key_v1,recomputed,agrees
+Algebra_0099,8,8,yes
+Calculus_-_single_variable_0889,322850400,322850400,yes
+Probability_0040,0.000151929504709815,1/6582 = 0.000151930,yes
+Algebra_0243,430,(3790+80)/9 = 430,yes
+Algebra_0176,25.7736072011703,4.9*1.9*3.1^0.9 = 25.7736,yes
+Probability_0132,0.65441024581698,0.72*0.44/P(male) = 0.65441,yes
+Calculus_-_single_variable_0806,6050,int_6^11 (700+60t) dt = 6050,yes
+Combinatorics_0075,1.07711E+17,"13! * C(14,7) * 7! = 1.07711e17",yes
+Financial_mathematics_0331,1437.92160437557,1650*0.956/1.097 = 1437.92,yes
+Calculus_-_multivariable_0372,16.6666666666667,50/3 = 16.6667,yes
+Arithmetic_0165,-21/8,-21/8,yes
+Financial_mathematics_0207,5.47660764816467,100*(2^(1/13)-1) = 5.47661,yes
+Financial_mathematics_0292,48599.5413138137,450*((1+.07/12)^84-1)/(.07/12) = 48599.54,yes
+Probability_0252,0.199471140200716,1/sqrt(8*pi) = 0.199471,yes
+Trigonometry_0001,7.95110055275369,sqrt(5.1^2+6.1^2) = 7.95110,yes
+Arithmetic_0046,-162,-162,yes
+Probability_0048,0.0484764154838288,26P12/26^12 = 0.0484764,yes
+Trigonometry_0018,7.7*31*pi/180,7.7*31*pi/180 = 4.16610,yes
+Calculus_-_single_variable_0026,-18,-(t+9) -> -18,yes
+Arithmetic_0318,8*sqrt(6)+7*sqrt(3),5sqrt6+3sqrt6+3sqrt3+4sqrt3 = 8sqrt6+7sqrt3,yes
