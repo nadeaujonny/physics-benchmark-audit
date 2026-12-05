@@ -1,12 +1,12 @@
 # Physics benchmark answer-key audit
 
 Corrections for three public physics benchmarks used to evaluate language models:
-**41 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+**42 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
 
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
-| [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 22 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
-| [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 10 unusable questions or keys | 5 of 40 (12.5%, 95% CI 4–27%) |
+| [UGPhysics](https://github.com/YangLabHKUST/UGPhysics) (Xu et al. 2025), English split, 5,520 problems | 23 | 175 problems carry another problem's solution; 33 refer to a missing figure | 2 of 46 (4%, 95% CI 0.5–15%) |
+| [PHYSICS](https://github.com/Zhengsh123/PHYSICS) (Zheng et al. 2025), English test set, 1,000 problems | 14 | 16 unusable questions or keys | 5 of 40 (12.5%, 95% CI 4–27%) |
 | [PRISM-Physics](https://github.com/Open-PRISM/PRISM-Physics-Code) (Zhao et al., ICLR 2026), 1,401 problems | 5 | 1 known error explained | not sampled |
 
 Each `confirmed_key_errors.csv` gives the problem id, the published key, the corrected value, and a one-line derivation.
@@ -18,7 +18,8 @@ Each `confirmed_key_errors.csv` gives the problem id, the published key, the cor
 3. **Duplicate solutions** (`code/screen_ugphysics.py`): group problems by identical solution text.
 4. **Units** (`code/dimcheck.py`): give each symbol a few plausible dimensions and flag formula keys that cannot be made dimensionally consistent, or whose units can't match the quantity asked for.
 5. **Cross-benchmark comparison** (`code/prism_crosscheck.py`): the three sets draw on the same source books (the "Major American Universities Ph.D. Qualifying Questions and Solutions" series), so matching problems across sets and comparing their answers finds errors and independently confirms corrections. 357 matched pairs, 257 agree; the disagreements were read one by one (`prism/cross_benchmark_pairs.csv`).
-6. **Random samples** for rate estimates (`*/random_sample_*.csv`), worked by hand.
+6. **UGPhysics vs. PHYSICS** (`code/ug_physics_crosscheck.py`, added 2026-12-05): the same comparison between the two benchmarks directly. 648 matched pairs; the disagreements that were not different sub-parts gave one more UGPhysics key error (3447) and six PHYSICS question defects.
+7. **Random samples** for rate estimates (`*/random_sample_*.csv`), worked by hand.
 
 The automated checks produce leads, most of them false alarms; the CSVs here list only items that survived hand review.
 

@@ -9,3 +9,4 @@ index,subject,note
 2732,Classical Mechanics,"cross-check: PRISM-Physics 1205 (same problem) gives 3g/8 as the hinge acceleration, matching our diagnosis"
 1172,Atomic Physics,"cross-check: PRISM-Physics 04:1009 has the coupling squared, matching our correction"
 3408,Classical/Thermo,"PRISM-Physics 05:1125 (same source problem, Gaussian units) has the same factor-2 error: phi^2/(4 pi r^2) instead of phi^2/(8 pi r^2)"
+5487,Thermodynamics,"Same source problem as PHYSICS 4705, same key 8.2 K. The question gives no absorption bandwidth or emission model; the solution uses delta-lambda = 0.05 um and refers to a 'previous question' that is not in the benchmark. We could not reproduce 8.2 K: with that bandwidth and blackbody emission at all wavelengths we get about 31 K; with emission only in the same band, about 247 K."
