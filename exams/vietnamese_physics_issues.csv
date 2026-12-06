@@ -25,7 +25,7 @@ index_in_vi_physics,id,key,type,reason
 460,e7e40b79-7731-11ea-9116-54bef70b159e,D,wrong key,"fringe spacing ∝ λ, yellow > green > violet: i1 > i2 > i3 (A); keyed D"
 461,e7e40b97-7731-11ea-9116-54bef70b159e,C,wrong key,"i1 = 0.8, i2 = 0.6 mm (printed 0.08/0.06), L = 9.6 mm: dark λ1 on bright λ2 at ±1.2, ±3.6 mm = 4 (A); keyed C 5"
 464,e7ed29d5-7731-11ea-9116-54bef70b159e,B,wrong key,"2nd harmonic has twice the fundamental frequency (A); keyed B (2nd harmonic louder), not generally true"
-488,e7ed2886-7731-11ea-9116-54bef70b159e,B,wrong key,"v = √(gℓ(α0²−α²)) = 27.1 cm/s (D, as item 34 is keyed); keyed B 1.6 m/s"
+488,e7ed2886-7731-11ea-9116-54bef70b159e,B,wrong key,"v = √(gℓ(α0²−α²)) = 27.1 cm/s (D, as the identical e7ed2881 is keyed); keyed B 1.6 m/s"
 496,e7da0bda-7731-11ea-9116-54bef70b159e,D,wrong key,work of the source A = ξIt (A); keyed D (UIt)
 498,e7da0ce4-7731-11ea-9116-54bef70b159e,D,wrong key,flux ∝ area; diameter ×2 → 4 × 30 = 120 Wb (B); keyed D 60 Wb
 502,e7e40806-7731-11ea-9116-54bef70b159e,C,wrong key,after 10 cycles energy = 0.97^20 = 54% remaining (D); keyed C 45.6% (that is the energy lost)

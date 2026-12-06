@@ -33,11 +33,11 @@ The other German physics keys check out.
 
 All 604 Vietnamese physics test questions were read and every computational one re-solved (`vietnamese_physics_issues.csv`). The first ~250 are mostly official national-exam items (many repeated across exam codes) and their keys are right. The rest, which look like practice-test items, contain **20 wrong keys** (3.3% of the 604), for example:
 
-- 451: a buoy rises 10 times in 27 s, so T = 27/9 = 3 s; keyed 2.7 s.
-- 502: amplitude drops 3% per cycle; after 10 cycles 0.97^20 = 54% of the energy remains; keyed 45.6% (the energy lost).
-- 363: U-238 → Pb-206 needs 8α and 6β−; keyed 6α + 2β−.
-- 450: the maximum capacitor charge at fixed ω occurs at resonance (27.9 µF); keyed the maximum-voltage value 14.46 µF.
-- 488 is keyed 1.6 m/s although the identical item 34 is keyed 27.1 cm/s (correct).
+- e7e40881: a buoy rises 10 times in 27 s, so T = 27/9 = 3 s; keyed 2.7 s.
+- e7e40806: amplitude drops 3% per cycle; after 10 cycles 0.97^20 = 54% of the energy remains; keyed 45.6% (the energy lost).
+- e7da0a4e: U-238 → Pb-206 needs 8α and 6β−; keyed 6α + 2β−.
+- e7e40877: the maximum capacitor charge at fixed ω occurs at resonance (27.9 µF); keyed the maximum-voltage value 14.46 µF.
+- e7ed2886 is keyed 1.6 m/s although the identical e7ed2881 is keyed 27.1 cm/s (correct).
 
 Also: 2 more items wrong as printed (a lost √2; a charge with no correct option), 3 with two or three correct answers, 3 whose worked solution leaked into an option, and several extraction losses.
 
