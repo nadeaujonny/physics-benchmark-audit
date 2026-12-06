@@ -1,0 +1,5 @@
+set,problemid,key,unit,issue
+fund,3.01,4.8,m,"The displacements are in km and the answer is 4.8 km, but the unit field says m. The eval prompt appends 'The unit of the answer is m', so a model answering 4800 m is marked wrong."
+fund,4.06,83.81,m/s^2,"The question asks for the acceleration 'in g units' (8.55 g); the key and unit field give m/s^2. Scoring follows the unit field, so this only matters if the question text is used alone."
+chemmc,1-37,4.59,10^17 Hz,"answer_latex is 1.69 while the scored answer_number 4.59 is right (display only)."
+quan,14.29,3.333333333,eV,"answer_latex contains a form-feed character where \\f of \\frac should be (display only)."
