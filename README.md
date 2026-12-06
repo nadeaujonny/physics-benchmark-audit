@@ -55,7 +55,7 @@ Ansari et al., "How Good Are Frontier Models at Physics?" (arXiv 2609.13009; [gi
 
 ## Status
 
-Reported to the maintainers on 2026-12-05: [UGPhysics #6](https://github.com/YangLabHKUST/UGPhysics/issues/6), [PHYSICS #3](https://github.com/Zhengsh123/PHYSICS/issues/3), [PRISM-Physics #1](https://github.com/Open-PRISM/PRISM-Physics-Code/issues/1), [PhysReason #5](https://github.com/zhang-xinyu-1204/PhysReason/issues/5), [OlympiadBench #22](https://github.com/OpenBMB/OlympiadBench/issues/22) (also 2026-12-05), [UGMathBench #1](https://github.com/YangLabHKUST/UGMathBench/issues/1) (2026-12-05). The missing-figure list for UGPhysics adds to its existing issue [#3](https://github.com/YangLabHKUST/UGPhysics/issues/3).
+Reported to the maintainers on 2026-12-05: [UGPhysics #6](https://github.com/YangLabHKUST/UGPhysics/issues/6), [PHYSICS #3](https://github.com/Zhengsh123/PHYSICS/issues/3), [PRISM-Physics #1](https://github.com/Open-PRISM/PRISM-Physics-Code/issues/1), [PhysReason #5](https://github.com/zhang-xinyu-1204/PhysReason/issues/5), [OlympiadBench #22](https://github.com/OpenBMB/OlympiadBench/issues/22) (also 2026-12-05), [UGMathBench #1](https://github.com/YangLabHKUST/UGMathBench/issues/1), [SciBench #10](https://github.com/mandyyyyii/scibench/issues/10). The missing-figure list for UGPhysics adds to its existing issue [#3](https://github.com/YangLabHKUST/UGPhysics/issues/3).
 
 The screening code and the re-derivations were done with Claude (Anthropic); Jonny Nadeau reviewed the results. Corrections and disagreements are welcome as issues.
 

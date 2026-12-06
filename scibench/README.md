@@ -10,6 +10,8 @@ Source: github.com/mandyyyyii/scibench, `dataset/original/*.json` (580 problems,
 5. A seeded random sample of 16 physics/chemistry problems (seed 20261205), solved by hand.
 
 ## Results
+Reported as [SciBench #10](https://github.com/mandyyyyii/scibench/issues/10) on 2026-12-05.
+
 - **5 wrong keys** (`confirmed_key_errors.csv`). Three are cases where `answer_latex` is right and `answer_number`, the field actually scored, is wrong. stat 1.4.5 was reported earlier in arXiv 2602.20639.
 - **4 keys the eval can never match** (`unparseable_answers.csv`): two numbers with thousands commas and two with a Unicode minus sign. `float(answer)` raises, so every model is marked wrong on them.
 - Display-only problems (scoring not affected): chemmc 1-37 has `answer_latex` 1.69 but the right `answer_number` 4.59 (×10^17 Hz); quan 14.29 has `\f` in `\frac` turned into a form-feed character.
