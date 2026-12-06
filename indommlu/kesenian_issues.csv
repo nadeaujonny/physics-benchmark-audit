@@ -1,0 +1,40 @@
+id,level,kelas,key,type,reason
+4697,SD,2,B,wrong,"The defining trait of percussion instruments is that they are struck (A); keyed B ""blown""."
+4708,SD,2,C,wrong,"A 2-D object has length and width, so the exception is height (B); keyed C ""width""."
+4751,SD,4,B,wrong,"""Not an aesthetic-function work"": the feather duster (D) is practical; a painting (keyed B) is purely aesthetic."
+4779,SD,6,D,wrong,"Macramé cord should be flexible (lentur, B); the identical question 4788 is keyed B, this one D ""stretchy""."
+4840,SD,6,C,wrong,"Major diatonic: spirited, cheerful, starts and ends on do = (1), (3), (4) = B; keyed C includes ""sad"" and ""starts on la"" (minor traits)."
+4841,SD,6,C,wrong,"The interval from do to high do is the octave (B); keyed C ""second""."
+4891,SMP,9,B,wrong,"A same-gender choir uses soprano, mezzo-soprano and alto (C); keyed B (soprano, tenor, baritone) mixes female and male voices."
+4905,SMP,9,A,wrong,"Ensembles combine melodic, rhythmic and harmonic instruments = 2, 3, 4 (B); keyed A includes ""Malay instruments"" and drops rhythm."
+4936,SMP,9,D,wrong,"""The direction follows the light; the shadow's shape will …"" resemble the object (C); keyed D ""darker than the object""."
+4977,SMP,7,A,wrong,The TV comedy theatre show is Opera Van Java (B); Ganteng-ganteng Serigala (keyed A) is a soap opera.
+5032,SMP,8,D,wrong,"""Illustration"" comes from Latin illustrare, to explain/illuminate (A); keyed D ""to draw""."
+5035,SMP,8,C,wrong,"Cartoons usually contain humour (D); keyed C ""real stories""."
+5057,SMP,8,C,wrong,"Machine-translated duplicate of 5035, again keyed C instead of ""humour"" (D)."
+5050,SMP,8,B,wrong,"The Javanese lullaby is ""Lela Ledhung"" (C); keyed B ""Nina Bobok"" is an Indonesian-language song."
+5087,SMA,12,A,wrong,"In applied art, aesthetics adds value and appeal (E); keyed A ""has no role at all""."
+5096,SMA,12,A,wrong,"The three requirements for applied art are comfort, security and flexibility (E); harmony, unity, balance (keyed A) are composition principles."
+5101,SMA,12,B,wrong,Aesthetic value residing in the arrangement of visual elements is objective aesthetic value (D); keyed B subjective.
+5118,SMA,12,B,wrong,"By function, dances are ritual, social/entertainment and performance (C); keyed B includes ""mass dance"", a form, not a function."
+5128,SMA,12,A,wrong,After improvisation and composition the next stage is performance (E); exploration (keyed A) is the first stage.
+5130,SMA,12,E,wrong,Dance with artistic rules made only to be watched is performance dance (C); keyed E entertainment dance.
+5146,SMA,12,D,wrong,"""Not part of the definition of drama"": being expository (C); dialogue (keyed D) is central to drama."
+5152,SMA,12,D,wrong,What determines the course of the story is the plot (B); keyed D theme.
+5153,SMA,12,A,wrong,"The character opposing the protagonist is the antagonist (C); keyed A ""foil""."
+5156,SMA,12,E,wrong,"A modern play script is built around characters and conflict (C); keyed E ""production head and supporting actors""."
+5159,SMA,12,C,wrong,"After adapting the script comes the staging concept (A); 5171 lists the order: adapt, staging concept, casting, rehearsal; keyed C rehearsal."
+5161,SMA,12,A,wrong,"A caricatural character is unnatural, satirical and mocking (D); keyed A describes a flat (black-and-white) character."
+5162,SMA,12,D,wrong,"""Goat song"" (tragoidia) is tragedy (C); keyed D satire."
+5171,SMA,12,E,wrong,"Adapting, staging concept, casting, rehearsal are the steps of planning a production (B); keyed E ""planning character formation""."
+5179,SMA,11,B,wrong,"An artist's ideas come from life experience (A); keyed B ""economic condition""."
+5254,SMA,11,C,wrong,"The rebab is bowed (D); keyed C ""struck"". 5014 keys it correctly as bowed."
+4885,SMP,9,D,two correct options,"Options A and C are identical (""Mempersiapkan, melaksanakan, mengolah, mengevaluasi""); D keyed."
+5100,SMA,12,C,two correct options,"Affandi (A), Sudjojono (B) and Raden Saleh (C, keyed) are all figures of modern Indonesian painting."
+5232,SMA,11,D,flawed,"Four options (harmony, rhythm, balance, emphasis) are aesthetic principles and the key is the odd one out (D ""theme""); the stem lacks ""except""."
+5026,SMP,8,D,doubtful,Indonesian textbooks give 1:7 (or 1:7.5) as the head-to-body proportion of Indonesian adults; 1:5 (keyed D) is a child's.
+5089,SMA,12,E,doubtful,Pure (fine) art is usually said to be expressive (A); keyed E appreciative.
+5119,SMA,12,B,doubtful,A Gatotkaca dance performed by several people is a group dance (C); keyed B pair dance.
+5170,SMA,12,C,doubtful,"Visual renewal on stage comes from set, make-up, costume and lighting (D); keyed C stage manager."
+5206,SMA,11,C,doubtful,The drama form that relies most on dialogue is radio drama (B); keyed C stage drama.
+5271,SMA,11,E,doubtful,"A cappella is a vocal performance (A); keyed E ""group""."

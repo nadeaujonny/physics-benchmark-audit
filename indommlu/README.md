@@ -113,3 +113,15 @@ All 699 PPKN (civics, primary to senior-high) questions read. Found 28 wrong key
 - 14778: Thailand keyed as the country with no written constitution.
 
 See [ppkn_issues.csv](ppkn_issues.csv).
+
+
+## Kesenian and Penjaskes (2026-12-06)
+
+**Kesenian (arts):** all 601 questions read. Found 30 wrong keys and 3 unscorable (5%), plus 6 doubtful. Examples:
+- 4841: do to high do keyed as a second instead of an octave.
+- 5162: the "goat song" keyed as satire instead of tragedy.
+- 5254: the rebab keyed as struck.
+
+**Penjaskes (PE):** all 148 questions read. Found 4 wrong keys and 8 unscorable (8%). Six of the 8 are machine-translated items that are not readable Indonesian.
+
+See [kesenian_issues.csv](kesenian_issues.csv) and [penjaskes_issues.csv](penjaskes_issues.csv).
