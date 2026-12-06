@@ -14,3 +14,4 @@ mid,key,issue
 267 / 376,2.91×10^-4,The same problem appears twice. In both copies the distance is missing (the key implies 10 km).
 4,49%,Asks for a power ('热能转化为电能的功率是多少') but the key is the efficiency 0.7·(1 − 300/1000) = 49%.
 157 / 195,22.5,The same problem appears twice (same key).
+117,10,Cylinder pressures printed as 1500 Pa and 100 Pa; the key 10 days needs 1.5×10^7 Pa and 1×10^6 Pa (150 and 10 atm). As written the bottle lasts about 0.001 day.

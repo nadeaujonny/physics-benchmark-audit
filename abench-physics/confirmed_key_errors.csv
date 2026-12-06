@@ -28,3 +28,5 @@ mid,key,corrected,reason
 299,343 mm,396 mm (as written),"1/s = (n − 1)/R − n/s' = 0.33/5.70 − 1.33/24.02 gives s = 396 mm. The key 343 needs n = 1.333; the result is very sensitive to n, and the question states 1.33."
 352,7.5×10^-4 (kg),2.5×10^-4 kg,"At constant volume the vapour mass barely changes, so Q goes into melting: Δm = Q/(L_sub − L_vap) = 0.255/0.34 = 0.75 g melted, leaving 0.25 g of ice. The key is the melted mass. The duplicate problem 284 is keyed 0.25 g."
 382,10 Hz,1.0×10^8 Hz,"ω = 2π×10^8 s^-1, so f = 10^8 Hz."
+228,4.35×10^-18 J,2.18×10^-18 J,Ionization energy = ke²/(2r) = 2.18×10^-18 J (13.6 eV). 4.35×10^-18 J is |U| = ke²/r.
+388,1.27 W/m²,0.0891 W/m²,I = ½ρA²ω²u = ½·1.29·(0.02)²·(10π)²·0.35 = 0.0891 W/m² (u = fλ = 0.35 m/s).
