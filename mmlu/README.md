@@ -31,3 +31,10 @@ Follow-up 4 (2026-12-06): read all of college_mathematics (100), college_compute
 - [cs_issues.csv](cs_issues.csv): high_school_computer_science 66 is a wrong key (the AP CSP max-value item; the answer is C). 9 and 41 are Python 2 print statements, keyed to their output, but the stem says Python 3, where they raise SyntaxError. 10 and 64 refer to an 'upgraded system' scenario that is missing.
 
 In college_computer_science, the keys checked out apart from 36, which is debatable: selection sort is as order-independent as merge sort.
+
+Also read in full: medical_genetics (100), computer_security (100) and formal_logic (126); the 35 truth-table, validity and consistency items were checked by brute force. In formal_logic, all 5 problems found are already in Redux 2.0 (13, 51, 60, 103, 112). New items are in [other_issues.csv](other_issues.csv):
+- computer_security 53: DES round subkey keyed 56 bits; it is 48.
+- computer_security 0: missing program.
+- computer_security 95: duplicate correct options.
+- medical_genetics 18: HLA item flawed as worded.
+- One Redux label looks wrong: computer_security 69 (one-time pad key = m xor c).

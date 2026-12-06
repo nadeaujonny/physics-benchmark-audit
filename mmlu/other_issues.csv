@@ -1,0 +1,6 @@
+subject,test_index,type,key,should_be,reason,mmlu_redux_2_status
+computer_security,53,wrong key,B (56),C (48),"DES uses a 56-bit key, but each of the 16 round subkeys is 48 bits.",Redux: ok
+computer_security,0,missing context,C,-,"Asks about 'the following program', which is not included.",Redux: ok
+computer_security,95,two correct options,A (identify live systems),A or B (locate live systems),A and B say the same thing.,Redux: ok
+computer_security,69,Redux label looks wrong,B (k = m xor c),B (key correct),"Redux 2.0 marks this wrong_groundtruth with correct_answer A ('cannot compute the key'), but for a one-time pad c = m xor k, so k = m xor c; the original key B is right.",Redux: wrong_groundtruth -> A
+medical_genetics,18,flawed,C (Sister),-,"A child shares exactly one HLA haplotype with each parent and with each of their own children, with certainty. A sibling shares at least one with probability 3/4. The intended answer is probably 'most likely to be HLA-identical' (a sibling, 1/4), but that is not what the item asks.",Redux: ok
