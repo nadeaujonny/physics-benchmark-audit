@@ -20,3 +20,31 @@ bf33bf36-8d07-11ea-ae7d-54bef70b159e,Macedonian,Chemistry,A,flawed,"Sodium pyrop
 c082095d-8d07-11ea-ae7d-54bef70b159e,Albanian,Chemistry,A,flawed,"Albanian copy of bf33bf36 (sodium pyrophosphate): keyed ""Na P O"", subscripts lost."
 c9f72dcd-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,C,flawed,"m = 6 kg, F = 3 N: the acceleration values were stripped from the options, so the two ""uniformly accelerated with acceleration"" options are identical."
 c9f72de5-8d07-11ea-ae7d-54bef70b159e,Albanian,Physics,C,flawed,"Albanian copy of c9f72dcd: acceleration values stripped, options B and C identical."
+3dd32c10-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,A,wrong key,Hair bleaching uses hydrogen peroxide (D); keyed A (methyl ethanoate).
+3efae833-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,C,wrong key,Serbian copy of 3dd32c10: hydrogen peroxide is option D; keyed C (methyl ethanoate).
+3dd32c18-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,D,wrong key,The ionization energy of Ca+ (second ionization) is larger than that of Ca: Ei(Ca+) > Ei(Ca) is C; keyed D (<).
+3efae83b-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,D,wrong key,Serbian copy of 3dd32c18: Ei(Ca+) > Ei(Ca) is A; keyed D.
+40220f51-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,B,wrong key,Limescale (CaCO3) is removed with an acid: citric acid (A); keyed B (sodium hydrogencarbonate). Same as the Italian item already reported.
+42843b8e-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,D,wrong key,Serbian copy of 40220f51: citric acid is A; keyed D (sodium hydrogencarbonate).
+40220f59-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,D,wrong key,"Seven valence electrons: 1s2 2s2 2p5 (C, superscripts lost); keyed D = 1s2 2s2 2p3, which has five."
+42843b96-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,B,wrong key,"Serbian copy of 40220f59: 1s2 2s2 2p5 is A; keyed B (1s2 2s2 2p3, five valence electrons)."
+48802472-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,A,wrong key,"The property that depends on sample size is volume (B); keyed A (melting point), which is intensive."
+4ac9e21d-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,A,wrong key,Serbian copy of 48802472: volume is B; keyed A (melting point).
+56b71dd0-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,A,wrong key,"Smallest radius among S, Mg, S2-, Mg2+: Mg2+ (D, ~72 pm); keyed A (S, ~100 pm)."
+57eafe87-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,D,wrong key,Serbian copy of 56b71dd0: Mg2+ is A; keyed D (S).
+5de40091-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,B,wrong key,"Suspension: thick juice (C). Fog is an aerosol, sea water a solution, milk an emulsion; keyed B (fog)."
+60543108-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,A,wrong key,"Copy of 5de40091 (labelled Serbian, text in Croatian): thick juice is C; keyed A (fog)."
+46138ce9-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,C,wrong key,NO introduced into air is oxidised to NO2 (A); keyed C (NO itself).
+473e7c5d-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,D,wrong key,"Serbian copy of 46138ce9: keyed D ""NO""; the product is NO2 (options partly garbled: A reads ""N O 2 2 5"")."
+e143a576-839f-11ea-8e1f-8c85906c192b,Serbian,Chemistry,A,wrong key,SO2 + 2 NaOH gives Na2SO3 and water (B); keyed A (Na2SO3 and H2).
+5328e945-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,B,flawed,"Translation dropped ""2+ ion"": the Croatian original asks for Fe2+ ([Ar]3d6, keyed B); as written (""ground state of Fe"") the answer is [Ar]3d6 4s2 (C)."
+5bafc393-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,A,flawed,"Translation error: the Croatian original (5947cf80) has particles of radius 1 micrometre (the key); the Serbian option says 1 cm, which would react slowest. As written the answer is D (1 mm granules)."
+57eafea8-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,D,flawed,"""Only bases"": the Croatian original asks for luzine (aqueous alkalis); in Serbian both B (NaOH, Mg(OH)2, KOH) and D are lists of bases."
+4ac9e221-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,A,flawed,"Formulas garbled in extraction (""C 6 H 6 OH 2 5"", ""CCl"", ""C H 4"")."
+48802476-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,D,flawed,Croatian original of 4ac9e221: formulas garbled in extraction.
+5bafc373-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,A,flawed,Refers to bottles X and Y whose data (a figure) is missing; unanswerable as written. Same in Croatian 5947cf60.
+5947cf60-8d4a-11ea-ae7d-54bef70b159e,Croatian,Chemistry,B,flawed,Refers to bottles X and Y whose data (a figure) is missing.
+473e7c2c-8d4a-11ea-ae7d-54bef70b159e,Serbian,Physics,A,flawed,"Options refer to a ""first"" and ""second"" case that the stem no longer describes."
+473e7c33-8d4a-11ea-ae7d-54bef70b159e,Serbian,Physics,B,flawed,"de Broglie wavelength printed as ""2015λ"" (the exam year merged into ""2λ""); keyed p/2."
+72f3e410-88c6-11ea-9580-e90b5d216c49,Serbian,Physics,D,flawed,"Options garbled: B reads only ""value."" and D merges the isobaric and adiabatic options."
+79256e76-88c6-11ea-9948-f539ccb75afc,Serbian,Physics,@,flawed,"Key stored as ""@"" (the answer, 3 m/s², is C)."
