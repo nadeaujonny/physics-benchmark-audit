@@ -1,0 +1,12 @@
+subject,test_index,type,key,should_be,reason,mmlu_redux_2_status
+elementary_mathematics,179,wrong key,A (-63),B (56),8 x (-7) x (-1) = 56.,not in Redux sample
+elementary_mathematics,266,wrong key,B (57),D (-57),14 + (-71) = -57.,not in Redux sample
+elementary_mathematics,333,wrong key,C (14),B (-14),-25 - (-11) = -14.,not in Redux sample
+elementary_mathematics,372,wrong key,B (309),D (421),365 + 56 = 421.,not in Redux sample
+elementary_mathematics,163,no correct option,D (38.44),38.54,18.5 x 7.5 / 3.60 = 38.54; the keyed 38.44 is a typo.,Redux: ok
+elementary_mathematics,222,missing question,D,-,"Stem cut off after ""A baseball team sold 215 youth tickets for $3 ea""; the options refer to 467 tickets at $7 that the stem never mentions.",not in Redux sample
+elementary_mathematics,113,duplicate options,A,A or B,"Options A and B are both ""687"" (the correct value).",not in Redux sample
+elementary_mathematics,327,garbled options,D,D,"Fractions turned into dates: ""7-Mar"", ""5-Mar"", ""10-Jul"", ""10-Sep"" (3/7, 3/5, 7/10, 9/10). Same in 343 (""6-Jan"" for 1/6) and ratios as times in 91, 146, 364 (""1:04"", ""8:03"", ""1:03"").",not in Redux sample
+high_school_mathematics,249,no correct option,"C ([-1/2, -1/20])","[-1/2, 1/20]",2u >= -1 and -20u >= -1 give -1/2 <= u <= 1/20; the keyed interval has the wrong sign on 1/20.,not in Redux sample
+high_school_mathematics,43,three correct options,C,"A, B or C","36 - 9x^2 = (6-3x)(6+3x) = (-3x+6)(3x+6) = 9(2-x)(2+x): A, B and C are all correct factorizations.",not in Redux sample
+high_school_mathematics,181,missing question,D,-,"Stem is only ""A curve is given parametrically by the equations""; the equations and the question are missing.",not in Redux sample

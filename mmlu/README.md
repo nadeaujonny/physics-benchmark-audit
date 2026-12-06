@@ -11,3 +11,7 @@ Source: the original MMLU test CSVs (hendrycks/test; same row order as `cais/mml
 As a check on the method: in college_chemistry, where Redux annotated all 100 rows, this pass independently found 22 of Redux's 25 flags. Three Redux labels in these subjects look wrong to us and the original keys right: conceptual_physics 225 (electrical forces in the nucleus push protons apart; Redux relabels to "hold particles together"), conceptual_physics 152 (interference cannot build up to more than the sum of amplitudes; Redux relabels to "both"), astronomy 10 (the ion tail is driven by the solar wind; radiation pressure drives the dust tail; Redux relabels to radiation pressure).
 
 Reported as [mmlu-redux#9](https://github.com/aryopg/mmlu-redux/issues/9).
+
+## Follow-up: high_school_mathematics (270) and elementary_mathematics (378)
+
+Both read in full. [math_issues.csv](math_issues.csv): 4 wrong keys in elementary_mathematics (signed-number and addition items: 179, 266, 333, 372), 2 items with no correct option (elementary 163, high-school 249), 1 with three correct options (high-school 43), 2 with the question missing (elementary 222, high-school 181), and spreadsheet date/time conversions of fractions and ratios. None is flagged in Redux 2.0. One miss on our side: Redux's flag on elementary_mathematics 342 (12/18 = ?/9 keyed 4, should be 6) is right and this pass had passed it.
