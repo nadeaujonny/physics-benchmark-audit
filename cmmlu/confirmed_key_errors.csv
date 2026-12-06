@@ -51,3 +51,8 @@ data/test/machine_learning.csv,108,110,C (multinomial),B (Dirichlet),"In LDA eac
 data/test/computer_science.csv,22,24,C (ISL),B (IEEE 802.1Q),"ISL is Cisco-proprietary; a trunk in a multi-vendor network (Ruijie and others) uses the IEEE 802.1Q tag."
 data/test/computer_science.csv,127,129,B,D (routing information),"Administrative distance ranks the trustworthiness of different sources of routing information."
 data/test/computer_science.csv,203,205,C (2.00708E+13),D (20070815215743.5Z),"GeneralizedTime is YYYYMMDDHHMMSS.sZ; option C is that value mangled into scientific notation by a spreadsheet."
+data/test/virology.csv,10,12,C,D,"The replication cycle is adsorption, penetration, uncoating, biosynthesis, assembly/maturation and release (D); C leaves out penetration."
+data/test/virology.csv,27,29,D,B,"Asks for the wrong statement about the envelope. Envelope projections are spikes (刺突), not capsomeres (B is wrong); envelope antigens are type- and species-specific (D is true)."
+data/test/virology.csv,38,40,B,D (host, environment, agent),"The three factors of the disease-ecology (epidemiological triangle) model are host, environment and agent; B lists kinds of environmental factor."
+data/test/virology.csv,146,148,B (lysing the cell membrane),A (membrane fusion),"Enveloped viruses enter by fusing their envelope with the cell membrane (or by endocytosis), not by lysing it."
+data/test/virology.csv,159,161,A (nucleic acid + envelope),C (core + capsid),"A naked (non-enveloped) virion has no envelope by definition: it is core plus capsid (item 162 agrees: the nucleocapsid is the whole virion)."

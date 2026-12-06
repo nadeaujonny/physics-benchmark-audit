@@ -37,3 +37,4 @@ data/test/machine_learning.csv,63,65,B,"Asks for the incorrect statement, but se
 data/test/computer_science.csv,87,89,B (Get, Set, Trap),"Probably wrong: the operations a manager performs on MIB-2 objects are Get, GetNext and Set (A); Trap is a notification sent by the agent."
 data/test/computer_science.csv,141,143,C,"Two options are the same value: 80×10^6 bit/s (C) and 80 Mb/s (D)."
 data/test/computer_science.csv,194,196,D (10001001.1),"137.625 is 10001001.101 in binary, which is not an option; the key is 137.5."
+data/test/virology.csv,71,73,C (immunogenicity),"Asks which function is unrelated to viral proteins, but all four (envelope component, attachment, immunogenicity, protecting the nucleic acid) involve proteins. Item 132, with the same stem, has the right option (sensitivity to lipid solvents)."
