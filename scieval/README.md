@@ -29,4 +29,8 @@ Biology (254 SocraticQA items): a seeded random sample of 30 (seed 20261205). 1 
 - **346 items have many correct answers but one reference:** 159 ask for "the SMILES expression of" a bare molecular formula (e.g. C10H22N2S) and 187 for "the name of" one. Any isomer is a correct answer, but `eval_dynamic.py` scores against the single stored structure (exact match and BLEU).
 - **Scoring bug in `eval_dynamic.py`:** the exact-match line is `f"{d['answer'][0]}".lower() in d["pred"]`. It lowercases the key but not the prediction, so a correct formula or SMILES written normally ("C12H24O") never counts as an exact match.
 
+## Split overlap
+
+Exact full-text matches (whitespace and case normalized): 23 validation items (all reagent-selection) appear verbatim in `scieval-test.json`, so their answers are public. Inside the test split, 204 reagent-selection items fall into duplicate groups (102 extra copies).
+
 Reported as https://github.com/OpenDFM/SciEval/issues/2.
