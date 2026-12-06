@@ -81,3 +81,4 @@ mid,key,corrected,reason
 184,1.1×10^-3,4.3×10^-3,For a uniform-density planet the flattening is ε = 5ω²R/(4g) = 4.3×10^-3. The key 5ω²R/(16g) comes from combining the printed ΔV with the opposite sign convention for the potential; with any one consistent convention the result is 5ω²R/(4g).
 210,8.9×10^-7,8.9×10^-9,"Each component lies in [v_p, 1.01v_p] with probability 0.01·e^-1/√π = 2.08×10^-3; the three together give 8.9×10^-9. The key is 100 times too large."
 230,4.0×10^5 C,4.5×10^5 C,Q = 4πε0 R² E = (6.37×10^6 m)²(100 V/m)/(9×10^9) = 4.5×10^5 C (negative). The key needs R ≈ 6.0×10^6 m.
+286,623 J,−624 J,Adiabatic heating means the gas is compressed: W_by gas = −ΔU = −(5 mol)(3/2)(8.314)(10 K) = −624 J. The key has the wrong sign.

@@ -16,3 +16,6 @@ mid,key,our_value,note
 170,2.09×10^-2 (%),1.04×10^-2 %,"At threshold the moving atom has v = 6.26×10^4 m/s; after the collision the excited atom moves with the CM speed v/2, so Δν/ν0 = v/(2c) = 1.04×10^-4. The key uses v/c."
 19,12.5 cm,11.2 cm,"The ball (midpoint, light rod) leaves the wall at cos φ = 2/3 and then falls freely, since a light rod on a frictionless floor can exert no force on it. Landing point: 0.745R + 0.379R = 1.125R = 11.2 cm."
 23,40,44 g,Δρ_air = 0.02×(0.0012 − 0.00075) = 9×10^-6 g/cm³; Δm = m·Δρ(1/2.7 − 1/8.5) = 2.27×10^-6 m ≥ 0.1 mg gives m ≥ 44 g (2 s.f. requested; no unit stated).
+298,373.29 K,373.45 K,"At fixed volume the vapour mass grows by dp/p − dT/T = 3.7×10^3/101325 − 1/373.15 = 0.0338 per K, so 1 g more needs ΔT = 0.296 K: 373.15 + 0.30 = 373.45 K at the 5 s.f. requested. The key starts from 373 K."
+248,373.3 K,373.4 K,Same problem as 298 at 4 s.f.: starting from 373.15 K the final temperature is 373.45 K; the key starts from 373 K.
+158,101.3 cm,100.0 cm,"Condensation starts when the gas is compressed to 75% of its volume, so the pressure rises by 1×10^5/3 Pa = 25.0 cm Hg and the container must be 4 × 25.0 = 100.0 cm long. The key equates 1×10^5 Pa with 76 cm Hg."

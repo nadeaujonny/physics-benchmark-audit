@@ -63,3 +63,4 @@ mid,key,issue
 239,90,"No unit is stated. The standard result t = ρ_i L h²/(2 λ_i ΔT) gives 3.3×10^5 s = 92 h (2 s.f.), so the key 90 is presumably hours rounded to 1 s.f."
 33,7.2×10^3,"The wavelength A measures when the source recedes (λ2) is never given a value, and B's reading depends on it (λ_B = 1.2λ2). The key assumes λ2 = 6000 Å."
 138,1.20 K,"No latent heat or vapour-pressure data are given, so the boiling point at 1 mmHg cannot be computed from the stated data."
+356,1.74×10^11,"With no fixed charge V_T = 2φ_F + Q_d/C_ox = 0.60 + 1.01 = 1.61 V; positive fixed charge lowers V_T further, so a measured 2.6 V cannot come from positive charge. The unit (fc) is also garbled."
