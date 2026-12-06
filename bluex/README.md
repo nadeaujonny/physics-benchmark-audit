@@ -9,4 +9,4 @@ Scope: every question without an associated image whose subjects include mathema
 - 2 annulled questions are kept with `answer: null`.
 - The other 185 keys check out.
 
-Details in `issues.csv`.
+Details in `issues.csv`. Reported as https://github.com/Portuguese-Benchmark-Datasets/BLUEX/issues/4.
