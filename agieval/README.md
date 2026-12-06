@@ -20,3 +20,5 @@ Reported as [AGIEval #31](https://github.com/ruixiangcui/AGIEval/issues/31) on 2
 - A random sample of 20 of the 188 unmatched mathqa items: all labels right, but 2 have garbled text (`gaokao_other_issues.csv`).
 - GAOKAO-Bench itself: every objective key agrees with its own analysis (two analyses end with a typo'd letter, keys correct), and the math fill-in answers agree with their analyses.
 - AGIEval `math.jsonl` (1,000 MATH test items): every `answer` equals the `\boxed{}` answer of its solution.
+- **gaokao-mathcloze** (118 fill-in items): 54 matched to GAOKAO-Bench fill-in answers and agree; the other 64 re-solved by hand or numerically (4, 36, 47, 71, 107): all keys right. Item 45 has a second question and its answer leaked into the text (`gaokao_other_issues.csv`).
+- GAOKAO-Bench `2010-2022_Math_I_Fill-in-the-Blank.json`, 2018 index 16 (min of 2 sin x + sin 2x): key `3√3/2` drops the minus sign; its own analysis says the minimum is −3√3/2 (AGIEval's copy has it right).
