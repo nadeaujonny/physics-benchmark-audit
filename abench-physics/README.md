@@ -8,8 +8,10 @@ Source: github.com/inclusionAI/ABench, `Physics/data/Phy_A_fixed_400.csv` (400 h
 
 ## Results
 - **78 wrong keys out of 344 judged (23%; 95% CI 18–27%)** (`confirmed_key_errors.csv`). Several come from the R1 rewrite changing the problem but not the answer: 141 tilts the gauge instead of slanting the rain, 309 says "below" instead of "above", 289 reads 10×10^10 V for 1×10^10 V, 28 drops the doping, 80 keeps the answer to the other sub-question, and 390 keeps the 440 Hz tension for a 528 Hz question.
-- **47 ill-posed items**, plus duplicate groups with consistent keys (`other_issues.csv`): missing or garbled data (376 distance, 135 γ, 386 undefined Q, 131 'van der Waals' dropped, 167 exponent), a negative distance, no unit, and two duplicated problems, one pair with different keys.
+- **47 ill-posed problems** (`other_issues.csv`): missing data (a distance, γ, a refractive index, a reflectivity, a density, a B–H curve, an undefined Q), garbled numbers (lost exponents such as 1.75×10^4 R0 for 10^9, 2×10^3 kg/m³ for 2×10^-3, Th printed with Z = 80, 12 nF for 12 µF), inconsistent data (194/66, 322), spliced or truncated questions, and keys that answer a different quantity than asked (4, 242).
+- **Duplicates:** at least 15 groups of repeated problems. In 5 of them the copies have different keys: lamp/rheostat 58 vs 153/380, batteries 217 vs 169, barometer 69 vs 29, H–H collision 349 vs 245, triple point 352 vs 284. In each case one key is wrong.
 - **15 probable errors** (`probable_errors.csv`): estimation-style or convention-dependent problems where the key does not follow from the stated data.
-- Taken together, about a third of the sampled problems cannot be answered as keyed. Some of the gap between models (best 43%) and full marks is in the key, not the models.
+- Overall, 125 of the 344 judged problems (36%) cannot be answered as keyed: 78 wrong keys plus 47 ill-posed. Some of the gap between the best model (43%) and full marks is in the key, not the model.
+- Common patterns: exponent and decimal slips (126, 328, 348, 377), keys for a neighbouring quantity (12, 178, 228, 308 and 327 swapped, 352, 363, 390), unit mix-ups (25), and answers to the original problem that the R1 rewrite changed (141, 289, 309).
 
 Reported as [ABench #2](https://github.com/inclusionAI/ABench/issues/2) on 2026-12-05.
