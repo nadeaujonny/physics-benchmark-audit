@@ -73,3 +73,13 @@ All 490 Geografi questions read, 294 of them Seleksi PTN (SBMPTN-style). Found:
 - 5 doubtful
 
 Two cases are typical. In 985, 3 cm at 1:150,000 is keyed 3,000 m. Items 828 and 939 are the same assertion-reason item with different verdicts. See [geografi_issues.csv](geografi_issues.csv).
+
+
+## IPS (2026-12-06)
+
+All 599 IPS (primary and junior-high social studies) questions read. Found 19 wrong keys and 6 items with no correct option, two correct options or a false premise (4%), plus 2 doubtful. Examples:
+- 1456: Sipadan and Ligitan keyed to Singapore.
+- 1323: 1:350,000 keyed 1 cm = 350 km.
+- 1671: the Nile keyed as passing through South Africa and Somalia.
+
+See [ips_issues.csv](ips_issues.csv).
