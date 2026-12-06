@@ -4,3 +4,6 @@ fund,4.06,83.81,m/s^2,"The question asks for the acceleration 'in g units' (8.55
 chemmc,1-37,4.59,10^17 Hz,"answer_latex is 1.69 while the scored answer_number 4.59 is right (display only)."
 quan,14.29,3.333333333,eV,"answer_latex contains a form-feed character where \\f of \\frac should be (display only)."
 thermo,18.37,0.15,,"As written (Ea = 50 J/mol) k298/k273 = 1.002. The key 0.15 is k273/k298 for Ea = 50 kJ/mol (the ratio the other way is 6.35), so both the unit and the direction of the ratio are off."
+matter,2.1(a),48,mJ,"The question says g = 8.91 m/s² (typo for 9.81). As written the kinetic energy after 1 s is 39.7 mJ; the key 48 mJ uses 9.81."
+matter,2.7(a),1.88e8,m/s,"1.88e8 m/s is the non-relativistic speed for 100 kV; the actual speed is 1.64e8 m/s (γ = 1.196). The question gives no instruction to ignore relativity."
+matter,49.1(a),5.9e-4,T,"For ¹H, a 180° pulse of 12.5 µs needs B1 = π/(γτ) = 9.4e-4 T; we could not reproduce 5.9e-4 T."
