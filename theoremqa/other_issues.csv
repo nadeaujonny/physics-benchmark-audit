@@ -9,3 +9,4 @@ wenhuchen/line_integral2.json,Math,7.333,"No interval is given for t; the key is
 wenhuchen/Graffe's_root1.json,Math,1,"x^3 − 2x + 2 has roots −1.769 and 0.885 ± 0.590i; their sum is 0 (Vieta) and no reading we found gives 1."
 wenhuchen/derivative3.json,Math,-4.0,"Garbled ('x=4*cost(t)', 'y=8*sin(x)'). For x = 4cos t, y = 8 sin t, y_xx = −8/(16 sin³t) = −0.770 at t = π/3; for y = 8 sin x it is −8 sin 2 = −7.27. Neither gives −4."
 wenhuchen/covariance3.json,Math,2.767,"Could not reproduce 2.767 under any reading (trace of Cov(x) 2.333, Cov(y) 3.583, cross-covariance 0.333; the sibling question covariance2 uses the cross-covariance)."
+maxku/ipnetwork19-tcp.json,EECS,839,"The figure shows only payload sizes (50, 300, 150 bytes) and no sequence numbers, so the ACK number of message 6 cannot be computed from the question as given."
