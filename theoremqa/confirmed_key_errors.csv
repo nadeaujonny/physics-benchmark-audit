@@ -5,3 +5,4 @@ wenhuchen/relativity2.json,Physics,4.2,95.8,"γ = 7.09 at 0.99c, so the muon tra
 wenhuchen/optics7.json,Physics,1.8,0.69,"Convex mirror: f = −22.5 cm, d_o = 10 cm gives d_i = −6.92 cm and m = 0.692. A convex mirror cannot magnify; 1.8 is the concave-mirror result (f = +22.5 cm)."
 xueguangma/physics_current_and_resistance.json,Physics,2.5,0.0025,"Radial resistance ρ ln(R_o/R_i)/(2πL) = 2.51e-3 Ω. The own solution ends '2.5 mOmega'; the key drops the milli. (The question also asks for the unit 'Ω·m'.)"
 xueguangma/dividend_discount_model_3.json,Finance,22.11,21.11,"1.90/0.09 = 21.11; the own solution says 'So the answer is 21.11'."
+xueguangma/amortization.json,Finance,4638.83,377.32,"Asks for the monthly payment: 25000·(0.07/12)/(1 − (1+0.07/12)^−84) = 377.32. 4638.83 is the annual payment, 25000·0.07/(1 − 1.07^−7)."
