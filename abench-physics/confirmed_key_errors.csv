@@ -40,3 +40,9 @@ mid,key,corrected,reason
 328,4.6×10^13 Hz,4.6×10^17 Hz,"Reduced mass 186 m_e, so the 2→1 energy is 10.2 eV × 186 = 1.90 keV and f = 4.59×10^17 Hz. The key's exponent is off by 4."
 330,559 m/s,395 m/s,v_p = sqrt(2RT/M) = sqrt(2·8.314·300/0.032) = 394.8 m/s. 559 m/s corresponds to M = 16 g/mol (atomic oxygen).
 361,1.18×10^6,2.38×10^6,Resolving power = m·π√R/(1 − R) with m = 2h/λ = 8×10^4: 8×10^4 × 29.8 = 2.38×10^6. The key uses m = h/λ (half).
+21,5600,5758 K,"S = σT⁴·tan²(α/2) with α = 32′: T = (0.135/(5.67×10^-12 · 2.166×10^-5))^{1/4} = 5758 K (asked to 4 s.f.; the key is 2.7% low, and its unit field says s)."
+116,205.5×10^-5 A,5.466×10^-5 A,"I_d,max = CωU0 = 10^-12 · 2π·50 · 1.74×10^5 = 5.466×10^-5 A."
+121,74 ms,7.5×10^-3 ms (7.5 µs),Δt′ = γ·v·Δx/c² = 22.4 · 0.999 · 100 m / c = 7.45×10^-6 s. The key is 10^4 times too large.
+181,1.28 kg/m³,1.30 kg/m³,ρ = pM/(RT) = 1.013×10^5 · 0.032/(8.314 · 300.15) = 1.299 kg/m³ (the key is 1.5% low).
+269,300 K,278 K,"Earth (sphere, uniform T): T = (S/(4σ))^{1/4} = (0.135/(4 · 5.67×10^-12))^{1/4} = 277.8 K."
+311,1.49×10^-18 kg·m/s,1.11×10^-16 kg·m/s,"At 208 GeV, p ≈ E_k/c = 208×10^9 · 1.602×10^-19 / 3×10^8 = 1.11×10^-16. The key fits a 2.8 GeV electron."
