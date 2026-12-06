@@ -12,8 +12,8 @@ Source: github.com/mandyyyyii/scibench, `dataset/original/*.json` (580 problems,
 ## Results
 Reported as [SciBench #10](https://github.com/mandyyyyii/scibench/issues/10) on 2026-12-05.
 
-- **5 wrong keys** (`confirmed_key_errors.csv`). Three are cases where `answer_latex` is right and `answer_number`, the field actually scored, is wrong. stat 1.4.5 was reported earlier in arXiv 2602.20639.
+- **6 wrong keys** (`confirmed_key_errors.csv`). Three are cases where `answer_latex` is right and `answer_number`, the field actually scored, is wrong. stat 1.4.5 was reported earlier in arXiv 2602.20639.
 - **4 keys the eval can never match** (`unparseable_answers.csv`): two numbers with thousands commas and two with a Unicode minus sign. `float(answer)` raises, so every model is marked wrong on them.
 - `other_issues.csv`: fund 3.01 has unit field "m" for an answer of 4.8 km (the prompt tells the model the unit is m, so 4800 is marked wrong); fund 4.06 asks for g units but is keyed in m/s²; two display-only problems (chemmc 1-37 `answer_latex` 1.69 vs the right `answer_number` 4.59; quan 14.29 has a form-feed character in `\frac`).
-- Full pass of the `fund` set (71 Halliday problems, re-solved except a few that depend on a figure or truncated text): no other wrong keys.
+- Full passes of the `fund` set (71 Halliday problems) and the `class` set (56 Thornton–Marion problems), re-solved except a few that depend on a figure, truncated text or a long numerical model: one more wrong key (class 3.2, ν0 = 1.59 Hz, keyed 0.069).
 - Random sample: 13 of the 16 were checked by hand (3 skipped: truncated text, CI-count, geodesic); 12 were right, 1 (matter 64.5(a)) is in the list above.
