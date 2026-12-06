@@ -7,3 +7,8 @@ matter,64.5(a),-6.42,-5.92,kJ mol^-1,"q_E = 4 + 2·exp(−hc·881 cm^-1/kT) = 4.
 class,Problem 3.2,6.9e-2,1.59,s^-1,"10^4 dyne/cm = 10 N/m and m = 0.1 kg, so ω0 = 10 rad/s and ν0 = ω0/2π = 1.59 Hz. The key (6.9 × 10^-2 s^-1) is 23× too small."
 thermo,18.14,1.43e24,7.4e3,,"10 mg of U-238 is 2.53e19 atoms; λ = ln2/(4.5e9 yr) = 2.93e-16 per minute, so about 7.4e3 disintegrations per minute. The key is off by 20 orders of magnitude."
 matter,66.5(a),12,13.5,kJ,"ΔG = VΔp = (35/0.789 cm³)·(2999 atm) = 44.36e-6 m³ · 3.039e8 Pa = 13.5 kJ; 12 is 11% off, outside the 5% tolerance."
+stat,5.3-15,0.0384,0.3844,,"Each drug's successes ~ b(10, 0.7); P(max > 8) = 1 − P(X ≤ 8)³ = 1 − 0.8507³ = 0.3844. The key drops a digit."
+atkins,e2.12(a)(a),30,22,J K^-1 mol^-1,"Asks for C_V,m. Heat was supplied at constant pressure, so C_p,m = 229/(3.0·2.55) = 29.9 and C_V,m = C_p,m − R = 21.6. The (a) and (b) keys are swapped."
+atkins,e2.12(a)(b),22,30,J K^-1 mol^-1,"Asks for C_p,m = 229 J/(3.0 mol · 2.55 K) = 29.9; the key 22 is C_V,m (swapped with (a))."
+atkins,e2.20(a)(b),205,0.205,K,"Calorimeter constant from naphthalene: (0.120/128.17)·5157 kJ / 3.05 K = 1.583 kJ/K; 10 mg phenol releases (0.010/94.11)·3054 = 0.3245 kJ, so ΔT = 0.205 K (205 mK). The key is 1000× too large."
+atkins,e3.18(a),12,13.5,kJ,"Same question as matter 66.5(a): ΔG = VΔp = 44.36 cm³ × 2999 atm = 13.5 kJ."

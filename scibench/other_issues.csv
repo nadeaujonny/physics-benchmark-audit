@@ -7,3 +7,5 @@ thermo,18.37,0.15,,"As written (Ea = 50 J/mol) k298/k273 = 1.002. The key 0.15 i
 matter,2.1(a),48,mJ,"The question says g = 8.91 m/s² (typo for 9.81). As written the kinetic energy after 1 s is 39.7 mJ; the key 48 mJ uses 9.81."
 matter,2.7(a),1.88e8,m/s,"1.88e8 m/s is the non-relativistic speed for 100 kV; the actual speed is 1.64e8 m/s (γ = 1.196). The question gives no instruction to ignore relativity."
 matter,49.1(a),5.9e-4,T,"For ¹H, a 180° pulse of 12.5 µs needs B1 = π/(γτ) = 9.4e-4 T; we could not reproduce 5.9e-4 T."
+stat,5.2-13,0.5117,,"Asks for G(y1, y2) = P(Y1 ≤ y1, Y2 ≤ y2) but gives no values of y1 and y2."
+stat,5.6-9,0.6749,,"'Compute P(1.7 ≤ Y ≤ 3.2) with n = 4' refers to a Y defined in a different textbook example that is not included."
