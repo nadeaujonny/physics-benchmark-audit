@@ -56,3 +56,7 @@ All 304 Bulgarian physics and 269 Bulgarian chemistry test questions were read. 
 The errors come in whole exam papers (`bulgarian_blocks.csv`, blocks of consecutive ids): 3 physics papers (54 questions) are keyed correctly, while in the other 15 physics papers and all 18 chemistry papers the key matches the correct answer about as often as chance. It looks as if the answer sheets were attached to the wrong papers. The same items appear in `train_bg`, the dev split (11 of 16 sampled dev items wrong) and the multilingual split. Biology, geography and history samples (14 each) were all keyed correctly. List: `bulgarian_physics_chemistry_wrong_keys.csv`.
 
 Reported as https://github.com/mhardalov/exams-qa/issues/4.
+
+## Arabic (added 2026-12-06)
+
+Found while auditing ArabicMMLU, which copies 534 Arabic EXAMS test questions with the same keys (`arabic_wrong_keys.csv`, 35 rows). Biology grade 12: 17 of 24 keys wrong; grade 11: 5 of 12. Physics (grades 10-12): 8 of 47 read wrong. Science: 4 wrong.

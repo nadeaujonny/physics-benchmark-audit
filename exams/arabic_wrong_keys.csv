@@ -1,0 +1,36 @@
+exams_id,subject,grade,key,type,arabicmmlu_id,reason
+28a8e961-7722-11ea-9116-54bef70b159e,Biology,11,B,wrong,9600,"the man is A or B and carries O (mother AB, father O), the wife is O: children are A, B or O but never AB (C); keyed B (O)"
+28a8e962-7722-11ea-9116-54bef70b159e,Biology,11,A,wrong,9601,the light-dependent reactions take place in the thylakoids (B); keyed A (stroma)
+28a8e964-7722-11ea-9116-54bef70b159e,Biology,11,A,wrong,9603,"LH, the hormone that forms the corpus luteum, triggers rupture of the Graafian follicle (D); keyed A (FSH)"
+28a8e965-7722-11ea-9116-54bef70b159e,Biology,11,A,wrong,9604,the ~500 mL breathed in one normal breath is the tidal volume (D); keyed A
+28a8e967-7722-11ea-9116-54bef70b159e,Biology,11,A,wrong,9606,a virus is used in gene cloning to carry the gene into the cell (C); keyed A (joining the gene to a plasmid)
+28a8e9bb-7722-11ea-9116-54bef70b159e,Biology,12,D,wrong,9613,one allele from each parent with different alleles makes the animal heterozygous (C); keyed D (pure)
+28a8e9bf-7722-11ea-9116-54bef70b159e,Biology,12,B,wrong,9614,Lamarck explained the giraffe's neck by use and disuse (C); natural selection is Darwin's; keyed B
+28a8e9d0-7722-11ea-9116-54bef70b159e,Biology,12,D,wrong,9615,the waxy waterproof band in the endodermis of a dicot root is the Casparian strip (A); keyed D (lignin)
+28a8e9d2-7722-11ea-9116-54bef70b159e,Biology,12,A,wrong,9617,sucrose is loaded from source cells into the sieve tubes (D); keyed A (sieve tube to xylem)
+28a8e9d3-7722-11ea-9116-54bef70b159e,Biology,12,A,wrong,9618,the part of a homeostatic system that detects change is the receptor (C); keyed A (control centre)
+28a8e9d4-7722-11ea-9116-54bef70b159e,Biology,12,A,wrong,9619,"of these, only TRH is secreted by the hypothalamus (D); keyed A (hCG, a placental hormone)"
+28a8e9d6-7722-11ea-9116-54bef70b159e,Biology,12,D,wrong,9621,helper T cells act in both cell-mediated and antibody-mediated immunity (A); keyed D (memory cells)
+28a8e9d9-7722-11ea-9116-54bef70b159e,Biology,12,B,wrong,9624,after a long fast glucagon is high (A); keyed B (insulin)
+28a8e9da-7722-11ea-9116-54bef70b159e,Biology,12,C,wrong,9625,aldosterone raises Na+ reabsorption in the distal convoluted tubule (A); keyed C (proximal tubule)
+28a8e9db-7722-11ea-9116-54bef70b159e,Biology,12,C,wrong,9626,signals arriving one after another at the postsynaptic neuron is temporal summation (B); keyed C (synaptic knobs)
+28a8e9dc-7722-11ea-9116-54bef70b159e,Biology,12,D,wrong,9627,the A and B blood-group alleles are codominant (B); keyed D (sex-linked)
+28a8e9dd-7722-11ea-9116-54bef70b159e,Biology,12,B,wrong,9628,fossils are evidence of evolution (C); keyed B (reproduction)
+28a8e9de-7722-11ea-9116-54bef70b159e,Biology,12,B,wrong,9629,a camel's long eyelashes protect it from blowing sand (C); keyed B (fur); its copy 9635 is keyed the hump
+28a8e9df-7722-11ea-9116-54bef70b159e,Biology,12,A,wrong,9630,genetically engineered pectinase is used to make fruit juice (C); keyed A (treating diabetes)
+28a8e9e1-7722-11ea-9116-54bef70b159e,Biology,12,B,wrong,9632,ozone is the gas used for chemical treatment of sewage (C); keyed B (hydrogen)
+28a8e9e6-7722-11ea-9116-54bef70b159e,Biology,12,B,wrong,9633,ADH is the posterior-pituitary hormone (D); PTH comes from the parathyroid; keyed B; 9623 keys ADH correctly
+28a8e9e7-7722-11ea-9116-54bef70b159e,Biology,12,C,wrong,9634,allele A from the father and O from the mother give blood group A (B); keyed C (O)
+28a8e9e8-7722-11ea-9116-54bef70b159e,Biology,12,A,wrong,9635,copy of 9629: long eyelashes (B); keyed A (the hump)
+28a8e96e-7722-11ea-9116-54bef70b159e,Physics,11,B,wrong,4963,thermal energy of a body is the total kinetic energy of its particles (C); keyed B (average potential energy); the copy 4975 is keyed C
+28a8e96f-7722-11ea-9116-54bef70b159e,Physics,11,A,wrong,4964,"doubling the force at constant mass doubles the acceleration (D); keyed A (four times); the copy 4974 is keyed ""doubles"""
+28a8e970-7722-11ea-9116-54bef70b159e,Physics,11,B,wrong,4965,"the statement that does NOT hold is that action and reaction act on the same body (D); keyed B (they act on different bodies), which is true; the copy 4976 is keyed correctly"
+28a8e973-7722-11ea-9116-54bef70b159e,Physics,11,C,wrong,4967,cutting a conductor's length to a quarter cuts its resistance to a quarter (D); keyed C (four times larger); the copy 4979 is keyed correctly
+28a8e974-7722-11ea-9116-54bef70b159e,Physics,11,A,wrong,4968,"reverse bias connects the p side (positive terminal) of the diode to the battery's negative pole (C); keyed A, both diode terminals to the negative pole"
+28a8ea1a-7722-11ea-9116-54bef70b159e,Physics,12,B,wrong,4981,"a dielectric between the plates increases the capacitance (A); keyed B (decreases); the copy 4988 is keyed ""increases"""
+28a8ea2e-7722-11ea-9116-54bef70b159e,Physics,12,C,wrong,4992,"when the electric and magnetic forces on the beam balance, it goes straight on undeflected (D); keyed C (circular path)"
+28a8ea31-7722-11ea-9116-54bef70b159e,Physics,12,B,wrong,4994,most alpha particles in Rutherford's experiment passed through undeflected (A); keyed B (bounced back); the copy 4971 is keyed A
+28a8e86a-7722-11ea-9116-54bef70b159e,Science,6,A,wrong,1876,"asks which object gives off its own light: the Sun (B), not a ball; keyed A (ball)"
+28a8e86c-7722-11ea-9116-54bef70b159e,Science,6,B,wrong,1878,oil and benzene mix completely (C); sugar is not a liquid; keyed B (sugar and ethanol)
+28a8e870-7722-11ea-9116-54bef70b159e,Science,6,C,wrong,1882,glass is the substance with no crystals (D); iron is crystalline; keyed C (iron)
+28a8e898-7722-11ea-9116-54bef70b159e,Science,7,D,wrong,1894,oxygen is used to cut steel (C); preserving food is a use of nitrogen; keyed D
