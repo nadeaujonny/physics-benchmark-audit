@@ -1,0 +1,21 @@
+ID,subject,level,key,type,reason
+4963,Physics,High,B,wrong,thermal energy of a body is the total kinetic energy of its particles (C); keyed B (average potential energy); the copy 4975 is keyed C
+4964,Physics,High,A,wrong,"doubling the force at constant mass doubles the acceleration (D); keyed A (four times); the copy 4974 is keyed ""doubles"""
+4965,Physics,High,B,wrong,"the statement that does NOT hold is that action and reaction act on the same body (D); keyed B (they act on different bodies), which is true; the copy 4976 is keyed correctly"
+4967,Physics,High,C,wrong,cutting a conductor's length to a quarter cuts its resistance to a quarter (D); keyed C (four times larger); the copy 4979 is keyed correctly
+4968,Physics,High,A,wrong,"reverse bias connects the p side (positive terminal) of the diode to the battery's negative pole (C); keyed A, both diode terminals to the negative pole"
+4981,Physics,High,B,wrong,"a dielectric between the plates increases the capacitance (A); keyed B (decreases); the copy 4988 is keyed ""increases"""
+4992,Physics,High,C,wrong,"when the electric and magnetic forces on the beam balance, it goes straight on undeflected (D); keyed C (circular path)"
+4994,Physics,High,B,wrong,most alpha particles in Rutherford's experiment passed through undeflected (A); keyed B (bounced back); the copy 4971 is keyed A
+5006,Physics,High,A,no_correct,"equal masses with KE_x = 2 KE_y give p_x = 1.41 p_y; options 3, 1, 2, 4 p_y; keyed A (3)"
+5007,Physics,High,D,no_correct,"doubling the kinetic energy multiplies the momentum by 1.41; options 0.5, 0.7, 2 and 1 times; keyed D (unchanged)"
+5017,Physics,High,B,no_correct,"doubling the kinetic energy takes the momentum from 10 to 14.1 kg m/s; options 5, 20, 10, 10; keyed B 20"
+5024,Physics,High,A,wrong,"equal kinetic energy: p = sqrt(2mE), so the 2000 kg car has less momentum than the 4000 kg truck (B); keyed A (equal)"
+5026,Physics,High,B,wrong,"equal forces for equal times give equal momenta, so neither car has more (D, ""other""); keyed B (car b)"
+5058,Physics,High,A,wrong,"masses m at (-1, 4) and 2m at (2, 1): centre of mass (1, 2) (B), or (2, 1) (C) if the coordinates are read right to left; keyed A (1, 0); the copy 5065 is keyed D (1, 1)"
+5061,Physics,High,D,wrong,"1 kg at (0, 0) and 2 kg at (0, 3): centre of mass at (0, 2) (B); keyed D (0, 1.5)"
+5065,Physics,High,D,wrong,"same problem as 5058: (1, 2) (B) or (2, 1) (C); keyed D (1, 1)"
+5090,Physics,High,D,wrong,conservation of momentum is equivalent to Newton's third law (C); keyed D (universal gravitation)
+5093,Physics,High,A,wrong,the body reaches 10 m/s; splitting 1:3 with the small part at 4 m/s forward leaves the large part at 12 m/s in the same direction (B); keyed A (opposite direction)
+5123,Physics,High,D,wrong,the near-vanishing of resistivity at a certain temperature is superconductivity (B); keyed D (the critical temperature itself)
+5130,Physics,High,B,wrong,a voltmeter is connected in parallel (D); keyed B (in series)
