@@ -11,3 +11,5 @@ Source: github.com/math-eval/TAL-SCQ5K (MIT). 10,000 single-choice competition m
 - **3 other issues** (`other_issues.csv`), including the known flawed 2005 Fujian gaokao item (662), whose true answer, 7, is not among the options.
 - Most flags were sloppy analyses with a correct key: an analysis copied from a different problem (ch test 110, 481, 3438; train 3049) or an arithmetic slip in the analysis only.
 - The test splits turned up no wrong keys on these screens. The English test set has analyses for only about half its items, so it was screened less.
+
+Reported as [TAL-SCQ5K #1](https://github.com/math-eval/TAL-SCQ5K/issues/1) on 2026-12-05.
