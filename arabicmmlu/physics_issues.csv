@@ -19,3 +19,5 @@ ID,subject,level,key,type,reason
 5093,Physics,High,A,wrong,the body reaches 10 m/s; splitting 1:3 with the small part at 4 m/s forward leaves the large part at 12 m/s in the same direction (B); keyed A (opposite direction)
 5123,Physics,High,D,wrong,the near-vanishing of resistivity at a certain temperature is superconductivity (B); keyed D (the critical temperature itself)
 5130,Physics,High,B,wrong,a voltmeter is connected in parallel (D); keyed B (in series)
+4991,Physics,High,A,wrong,"very high-frequency, highly penetrating EM radiation produced in nuclear reactions is gamma rays (D); keyed A (infrared). EXAMS 28a8ea2c"
+4993,Physics,High,A,wrong,the decay that usually gives the largest mass difference is alpha decay (B); keyed A (gamma decay). EXAMS 28a8ea30

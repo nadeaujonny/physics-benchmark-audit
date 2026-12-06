@@ -130,3 +130,5 @@ exams_id,subject,grade,key,type,arabicmmlu_id,reason
 28a8ea6c-7722-11ea-9116-54bef70b159e,Social,12,C,wrong,3425,"Russia, France and Britain formed the Triple Entente in 1907 (D); the Triple Alliance (C) was Germany's side"
 28a8ea6d-7722-11ea-9116-54bef70b159e,Social,12,D,wrong,8848,air temperature is measured with a thermometer (B); keyed D (hygrometer)
 28a8ea6f-7722-11ea-9116-54bef70b159e,Social,12,B,wrong,8850,Qatar's dahls (sinkholes) form by dissolution (C); the same question 8821 is keyed dissolution; keyed B (oxidation)
+28a8ea2c-7722-11ea-9116-54bef70b159e,Physics,12,A,wrong,4991,penetrating radiation from nuclear reactions is gamma rays (D); keyed A (infrared)
+28a8ea30-7722-11ea-9116-54bef70b159e,Physics,12,A,wrong,4993,alpha decay gives the largest mass difference (B); keyed A (gamma)
