@@ -1,0 +1,41 @@
+id,key,verdict
+elainewan/math_algebra_3.json,False,correct
+elainewan/math_algebra_3_5.json,False,correct
+mingyin/Schauder-fix-point-theorem1.json,1.0,correct
+wenhuchen/cauchy_riemann1.json,"[-1, 2, -1]",correct
+elainewan/math_algebra_4_2.json,True,correct
+elainewan/math_algebra_3_6.json,"[4, 2]",correct
+mingyin/number-theory1.json,"[4, 16, 65536]",correct
+mingyin/baire-category-theorem1.json,(a),correct
+wenhuchen/vieta's_formula2.json,22.0,correct
+wenhuchen/green2.json,-75.396,wrong (see confirmed_key_errors.csv)
+wenhuchen/definite_matrix1.json,False,correct
+mingyin/Limit-of-sequence5.json,0.63662,correct
+jianyu_xu/Ramsey_3.json,18,correct
+mingyin/series1.json,0.258,correct
+wenhuchen/eigen_value2.json,"[2, 6]",correct
+mingyin/liouville-theorem1.json,"[1, 2]",correct
+mingyin/Fundamental-Theorem-of-Calculus2.json,0.0,correct
+wenhuchen/cramer's_rule1.json,"[-1, 4]",correct
+tonyxia/modulararithmetic4.json,0.1705,correct
+wenhuchen/p_value3.json,0.023,correct
+mingyin/bayes-rule1.json,0.075,correct
+elainewan/math_real_analysis_additional_5.json,True,correct
+mingyin/Spectrum-theorem1.json,(a),correct
+xinyi/random_walk_on_graph_max.json,1.094,correct
+wenhuchen/t_test2.json,False,correct
+wenhuchen/Sturm.json,2,correct
+xinyi/random_walk_on_graph_min.json,0.75,correct
+jianyu_xu/Lah_number_4.json,1200,correct
+elainewan/math_calculus_5.json,65.333,correct
+elainewan/math_algebra_6_2.json,4,correct
+tonyxia/divisibility2.json,-3,correct
+elainewan/math_algebra_7.json,True,correct
+elainewan/math_calculus_3_8.json,1.667,correct
+elainewan/math_algebra_7_3.json,False,correct
+mingyin/fourier-analysis1.json,1.0,correct
+jianyu_xu/Binomial_5.json,840,correct
+wenhuchen/Poisson_process3.json,0.5,correct
+xueguangma/maclaurin_series.json,True,correct
+jianyu_xu/Chinese_Remainder_Theorem_3.json,205,correct
+mingyin/Wallis-theorem2.json,1.0,correct
