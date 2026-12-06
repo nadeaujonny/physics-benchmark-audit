@@ -1,0 +1,10 @@
+index_0based,key,correct,in_options,reason
+1281,A (2.62 m),3.15 m,no,"Spring energy ½·18·1.2² = 12.96 J; h = 12.96 / (0.42·9.8) = 3.15 m."
+1312,A (375 J),187.5 J,no,"ΔKE = ½·5·(10² − 5²) = 187.5 J."
+1324,B (27,782.6 J),"28,782.6 J",no,"mgh = 33·9.8·89 = 28,782.6 J; the key is 1,000 J short."
+1336,A (16/3 N),128/9 W ≈ 14.2 W,no,"The question asks for power; a = 8/3 m/s², F = 16/3 N, v(1) = 8/3 m/s, P = Fv = 128/9 W. Every option is a force in newtons."
+1351,D (656.1 J),473.3 J,no,"Work done on the bag = mgh = 21·9.8·2.3 = 473.3 J (the person's input at 75% efficiency would be 631 J); no option matches either."
+1375,B (23.6 rad/s; 1696.5 kg·m²/s),"3.75 rad/s; 270 kg·m²/s",no,"ω = v/r = 15/4 = 3.75 rad/s and L = ½mr²ω = 270 kg·m²/s; the key multiplies by 2π (treats v/r as a frequency)."
+1389,A,"v1 = 4.86 or −2.61 m/s; v2 = −5.10 or 7.35 m/s",no,"Momentum 9 kg·m/s and KE after = 0.6·163.5 = 98.1 J give these pairs. Option A's first pair has KE 127.6 J and its second pair has momentum 0.11 kg·m/s."
+1410,C (2/5 j + 4/5 k),2/5 i + 4/5 j,no,"proj of (j + 2k) onto (i + 2j) = (2/5)(i + 2j). The key puts the components on j and k."
+1428,C (35.9 MW),38.8 MW,no,"P = m(g + a)·v = 2.9e6·(9.8 + 2/9)·(4/3) = 38.8 MW (metric tons); no option matches."

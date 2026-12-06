@@ -1,0 +1,5 @@
+index_0based,key,issue
+1282,D,"'What are resistor combinations?' gives no circuit; the options are four total resistances."
+1294,D,"Acceleration at t = 7 is (16, −3): 16.28 m/s² at −10.6° (349.4°). The key's magnitude is right but its 169.4° points the opposite way."
+1364,B,"Asks for the speaker frequency but gives no numbers (speed, column length, resonance)."
+1434,C,"Asks for the largest index of refraction but gives no glass index or angle, and the keyed answer (n_l < 1.50) is not a value."
