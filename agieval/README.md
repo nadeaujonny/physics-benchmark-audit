@@ -10,7 +10,8 @@ Reported as [AGIEval #31](https://github.com/ruixiangcui/AGIEval/issues/31) on 2
 
 ## Results
 - **16 wrong labels** (`aqua_rat_key_errors.csv`), about 6% of the set. In 4 a different listed option is correct; in 12 the correct value is not among the options at all, so the item cannot be answered correctly. Most come from an arithmetic slip in the rationale that the label follows.
-- **5 ill-posed items** (`aqua_rat_other_issues.csv`).
+- **6 ill-posed items** (`aqua_rat_other_issues.csv`; 165 added in a later pass: no option must be true).
+- The 254 items are DeepMind's AQuA-RAT `test.json` in the same order (checked: all 254 match), so the same indices apply to github.com/google-deepmind/AQuA, which is archived and takes no issues.
 - Random sample alone: 4 of 30 wrong (13%, 95% CI 4–31%).
 - SAT-Math labels all agree with the College Board explanations included in the data.
 

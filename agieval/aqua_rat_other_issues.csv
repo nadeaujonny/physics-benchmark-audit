@@ -4,3 +4,4 @@ index_0based,label,issue
 115,C,"'Travel 700 m high in 40 s' is turned into passing a 700 m object; the question doesn't say so."
 117,C,"Answer options 8.71–8.79 do not match the problem (400 − 100π ≈ 85.8 cm²); the solution is unrelated."
 238,C,"The question says 2/5 are girls (girls = 66.7 with 100 boys); the solution treats 2/5 as boys."
+165,B,"|x^3| > y^2 with x<0<y does not fix the order of |x| and y: x=-3, y=1 breaks B, D and E; A and C are always false. No option must be true."
