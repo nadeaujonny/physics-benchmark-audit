@@ -8,4 +8,6 @@ Method: all 164 read; every numeric item recomputed in Python (g = 9.8 m/s²).
 - **4 ill-posed items** (`physics_valid_other_issues.csv`): missing data (1282, 1364, 1434) or a keyed direction 180° off (1294).
 - The remaining 151 keys check out.
 
+Chemistry (643 SocraticQA items in the same split): a seeded random sample of 40 (seed 20261205) read and the numeric ones recomputed. All 40 keys right; 2 items flawed: 1074 asks about "this molecule" with no molecule given, and 1170 (2Fe + O2 → 2FeO) is both a combination reaction (keyed) and a redox reaction (option C).
+
 Reported as https://github.com/OpenDFM/SciEval/issues/2.
