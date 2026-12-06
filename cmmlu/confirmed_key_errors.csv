@@ -48,3 +48,6 @@ data/test/genetics.csv,170,172,B (chromatid formation),D (chromosome pairing),"C
 data/test/machine_learning.csv,22,24,B (maximum entropy model),C (syntactic and semantic analysis),"Maximum entropy, CRF and MEMM are statistical methods; the rule-based (grammar) approach is syntactic and semantic analysis."
 data/test/machine_learning.csv,74,76,D (removes dropout),C (much faster inference),"Asks for the incorrect statement. ALBERT did remove dropout (D is true), but parameter sharing does not reduce computation, so inference on downstream tasks is not markedly faster (C is false)."
 data/test/machine_learning.csv,108,110,C (multinomial),B (Dirichlet),"In LDA each topic's word distribution is multinomial and its prior is a Dirichlet distribution."
+data/test/computer_science.csv,22,24,C (ISL),B (IEEE 802.1Q),"ISL is Cisco-proprietary; a trunk in a multi-vendor network (Ruijie and others) uses the IEEE 802.1Q tag."
+data/test/computer_science.csv,127,129,B,D (routing information),"Administrative distance ranks the trustworthiness of different sources of routing information."
+data/test/computer_science.csv,203,205,C (2.00708E+13),D (20070815215743.5Z),"GeneralizedTime is YYYYMMDDHHMMSS.sZ; option C is that value mangled into scientific notation by a spreadsheet."
