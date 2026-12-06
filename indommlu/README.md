@@ -13,6 +13,17 @@ Every physics question was read and the computational ones recomputed (`fisika_i
 
 Other observations: 6995–7000 are statistics questions labelled Fisika; 6906–6915 are machine-translated duplicates of 6806–6815, and two of them (6907, 6910) are keyed differently from their originals.
 
+## Kimia (all 685 read)
+
+Every chemistry question was read and the computational ones recomputed (`kimia_issues.csv`): **67 wrong keys and 17 questions with no correct option** (12% of the subject). The errors are concentrated in the high-school sets: 33 of the 86 grade-12 questions (38%) and 19 of the 130 grade-10 questions are affected, against 26 of the 398 university-entrance (Seleksi PTN) questions. Examples:
+
+- 7293: CaCO3 keyed "calcium hydroxide".
+- 7443 and 7467 are the same question; 7443 keys HNO3/H3PO4 as "hydrochloric and sulfuric acid", 7467 is keyed correctly.
+- 7461 and 7464: a pH 4 acetate buffer needs 100 mL of 0.05 M sodium acetate; both keyed 1 mL.
+- 7476: 5 A for 20 min deposits 1.43 g Na; keyed 2.35 g.
+- 2483: Kc computed from moles instead of concentrations (keyed 0.05, correct 0.025).
+- 2600: "the pH of pure water stays 7 when heated" keyed as true.
+
 ## Identical questions keyed differently
 
 17 groups of questions with the same text and options carry different keys; most are in the regional-language subjects. Clear cases are in `duplicate_conflicts.csv`.

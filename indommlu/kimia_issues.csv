@@ -1,0 +1,85 @@
+id,level,kelas,key,type,reason
+2287,Seleksi PTN,12,B,wrong,"acid hydration of 3-methyl-1-butene rearranges (hydride shift) to 2-methyl-2-butanol, so the statement and the ""no rearrangement"" reason are both false (E); keyed B (both true)"
+2327,Seleksi PTN,12,B,wrong,"5.85 g NaCl = 0.1 mol = 0.2 mol particles; half that is 0.1 mol of the nonelectrolyte, Mr = 12/0.1 = 120 (C); keyed B 60"
+2343,Seleksi PTN,12,A,wrong,all four statements are true: (i) hydrogenation of an aldehyde is both reduction and addition (E); keyed A leaves out (4)
+2347,Seleksi PTN,12,A,wrong,"metal ions do not always deposit at the cathode (e.g. Na+, K+ in water: water is reduced); statement false, reason true (D); keyed A"
+2350,Seleksi PTN,12,D,wrong,ethylene glycol in water is held by hydrogen bonding (B); keyed D ion-dipole (no ions present)
+2377,Seleksi PTN,12,D,wrong,glucose units in starch are joined by glycosidic bonds (C); keyed D amide
+2378,Seleksi PTN,12,B,wrong,"acetic acid comes from all four routes, including oxidation of acetaldehyde (2) and hydrolysis of acetamide (4) (E); keyed B (1, 3 only)"
+2431,Seleksi PTN,12,B,wrong,"0.25 mol C9H18 hydrogenated: product is an alkane (1), hydrogenation is a reduction (2), Pt is recovered (3); product mass is 32 g, not 31.5 g (4) -> (1)(2)(3) (A); keyed B leaves out (2)"
+2440,Seleksi PTN,12,A,no_correct,30.8 - 25.08 = 5.72 g CaCO3 = 0.057 mol CO2; options 0.05-0.25; keyed A 0.05 (fits 30.08 g)
+2443,Seleksi PTN,12,A,no_correct,dHf(SrCO3) = -529 - 394 - 234 = -1157 kJ/mol; options -1220/-80/+1220/+80/+147; keyed A -1220
+2445,Seleksi PTN,12,D,wrong,NaOH + citric acid 1:1 gives NaH2C6H5O7 (pH about 3.7); the most concentrated ion listed is H2C6H5O7- (A); keyed D OH-
+2448,Seleksi PTN,12,D,no_correct,"empirical C2H3Cl3, Mr 267 -> C4H6Cl6; 13.55 g = 0.0507 mol -> 1.22e23 C atoms; options 1.77e23 ... 5.06e26; keyed D 1.79e25"
+2450,Seleksi PTN,12,B,no_correct,dHf(KClO3) = -437 + 3(-602) + 1852 = -391 kJ/mol; options -1458/-490/-200/+490/+1458; keyed B -490
+2458,Seleksi PTN,12,C,wrong,"i is elimination (dehydration), iii is addition, ii is substitution: only (4) is true (D); keyed C includes (2) ""iii is dehydration"""
+2463,Seleksi PTN,12,B,wrong,5 mmol KBrO4 x 4 = 20 mmol SO2 in 50 mL = 0.4 M (D); keyed B 0.2 M
+2483,Seleksi PTN,12,C,wrong,"0.1 mol SO2Cl2 in 2 L, 0.05 mol SO2 formed: all three at 0.025 M, Kc = 0.025 (B); keyed C 0.05 (uses moles, not concentrations)"
+2520,Seleksi PTN,12,E,wrong,"S2- (18 electrons) is 1s2 2s2 2p6 3s2 3p6 (C); keyed E, which adds 3d6"
+2523,Seleksi PTN,12,D,no_correct,11.9 g LiCl = 0.28 mol x 37 kJ = 10.36 kJ into 377.7 g over 2.5 C -> c = 11.0 J/g C; options 1.2-4.5; keyed D 4.0 (fits 4.25 g LiCl)
+2524,Seleksi PTN,12,D,wrong,1/32 left = 5 half-lives in 120 days -> 24 days (B); keyed D 48
+2529,Seleksi PTN,12,B,wrong,"Ti (Z=22) as Ti4+ has 18 electrons: 1s2 2s2 2p6 3s2 3p6 (D); keyed B (3p4 4s2); the stem's ""Q4-"" should be Q4+"
+2567,Seleksi PTN,12,E,no_correct,same cell as 2543: 0.8 A x 200 min = 0.0995 F -> 0.0497 mol Cd = 5.57 g lost at the anode; options 5.9/2.9/2.7/1.5/0.9; keyed E 0.9 (twin 2543 has 5.6 g and is keyed to it)
+2568,Seleksi PTN,12,A,no_correct,"K = 0.01/(0.2 x 0.2^3) = 6.25; after adding NH3 and HCl, Q = 0.69 < K so P(NH2)3 must rise (about 0.16 M with the stem's equation); keyed A 0.10 M (no change)"
+2592,Seleksi PTN,12,E,wrong,"NaCl is crystalline, so (4) ""all are amorphous as solids"" is false; (1)(2)(3) are true (A); keyed E (all)"
+2600,Seleksi PTN,12,A,wrong,"raising T raises Kw, so pure water's pH drops below 7 (still neutral): statement false, reason true (D); keyed A"
+2619,Seleksi PTN,12,C,wrong,0.2 mol glucose in 5 mol water: X = 0.2/5.2 = 0.038 (D); keyed C 0.040 (divides by water alone)
+2634,Seleksi PTN,12,E,wrong,"transition metals do not have high electronegativity, so (4) is false; (1)(2)(3) are true (A); keyed E (all)"
+7277,SMA,10,D,wrong,chemical bond in water is covalent (C); keyed D metallic bond
+7281,SMA,10,B,wrong,"""except"" metal properties: low boiling/melting point (D) is the false one; keyed B (malleable)"
+7282,SMA,10,E,wrong,law of definite proportions is Proust's law (A); keyed E Avogadro
+7283,SMA,10,C,wrong,ionic (electrovalent) bonds form most easily between halogens and alkali metals (B); keyed C halogen-halogen
+7284,SMA,10,D,wrong,"M2+ forms when M loses two electrons (E); keyed D ""takes two protons"""
+7287,SMA,10,C,wrong,"MgNH4PO4 dissolves as Mg2+, NH4+ and PO4 3- (E); keyed C"
+7288,SMA,10,C,wrong,strong electrolyte is table salt (E); keyed C formalin
+7290,SMA,10,D,wrong,"alkaline earth metals are alike because their outer-shell electron count is equal (C); keyed D ""same number of protons"""
+7291,SMA,10,E,wrong,"Z=34 (Se) is period 4, group VIA (B); keyed E period 5"
+7292,SMA,10,A,wrong,18X40 has 18 protons and 22 neutrons (D); keyed A 18 neutrons and 18 protons
+7293,SMA,10,C,wrong,CaCO3 is calcium carbonate (A); keyed C calcium hydroxide
+7299,SMA,10,C,no_correct,"other name for group VA elements: options are halogen, borax, oxygen, noble gas, helium; group VA is the nitrogen family; keyed C oxygen"
+7337,SMA,10,A,wrong,"at the cathode Cu2+ gains electrons (B); keyed A ""electron capture from Cl-"""
+7345,SMA,10,A,wrong,"gold electroplating is electrolysis, not a voltaic cell; B-E are all voltaic cells; keyed A (stem likely lost a ""not"")"
+7366,SMA,10,A,no_correct,"6 electron pairs with 2 lone pairs is square planar; options octahedron, tetrahedron, trigonal planar, linear, trigonal bipyramid; keyed A octahedron"
+7371,SMA,11,E,no_correct,3 mmol NaOH neutralises 1.5 mmol H2SO4 (diprotic) -> 0.075 M; options 0.25/0.75/0.1/0.5/0.15; keyed E 0.15 (treats H2SO4 as monoprotic)
+7379,SMA,11,C,no_correct,"4 mol N2O4 50% dissociated at 5.5 atm: x(NO2)=4/6, Kp = (3.667)^2/1.833 = 7.33; options 4,6,8,10,12; keyed C 8 (8 would need 6 atm)"
+7380,SMA,11,B,wrong,5 L H2O formed uses 5 L H2 and 2.5 L O2: left 5 + 7.5 + 5 = 17.5 L (E); keyed B 5.0 L
+7392,SMA,11,B,wrong,pH 9 = 14 - pKb needs NH4Cl = NH4OH left: 0.1V1 = 0.2V2 - 0.1V1 -> V1:V2 = 1:1 (A); keyed B 1:2
+7393,SMA,11,D,wrong,"pH = pKa needs acid = salt: 10 mmol acid, 0.5x = 5 mmol -> 10 mL NaOH (B); keyed D 20 mL"
+7397,SMA,11,B,no_correct,"pH 4 - log 5: [H+] = 5e-5, M = [H+]^2/Ka = 2.5e-4, alpha = 5e-5/2.5e-4 = 20%; options 1-5%; keyed B 2%"
+7441,SMA,12,A,wrong,weakest intermolecular forces: nonpolar BCl3 and CH4 (B); keyed A HCl and HBr (dipole-dipole)
+7442,SMA,12,C,wrong,ionic bond forms between Na and Cl (E); keyed C F and S
+7443,SMA,12,A,wrong,HNO3 and H3PO4 are nitric and phosphoric acid (B); keyed A hydrochloric and sulfuric
+7449,SMA,12,C,wrong,"false statements about catalysts are 1, 2 and 4; keyed C (1 and 3) includes the true statement 3"
+7451,SMA,12,D,wrong,octane number 92 means 92% isooctane and 8% n-heptane (A); keyed D
+7452,SMA,12,A,no_correct,"0.1 M KCl is neutral, pH 7; options 1-4; keyed A pH 1"
+7453,SMA,12,C,wrong,"0.05 M Ca(OH)2: [OH-] = 0.1, pH 13 (D); keyed C 12"
+7455,SMA,12,A,wrong,weakest intermolecular forces: BCl3 and CH4 (B); keyed A HCl and HBr (twin 7462 keyed C NH3/H2O)
+7456,SMA,12,A,wrong,dHc = -394 - 2(285) + 84 = -880 kJ/mol (B); keyed A +794
+7457,SMA,12,A,no_correct,"1 mol COCl2, 2/3 dissociated, 4 atm: P = 0.8, 1.6, 1.6 -> Kp = 3.2 atm; options 0.36/3.6/0.33/3.3/0.27; keyed A 0.36"
+7458,SMA,12,D,wrong,more NH3 by raising [N2] (A); keyed D raising [NH3]
+7459,SMA,12,A,wrong,pH 2 -> 4 needs a 100-fold dilution (E); keyed A 5 times
+7461,SMA,12,E,wrong,pH 4: 1e-4 = 1e-5 x 50 mmol / n(salt) -> 5 mmol = 100 mL of 0.05 M (A); keyed E 1 mL
+7462,SMA,12,C,wrong,"weakest intermolecular forces: BCl3 and CH4 (B); keyed C NH3 and H2O (hydrogen bonding, the strongest)"
+7463,SMA,12,A,no_correct,pH 2 -> 4 needs a 100-fold dilution; options 5/10/25/50; keyed A 5
+7464,SMA,12,D,wrong,same as 7461: 100 mL (A); keyed D 1 mL
+7466,SMA,12,D,wrong,"strongest paramagnetism: Mn2+ (d5, five unpaired electrons) (C); keyed D Cr2+ (d4)"
+7468,SMA,12,A,no_correct,same as 7457: Kp = 3.2 atm; keyed A 0.36
+7469,SMA,12,A,wrong,coagulation: processing latex into rubber (C); keyed A (norit is adsorption)
+7470,SMA,12,D,wrong,"isomer of 2-methylpentane (C6H14) is 2,3-dimethylbutane (A); keyed D 2-methylbutane (C5H12)"
+7471,SMA,12,D,wrong,C2H5Cl + aqueous KOH at room temperature gives ethanol (A); keyed D propanoic acid
+7473,SMA,12,A,wrong,coagulation: processing latex (C); keyed A norit (adsorption)
+7474,SMA,12,A,wrong,an emulsion (liquid in liquid) comes from water and milk (E); keyed A salt and oxygen
+7475,SMA,12,D,wrong,"""except"": colour does not affect reaction rate (A); keyed D pressure"
+7476,SMA,12,B,wrong,5 A x 1200 s / 96485 = 0.0622 mol Na = 1.43 g (A); keyed B 2.35 g
+7477,SMA,12,A,wrong,C4H8O that gives a Fehling precipitate is butanal; hydrogenation gives 1-butanol (B); keyed A butanone
+7478,SMA,12,D,wrong,"same as 7470: 2,3-dimethylbutane (A); keyed D 2-methylbutane"
+7479,SMA,12,A,wrong,"""except"" esters: steroids are not esters (E); keyed A essences (which are esters)"
+7480,SMA,12,D,wrong,same as 7471: ethanol (A); keyed D propanoic acid
+7481,SMA,12,B,wrong,alcohol uses: antiseptic (4) and moisturiser/glycerol (5) (E); keyed B includes nail-polish remover (acetone)
+7482,SMA,12,D,wrong,"NOT a property of benzene: ""dissolves in water in all proportions"" (A); keyed D (stable, unreactive), which is true"
+7491,SMA,10,C,wrong,highest Mn oxidation state is KMnO4 (+7) (B); keyed C K2MnO4 (+6)
+7495,SMA,10,D,wrong,"reduction is release of oxygen / gain of hydrogen (A); keyed D ""release of electrons"", which is oxidation"
+7501,SMA,10,B,wrong,"the one that is NOT disproportionation is ClO3- + Cl- -> Cl2 + ClO2- (C); keyed B (I2O4 -> IO3- + I-, a disproportionation)"
+7510,SMA,10,D,wrong,"with the stem's equations, x + y = 6 and 3x + 3.5y = 19 give CH4 4 L, C2H6 2 L (C); keyed D 2 and 4 (uses 20 L O2)"
+7521,SMA,12,B,no_correct,"18% glucose: 0.1 mol in 4.56 mol water, X = 0.0215; options 0.0125/0.215/0.042/0.050/0.210; keyed B 0.215"
+7526,SMA,12,C,wrong,10 A x 1800 s = 0.187 F -> 0.0933 mol Cu = 5.92 g (D); keyed C 1.845 g
