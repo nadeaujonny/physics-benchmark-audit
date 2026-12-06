@@ -41,4 +41,8 @@ All 604 Vietnamese physics test questions were read and every computational one 
 
 Also: 2 more items wrong as printed (a lost √2; a charge with no correct option), 3 with two or three correct answers, 3 whose worked solution leaked into an option, and several extraction losses.
 
+## 5. Vietnamese chemistry (all 307 test questions read)
+
+`vietnamese_chemistry_issues.csv`: **11 wrong keys** (3.6%), several of them on one-line recall items, e.g. sodium dichromate keyed Na2SO4, H2NCH2COOH keyed alanine, a Gly3Ala tetrapeptide keyed 4 peptide bonds, "which salt gives a gas with HCl" keyed K2SO4 instead of Na2CO3. Two more items have no correct option as printed, one has two correct options.
+
 Reported as https://github.com/mhardalov/exams-qa/issues/4.

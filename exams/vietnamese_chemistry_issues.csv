@@ -1,0 +1,16 @@
+index_in_vi_chemistry,id,key,type,reason
+168,e7da0aca-7731-11ea-9116-54bef70b159e,C,wrong key,"14.6 g HCl = 0.4 mol, mean M = 48.5 → C2H7N and C3H9N (A); keyed C"
+169,e7da0ada-7731-11ea-9116-54bef70b159e,C,wrong key,Lys·2HCl 10.95 + Gly·HCl 22.3 + KCl 22.35 = 55.6 g (A); keyed C 53.775
+176,e7da0b8d-7731-11ea-9116-54bef70b159e,D,wrong key,Ca(HCO3)2 + Ba(OH)2 gives a precipitate (C); keyed D (KCl)
+177,e7da0bef-7731-11ea-9116-54bef70b159e,A,wrong key,sodium dichromate is Na2Cr2O7 (D); keyed A (Na2SO4)
+180,e7da0c80-7731-11ea-9116-54bef70b159e,D,wrong key,Na2CO3 + HCl gives CO2 (C); keyed D (K2SO4)
+181,e7da0d0a-7731-11ea-9116-54bef70b159e,B,no correct option,"0.05 mol HCl: no listed metal fits 1.5 g (K 0.038, Na 0.065, Ca needs 0.075, Ba 0.022 mol); keyed B Na"
+182,e7da0d0c-7731-11ea-9116-54bef70b159e,A,wrong key,0.08 mol HCl → 0.04 mol O; CuO 0.04 × 80 = 3.2 g (B); keyed A MgO (1.6 g)
+184,e7da0d5b-7731-11ea-9116-54bef70b159e,C,wrong key,H2NCH2COOH is glycine (B); keyed C (alanine)
+187,e7e40ab9-7731-11ea-9116-54bef70b159e,D,wrong key,Gly3Ala tetrapeptide has 3 peptide bonds (A); keyed D (4)
+198,e7da0b20-7731-11ea-9116-54bef70b159e,A,wrong key,"true: (a), (b), (g) = 3 (B); (c) sucrose no silver mirror, (d) gives tristearin, (e) triolein has no N; keyed A (6)"
+211,e7e40878-7731-11ea-9116-54bef70b159e,D,doubtful,"""dung dịch Cu(OH)2"" for scrubbing SO2/CO2/NO2/H2S; Cu(OH)2 is insoluble (the usual answer is Ca(OH)2)"
+212,e7e409cd-7731-11ea-9116-54bef70b159e,C,two correct answers,"""which is false"": C (aniline gives a white, not yellow, precipitate) and B (lysine does turn phenolphthalein, as e7da0b0c/e7da0b0d count it) are both false; keyed C"
+228,e7da0b11-7731-11ea-9116-54bef70b159e,C,wrong key,K and Ba cannot be made by electrolysis of their solutions; only Cu and Ag: 2 (B); keyed C (4)
+245,e7e40ad2-7731-11ea-9116-54bef70b159e,B,wrong key,precipitate only in (a) boiling temporary hard water and (b) alum into excess Ba(OH)2 (BaSO4): 2 (D); keyed B (3)
+253,e7da0ad2-7731-11ea-9116-54bef70b159e,A,no correct option,3.6 g FeO = 0.05 mol needs 0.1 mol HCl; options 0.5–1.25 (keyed A 1.00)
