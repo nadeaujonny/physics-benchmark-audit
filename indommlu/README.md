@@ -16,3 +16,5 @@ Other observations: 6995â€“7000 are statistics questions labelled Fisika; 6906â€
 ## Identical questions keyed differently
 
 17 groups of questions with the same text and options carry different keys; most are in the regional-language subjects. Clear cases are in `duplicate_conflicts.csv`.
+
+Reported as https://github.com/fajri91/IndoMMLU/issues/1.
