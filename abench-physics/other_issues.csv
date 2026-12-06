@@ -15,3 +15,7 @@ mid,key,issue
 4,49%,Asks for a power ('热能转化为电能的功率是多少') but the key is the efficiency 0.7·(1 − 300/1000) = 49%.
 157 / 195,22.5,The same problem appears twice (same key).
 117,10,Cylinder pressures printed as 1500 Pa and 100 Pa; the key 10 days needs 1.5×10^7 Pa and 1×10^6 Pa (150 and 10 atm). As written the bottle lasts about 0.001 day.
+47,6340,"The oil's refractive index is not given. Minima at 5000 and 7000 Å give 2nt = 17500 Å, so the key 6340 Å implies n ≈ 1.38."
+96,1.0×10^-3,Amplitude printed as 10×10^3 m with unit field 'A'; the key 1.0×10^-3 matches neither 10^4 m nor a likely intended 10×10^-3 m.
+149,1 g,"A third copy of the triple-point problem (with 284 and 352), but Q is printed as 2.25×10^5 J, which would vaporise everything. The key 1 g fits Q = 0.255 kJ."
+17 / 291 and 196 / 257,,Duplicate problems (consistent keys).
