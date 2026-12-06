@@ -35,6 +35,7 @@ exams_id,subject,grade,key,type,arabicmmlu_id,reason
 28a8e824-7722-11ea-9116-54bef70b159e,Islamic Studies,5,C,wrong,12709,tayammum is done with earth/soil (B); keyed C (flour)
 28a8e826-7722-11ea-9116-54bef70b159e,Islamic Studies,5,D,wrong,12711,"keeping ties of kinship (A) is the cause of blessing in provision and life in the hadith; keyed D (fasting, which also appears as B)"
 28a8e865-7722-11ea-9116-54bef70b159e,Islamic Studies,6,A,wrong,12718,pure (tahur) water is used both in worship and in ordinary use (D); keyed A (worship only)
+28a8e890-7722-11ea-9116-54bef70b159e,Islamic Studies,7,D,wrong,12723,at Hudaybiyyah the Muslims said they had come for Umrah (C); keyed D (Hajj); the identical 12729 is keyed C
 28a8e893-7722-11ea-9116-54bef70b159e,Islamic Studies,7,A,wrong,12726,shortening the prayer requires a journey of about 81 km or more (D); keyed A (18 km or more)
 28a8e8c3-7722-11ea-9116-54bef70b159e,Islamic Studies,8,D,wrong,12732,"the Friday prayer is obligatory on the resident (B), not the traveller; keyed D"
 28a8e8cd-7722-11ea-9116-54bef70b159e,Islamic Studies,8,B,wrong,12741,Mus'ab ibn Umair was martyred at Uhud (C); keyed B (Hunayn)
