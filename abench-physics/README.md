@@ -11,3 +11,5 @@ Source: github.com/inclusionAI/ABench, `Physics/data/Phy_A_fixed_400.csv` (400 h
 - **8 ill-posed items** (`other_issues.csv`): missing data (376 distance, 135 γ, 386 undefined Q, 131 'van der Waals' dropped), a negative distance, no unit, and two duplicated problems, one pair with different keys.
 - **6 probable errors** (`probable_errors.csv`): estimation-style or convention-dependent problems where the key does not follow from the stated data.
 - Taken together, about a third of the sampled problems cannot be answered as keyed. Some of the gap between models (best 43%) and full marks is in the key, not the models.
+
+Reported as [ABench #2](https://github.com/inclusionAI/ABench/issues/2) on 2026-12-05.
