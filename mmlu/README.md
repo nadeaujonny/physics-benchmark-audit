@@ -46,3 +46,12 @@ Follow-up 5 (2026-12-06):
 - Also wrong: econometrics 6 (parsimonious keyed 'too many variables') and 58 (DW near 0 keyed rho near -1), anatomy 55 (foot abduction keyed downward), and college_medicine 88 and 97.
 - No correct option: econometrics 19 and college_medicine 26.
 - Rows are in [other_issues.csv](other_issues.csv).
+
+Follow-up 7 (2026-12-06):
+- Read every item outside the Redux 2.0 sample in professional_medicine (172), high_school_macroeconomics (290) and professional_accounting (182). All computational accounting items were recomputed.
+- professional_accounting: no problems found in the 182 unsampled items.
+- professional_medicine: 48 is broken. The stem is cut after "Rho", and its end has become option A, so the key C ("polycythemia") no longer points at the intended answer (anti-D antibody formation, now D). 118 is internally inconsistent (PTH 200 pg/mL with hypocalcemia). 215 (bupropion + nicotine patch: the label warns of hypertension) and 233 (exertional heat illness: cold-water immersion) are doubtful. 227 has a typo ('3629 kg').
+- high_school_macroeconomics: 3 wrong keys (13, 94, 256) all say expansionary monetary policy lowers net exports, which contradicts the standard open-economy model and item 166 in the same file. 2 items have no correct option (272, 325), and 2 have self-referential options (42, 57). One Redux label looks wrong: 84 (an imported good lowers net exports but leaves GDP unchanged; keyed "both fall").
+- Rows are in [social_professional_issues.csv](social_professional_issues.csv).
+
+[all_issues_by_subject.csv](all_issues_by_subject.csv) merges every row from the CSVs in this folder, sorted by subject and row, with the Redux annotator each subject was assigned to in mmlu-redux#9.
