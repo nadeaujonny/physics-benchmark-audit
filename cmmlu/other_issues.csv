@@ -85,3 +85,4 @@ data/test/college_law.csv,0,2,B,Two options require cumulative punishment: B (fo
 data/test/elementary_chinese.csv,28,30,C,"Pine, bamboo and plum are the Three Friends of Winter, so both 兰 (B) and 菊 (C) do not belong; two correct options."
 data/test/elementary_chinese.csv,52,54,A,"Key A says 魂 has 14 strokes; it has 13 (云 4 + 鬼 9). B (凹, 5 strokes, 4th 横折) is the intended correct statement."
 data/test/chinese_history.csv,239,241,C,"Three options were early-Song measures to rebuild central power (A Bureau of Military Affairs, B Finance Commissioner, C civil officials as prefects); only D (Wang Anshi's 将兵法) is clearly wrong."
+chinese_history,300,302,A,"near-duplicate of item 299 (same stem, different option sets)"
