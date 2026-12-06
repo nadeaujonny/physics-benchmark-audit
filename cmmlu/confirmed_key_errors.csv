@@ -15,3 +15,4 @@ data/test/astronomy.csv,148,150,C (2P/Encke),B (C/2016 R2),"Encke (period 3.3 yr
 data/test/astronomy.csv,149,151,C (bulge),A (disk),"The Sun lies in the Galactic disk, about 8 kpc from the centre, well outside the bulge."
 data/test/electrical_engineering.csv,36,38,D (relative),A (absolute),"The voltage between two points is a potential difference and does not depend on the reference point (电压是绝对量); it is the potential (电位) that is relative."
 data/test/electrical_engineering.csv,69,71,B (open; short),C (short; open),"In superposition a voltage source that is switched off becomes a short circuit and a current source an open circuit; item 28 of the same file keys the voltage-source case correctly (短路线)."
+data/test/high_school_chemistry.csv,87,89,B,A,"B (burning large amounts of firewood is low-carbon living) is false; A (waste cooking oil can be processed into biodiesel and soap) is true. Item 130 of the same file treats the firewood statement as false."
