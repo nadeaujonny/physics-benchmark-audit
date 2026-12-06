@@ -81,3 +81,5 @@ All 305 Croatian physics test questions were also read: 1 wrong key and 1 garble
 All 537 Hungarian physics test questions were read. They are much cleaner than the Bulgarian set: 2 wrong keys (thermal motion keyed to the sea breeze; lever work keyed "closer to the load") and 6 items broken in extraction (two stems reduced to one letter, lost fractions, options that are now identical). Many Croatian physics items are translations of these questions.
 
 All 286 Hungarian chemistry test questions were also read: 3 wrong keys (e.g. 2 dm³ of H2 keyed to need 2 dm³ of O2) and 1 item with two correct options.
+
+All 66 Turkish physics and 115 Turkish chemistry test questions were also read. Most are translations of the Macedonian items. Found 2 wrong keys (the buoyancy error copied from Macedonian, and a displacement item where the translation turned "east" into "south"), 7 items broken by translation or extraction, and 2 with two correct options.
