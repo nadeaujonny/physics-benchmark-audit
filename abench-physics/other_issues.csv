@@ -58,3 +58,4 @@ mid,key,issue
 366,6.3×10^14,Electron mass printed as 9.1×10^-21 kg; the key uses 9.1×10^-31 kg.
 91,8000,Initial capacitance printed as '2θ µF'; the key fits C0 = 20 µF (U_total = U0·C0/C = 8000 V).
 29 / 69,2.06 / 0.01,The same barometer problem twice with different keys; 29's 2.06 cm is right (see 69).
+26,3.27×10^6 W,"The capacitance per unit length is printed as 10 µF/m; the key needs 10 pF/m (balance at I = λc = C0·U·c, so P = U·I). With 10 µF/m, P = 3.27×10^12 W."
