@@ -49,4 +49,10 @@ Also: 2 more items wrong as printed (a lost √2; a charge with no correct optio
 
 Grouping test (plus train/dev) questions by identical stem and option set finds 13 groups whose copies are keyed to different answers. Two are only letter-case artefacts; of the rest, **9 test keys are clearly wrong** (Bulgarian: NaCl solution carriers, a 0.44 eV photoelectron energy keyed 4.18 eV, iodine's lattice, pulsars keyed white dwarfs, Ca(OH)2's use; Italian: 0 °C keyed the ecological optimum; Arabic: Hudaybiyyah keyed Hajj, two camel items) plus one dev key; 3 conflicts need the missing map or a ruling to settle (`duplicate_key_conflicts.csv`).
 
+## 7. Bulgarian physics and chemistry: most answer keys are wrong
+
+All 304 Bulgarian physics and 269 Bulgarian chemistry test questions were read. They are school-leaving exam items (charge carriers, Ohm's law, oxidation states, lattice types) whose answers are not in doubt. **At least 173 physics keys (57%) and 169 chemistry keys (63%) are wrong**, for example "Which particles make up the nucleus?" keyed "proton and electron", "smallest capacitance" keyed 2 µF out of {2 µF, 2·10⁻¹⁰ F, 2 pF, 2 nF}, "formula of quicklime" keyed NaOH, "what is in a fire extinguisher" keyed sulfur dioxide. Items I could not judge (truncated options, missing figures) are counted as correct, so these are lower bounds.
+
+The errors come in whole exam papers (`bulgarian_blocks.csv`, blocks of consecutive ids): 3 physics papers (54 questions) are keyed correctly, while in the other 15 physics papers and all 18 chemistry papers the key matches the correct answer about as often as chance. It looks as if the answer sheets were attached to the wrong papers. The same items appear in `train_bg`, the dev split (11 of 16 sampled dev items wrong) and the multilingual split. Biology, geography and history samples (14 each) were all keyed correctly. List: `bulgarian_physics_chemistry_wrong_keys.csv`.
+
 Reported as https://github.com/mhardalov/exams-qa/issues/4.
