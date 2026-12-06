@@ -3,3 +3,6 @@ data/test/high_school_physics.csv,56,58,A (8 m),"The stem is cut off (第2s内�
 data/test/conceptual_physics.csv,51,53,A,"Asks for the incorrect statement. A is incorrect, but so is B as printed: the wavelength is the distance between points with phase difference 2π, and the item says 2 (π lost)."
 data/test/conceptual_physics.csv,53,55,C,"Two options are true: A (fission and fusion are the two ways to obtain nuclear energy) and C (atomic and hydrogen bombs use fission and fusion)."
 data/test/conceptual_physics.csv,76,78,A,"Asks for the incorrect analogy, but all four are correct as printed. The source question's option also said both waves need a medium to propagate ('传播都需要介质'), which made it wrong; that clause was dropped."
+data/test/astronomy.csv,30,32,C (Yinxu),"Probably wrong: the Taosi site (B, Linfen) is the one usually cited as the oldest confirmed observatory (about 4,100 years); no astronomical observatory has been identified at Yinxu."
+data/test/astronomy.csv,64,66,D,"Asks for the incorrect statement. D is incorrect, but so is B as printed, which puts the Sun about 250,000 light-years from the Galactic centre (it is about 26,000)."
+data/test/astronomy.csv,102,104,A (18),"m = M + 5 log10(d/10 pc) = −8 + 25 = 17 for 1000 kpc, which is not an option."
