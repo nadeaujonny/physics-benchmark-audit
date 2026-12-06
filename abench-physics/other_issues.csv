@@ -12,3 +12,5 @@ mid,key,issue
 329,0.39 A,"Needs the B–H curve of silicon steel at 0.9 T, which is not given. The question also never says what to find (the current)."
 322,93.3 min,Inconsistent data: the stated 114-min period does not fit a 238–439 km orbit (≈ 92 min). Kepler's third law from the given 114 min gives 116.6 min; the key 93.3 uses GM instead.
 267 / 376,2.91×10^-4,The same problem appears twice. In both copies the distance is missing (the key implies 10 km).
+4,49%,Asks for a power ('热能转化为电能的功率是多少') but the key is the efficiency 0.7·(1 − 300/1000) = 49%.
+157 / 195,22.5,The same problem appears twice (same key).

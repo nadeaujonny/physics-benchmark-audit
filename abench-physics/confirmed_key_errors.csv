@@ -18,3 +18,13 @@ mid,key,corrected,reason
 355,54.5 s,5.45 s,"T² − (T − 1)² = T²/3 gives T² − 6T + 3 = 0, so T = 3 + √6 = 5.449 s. The key is ten times too large."
 377,3.21×10^-14 cm^-3,3.22×10^14 cm^-3,n = p/kT = 1.333 Pa/(1.381×10^-23 · 300 K) = 3.22×10^20 m^-3 = 3.22×10^14 cm^-3. The key has the exponent's sign flipped.
 390,774 N,1.12×10^3 N,"μ = 4 g/m. At 528 Hz the wave speed is 2Lf = 528 m/s, so T = μv² = 1115 N. 774 N is the tension at 440 Hz."
+12,0.5001 m,1.0×10^-4 m,The question asks for the change in liquid height: h·(β − 2α)·ΔT = 0.5·(4.0 − 2.0)×10^-5·10 = 1.0×10^-4 m. The key 0.5001 m is the new height.
+69,0.01 m,0.02 m,"Capillary depression 4σ/(ρgd) must stay below 0.1% of p/(ρg), so d ≥ 4σ/(0.001·p) = 4·0.49/(0.001·0.95×10^5) = 0.021 m (Irodov: ≈2 cm)."
+178,0.667×10^-6 m,0.500×10^-6 m,"Reflection maxima for an air gap (half-wave loss at one surface): 2t = (m + ½)λ. With λ1 = 0.4 µm and exactly one more maximum in range, m = 2, so t = 0.5 µm; the other maximum is at 0.667 µm, which is what the key gives."
+192,0.078125,0.0078125,"Bisection on [2,3]: |x* − x6| ≤ (b − a)/2^7 = 1/128 = 0.0078125. The key has an extra 0 dropped (a factor of 10)."
+206,3.10×10^-2 m,3.42 m,"v1 = 0.03/0.004 = 7.5 m/s, v2 = 30 m/s, Δp = ½ρ(v2² − v1²) = 4.22×10^5 Pa, so h = Δp/((ρHg − ρw)g) = 3.42 m. The key fits a flow of 3×10^-3 m³/s with g = 10 and the water column ignored."
+244,18 s,15 s,"First fall √(2h/g) = 4.90 s; with each bounce speed halved, all the bounces together take 2v0/g = 9.80 s; total 14.7 s."
+272,1.0 J/K,0.85 J/K,S_B − S_A = νR·ln(α) − (3/2)νR·ln(β) = 1.2·8.314·(0.693 − 0.608) = 0.85 J/K (Irodov: νR·ln(α/β^{3/2})).
+299,343 mm,396 mm (as written),"1/s = (n − 1)/R − n/s' = 0.33/5.70 − 1.33/24.02 gives s = 396 mm. The key 343 needs n = 1.333; the result is very sensitive to n, and the question states 1.33."
+352,7.5×10^-4 (kg),2.5×10^-4 kg,"At constant volume the vapour mass barely changes, so Q goes into melting: Δm = Q/(L_sub − L_vap) = 0.255/0.34 = 0.75 g melted, leaving 0.25 g of ice. The key is the melted mass. The duplicate problem 284 is keyed 0.25 g."
+382,10 Hz,1.0×10^8 Hz,"ω = 2π×10^8 s^-1, so f = 10^8 Hz."
