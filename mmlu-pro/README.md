@@ -2,6 +2,8 @@
 
 MMLU-Pro (TIGER-Lab, NeurIPS 2024; 12,032 test questions) takes 598 questions from TheoremQA and 541 from SciBench and turns each into a 10-option multiple-choice item. Both sources were audited in this repository ([theoremqa/](../theoremqa/), [scibench/](../scibench/)). This folder checks what happened to those items in MMLU-Pro.
 
+Reported as [MMLU-Pro #85](https://github.com/TIGER-AI-Lab/MMLU-Pro/issues/85) on 2026-12-06.
+
 Data: `TIGER-Lab/MMLU-Pro`, test split, read through the Hugging Face datasets-server on 2026-12-06.
 
 ## What we ran
