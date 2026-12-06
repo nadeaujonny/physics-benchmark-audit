@@ -1,0 +1,7 @@
+file,line_1based,label,correct,source,reason
+gaokao-mathqa,124,A,B,2021 新课标I Q7,"Undo the transforms: shift sin(x − π/4) left by π/3 → sin(x + π/12), then stretch x by 2 → sin(x/2 + π/12), option B. GAOKAO-Bench and the official key give B."
+gaokao-mathqa,206,C,A,2013 新课标II Q2,"z = 2i/(1 − i) = 2i(1 + i)/2 = −1 + i, option A (official key A)."
+gaokao-mathqa,87,C,D,2014 新课标I Q2,"(1+i)³/(1−i)² = (−2+2i)/(−2i) = −1 − i, option D (official key D)."
+gaokao-physics,28,A,AD,2014 新课标II Q19,"Multiple-answer question; D (the field points in the direction of steepest potential drop) is also correct. Official key AD."
+gaokao-chemistry,158,B,D,2019 全国II Q7,"Asks for the false statement: ancient wax is a fatty-acid ester, not a high polymer, so D is false. Official key D."
+gaokao-biology,9,B,C,2019 全国I Q2,"Needs labelled Phe (3), poly-U template (4) and a DNA/mRNA-free lysate (5), option C. Official key C."

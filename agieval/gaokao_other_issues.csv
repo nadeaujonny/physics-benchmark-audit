@@ -1,0 +1,3 @@
+file,line_1based,label,issue
+gaokao-mathqa,133,D,"2017 新课标I Q9: every option now reads 伸长 (stretch) and 向右 (right); the original D is 缩短到原来的1/2 … 向左平移 π/12. As written no option is correct."
+gaokao-mathqa,310,B,"Set A should be {1, 3, √m}; it reads {1, 3, √π}, so 'm = 0 or 3' no longer follows."

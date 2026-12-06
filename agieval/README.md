@@ -13,3 +13,10 @@ Reported as [AGIEval #31](https://github.com/ruixiangcui/AGIEval/issues/31) on 2
 - **5 ill-posed items** (`aqua_rat_other_issues.csv`).
 - Random sample alone: 4 of 30 wrong (13%, 95% CI 4–31%).
 - SAT-Math labels all agree with the College Board explanations included in the data.
+
+## Gaokao sets (added later the same day)
+- Matched AGIEval's gaokao-mathqa, gaokao-physics, gaokao-chemistry and gaokao-biology items against GAOKAO-Bench (OpenLMLab), which carries the official keys and worked analyses (162, 39, 48 and 90 matches at ≥ 0.8 text similarity).
+- **6 wrong labels** (`gaokao_key_errors.csv`): 3 math (each re-solved), 1 physics (a multiple-answer key reduced to one letter), 1 chemistry, 1 biology.
+- A random sample of 20 of the 188 unmatched mathqa items: all labels right, but 2 have garbled text (`gaokao_other_issues.csv`).
+- GAOKAO-Bench itself: every objective key agrees with its own analysis (two analyses end with a typo'd letter, keys correct), and the math fill-in answers agree with their analyses.
+- AGIEval `math.jsonl` (1,000 MATH test items): every `answer` equals the `\boxed{}` answer of its solution.
