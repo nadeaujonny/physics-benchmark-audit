@@ -8,3 +8,8 @@ mid,subid,key,correct,issue
 63,3,2.6,2.7,"I0 = 2.672 µA, so 2.7 to 2 s.f. The key misses by 2.7%."
 80,2,−2,none,"For a Galilean telescope the separation is f1 + f2 with f2 < 0. A separation of 17 cm with f1 = 15 cm needs f2 = +2 cm, which is not a diverging eyepiece. The variant is impossible."
 80,3,−9,none,"Same: a separation of 23 cm with f1 = 14 cm needs f2 = +9 cm."
+96,3,1.5×10^2 eV,1.5×10^3 eV,"Average energy per turn = Φ_max/t: 1.8 Wb / 1.2 ms = 1500 V. The other variants (4.2, 3.2, 6.2 ms → 430, 560, 290 eV) scale correctly; this key's exponent is off by one."
+4,1–3,8.81×10^22 / 8.81×10^20 / 8.81×10^19,7.94×10^22 / 7.94×10^20 / 7.94×10^19 (by the base key's own model),"The base key (7.94×10^22 s^-1) matches the one-way flux (1/6)·n·v̄·A. Doubling the tube length leaves the midpoint density unchanged, and changing A just scales the flux, so the variants should carry the same mantissa 7.94. All three are keyed 8.81 (11% higher)."
+39,0–3,0.53′ / 0.0403 / 0.0353 / 0.0303,"5.2′ (base, as written)","Angular separation = 2sin(A/2)·(dn/dλ)·Δλ / sqrt(1 − n²sin²(A/2)) = 1.898 · 956 cm^-1 · 8.4×10^-7 cm = 1.52×10^-3 rad = 5.2′. The base key is ten times smaller, and the variants (dn/dλ = 800, 700, 600) are another factor of 11 smaller than the base scaled down."
+85,1–3,43.6° / 46.37° / 50.19°,42.8° / 47.4° / 51.1°,"cos φ = P/(UI) = 1760/(240·10), 1760/(260·10), 1760/(280·10). The variant keys are 1–2% off; subid 0 (220 V → 36.9°) is right."
+78,3,52.3 min,59.8 min,Same radius as Earth but half the gravity: t = π·sqrt(R/g′) = π·sqrt(6.4×10^6/4.9) = 3590 s = 59.8 min. Subids 0–2 are right.
