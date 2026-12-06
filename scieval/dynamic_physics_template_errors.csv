@@ -1,0 +1,5 @@
+template_first_index,items,question,issue
+240,240-249,"Square loop of side a carrying I: field at the center","All 10 keys are half the correct value 2√2·μ0·I/(πa) (e.g. 240: a = 8 m, I = 9 A gives 12.73e-7 T; keyed 6.36e-7 T). The correct value is not among the options."
+230,230-239,"Rectangular loop a × b carrying I: field at the center","All 10 keys are 0.45–0.50 of the correct value 2μ0·I·√(a² + b²)/(πab) (e.g. 230: 4 m × 8 m, 3 A gives 6.71e-7 T; keyed 3.18e-7 T). The correct value is not among the options."
+350,350-359,"Circular coil of N turns, radius R, current I: field at the center","All 10 keys are 1/π of the correct value μ0·N·I/(2R), i.e. they use μ0·N·I/(2πR) (e.g. 350: 57 turns, 4 cm, 4 A gives 3.58 mT; keyed 1.14 mT). In 359 the correct value (0.71 mT) is option A, keyed B; in the other 9 it is not among the options."
+720,720-729,"Heat pump: COP from the heat taken from the cold reservoir and the heat exhausted to the hot one","In all 10 the heat exhausted to the hot reservoir is smaller than the heat taken in (e.g. 1429 J in, 541 J out), which violates energy conservation; the key is Qc/(Qc − Qh)."

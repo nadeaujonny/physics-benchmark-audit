@@ -12,4 +12,12 @@ Chemistry (643 SocraticQA items in the same split): a seeded random sample of 40
 
 Biology (254 SocraticQA items): a seeded random sample of 30 (seed 20261205). 1 wrong key: 539 keys "Genetic drift doesn't affect the Hardy-Weinberg equilibrium", but drift in a finite population is one of the forces that break it. 2 doubtful: 383 keys lysogeny ("remains dormant") as what happens in viral replication; 384 keys "by being warm-blooded" over "blubber for insulation" for how whales control temperature.
 
+## Dynamic physics subset (`dynamic_phy.json`)
+
+890 generated items: 89 question templates × 10 numeric variants. 27 templates whose answer follows from one standard formula (270 items) were checked with `dynamic_physics_check.py` (a key counts as right when it equals the computed value up to a power-of-ten unit factor) plus the heat-pump template by hand:
+
+- **3 templates are keyed with a wrong formula, so all 30 of their items are wrong** (`dynamic_physics_template_errors.csv`): the field at the center of a square loop (keys are exactly half), of a rectangular loop (keys about half), and of a multi-turn circular coil (keys are 1/π of μ0NI/2R). In 29 of the 30 the correct value is not among the options.
+- **1 template is physically impossible** (10 items): the heat pump exhausts less heat to the hot reservoir than it takes from the cold one.
+- The other 23 templates (230 items) are consistent; 3 items of the specific-heat template differ only by option rounding to two decimals.
+
 Reported as https://github.com/OpenDFM/SciEval/issues/2.
