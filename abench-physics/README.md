@@ -1,9 +1,9 @@
 # ABench-Physics (inclusionAI, 2025)
 
-Source: github.com/inclusionAI/ABench, `Physics/data/Phy_A_fixed_400.csv` (400 hard physics problems rewritten by DeepSeek-R1, with numeric answers graded at 1% tolerance) and `Phy_B_dynamic_100.csv` (100 of them in 4 number variants each). The README says every problem was solved by physicists. The best model in the paper scores 43%.
+Source: github.com/inclusionAI/ABench, `Physics/data/Phy_A_fixed_400.csv` (400 hard physics problems rewritten by DeepSeek-R1, with numeric answers graded at 1% tolerance) and `Phy_B_dynamic_100.csv` (100 different problems, each in 4 number variants; a model must get all 4 right). The README says every problem was solved by physicists. The best model in the paper scores 43%.
 
 ## What we ran
-1. **Dynamic set:** compared variants whose answers did not change (21 pairs). Each is legitimate: the changed numbers cancel (e.g. m and k scaled together).
+1. **Dynamic set:** compared variants whose answers did not change (21 pairs): each is legitimate, since the changed numbers cancel (e.g. m and k scaled together). We also solved all 4 variants of 8 problems (15, 28, 58, 62, 63, 79, 80, 94). **3 of the 8 have wrong or impossible variants** (`dynamic_set_issues.csv`): 62's base key is μ_r where the question asks for μ, and its variants scale the wrong way (4979, 49699, 496999 instead of 49.7, 4.97, 0.497); 63's variants miss by 1–3%; 80's variants 2–3 need a converging 'diverging' eyepiece. Under the all-4-correct rule these problems cannot be solved.
 2. **Static set:** a seeded random sample of 70 problems (pandas `sample(78, random_state=20261205)`, first 70), each solved by hand or numerically. 58 were judged; 12 needed more time than we had (394, 33, 137, 18, 167, 128, 183, 298, 285, 36, 276, 51).
 
 ## Results on the sample
