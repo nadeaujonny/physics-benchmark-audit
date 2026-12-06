@@ -1,4 +1,4 @@
-line,label,correct,in_options,reason
+index_0based,label,correct,in_options,reason
 20,C (24),120,no,"Profit is 25% of the $100 selling price = $25 a bag; 3000/25 = 120. The solution takes 125% of 100 as the profit."
 32,B (1120),280,no,"Each half of an a×b sheet has perimeter a + 2b = 48 and 2a + b = 66, so a = 28, b = 10, area 280. The solution uses half-perimeters."
 64,D (10),4 = B,yes,"n + C(n,2) ≥ 10 first holds at n = 4 (4 + 6 = 10)."

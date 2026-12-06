@@ -1,4 +1,4 @@
-line,label,issue
+index_0based,label,issue
 59,C,"Five consecutive odd numbers sum to 5m with m odd, so the sum divided by 10 is never an integer; the solution uses four numbers."
 112,C,"Winning 20 matches while losing 30% gives 28.57 matches in total, not an integer; the solution's arithmetic (20/0.7 = 14) is wrong."
 115,C,"'Travel 700 m high in 40 s' is turned into passing a 700 m object; the question doesn't say so."
