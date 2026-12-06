@@ -30,3 +30,6 @@ mid,key,issue
 78,1.4×10^11,Same garbled distance as 57 (a = 1.75×10^4 R0); the key needs 1.75×10^9 R0.
 72,199 km,"With one end open and one measurement, the fault resistance is unknown, so the position is undetermined. (The source problem has a second measurement.)"
 23 / 323,40,Duplicate problems (consistent keys).
+334,−18.8 cm/s,"Same as 168: the phase at t = 0 is not given, so the velocity at 0.5 s is undetermined."
+67,5.7×10^7,Asks to 'write the differential equation for H' but expects a number (unit field 'E').
+315,3,"Distance printed as 1.5 µm; the key, 3 µm displacement amplitude, fits r = 1.5 m. The answer's unit is missing."
