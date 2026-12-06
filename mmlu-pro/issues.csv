@@ -1,0 +1,48 @@
+question_id,src,source_item,type,mmlu_pro_key,should_be,reason
+8419,theoremQA-Math,TheoremQA jianyu_xu/Lah_number_3,wrong key (introduced),B: 720,F: 1800,"6 people into 2 unlabeled non-empty teams, members ordered: Lah number L(6,2) = C(5,1)·6!/2! = 1800. The TheoremQA key is 1800."
+8630,scibench-calculus,SciBench calculus 6.2.43,wrong key (introduced),J: 1050 cm^3,I: 1110 cm^3,"Midpoint rule with 5 slabs of width 3 cm uses areas 18, 79, 106, 128, 39: 3·370 = 1110. The SciBench key is 1110."
+8762,scibench-calculus,SciBench calculus 8.1.37,wrong key (introduced),B: 198.7 m,F: 209.1 m,Arc length of y = 180 − x²/45 from x = 0 to 90 is 209.1 m (SciBench key). Also noted in arXiv 2605.30504.
+8933,theoremQA-Math,TheoremQA mingyin/stopping-time1,wrong key (introduced),"E: [0, 1, 1]","D: [1, 1, 1]","Sum, max and min of two (non-negative) stopping times are stopping times; the TheoremQA key is [1, 1, 1]."
+8955,theoremQA-Math,TheoremQA wenhuchen/series_convergen2,no correct option (introduced),D: 0,none,"Yes/no question (does the series converge?) given numeric options plus ""The series diverges"". It converges (TheoremQA key: yes). No option says so; the sum is −0.575 from n = 0 or 0.425 from n = 1, neither offered."
+8000,scibench-stat,SciBench stat Problem 1.2.11,no correct option (introduced),E: 0.00539,none,Asks in how many ways 9 people can be lined up: 9! = 362880 (SciBench key). All ten options are probabilities near 0.005.
+8536,scibench-stat,SciBench stat 5.4-19,no correct option (introduced),F: 5,none,"Asks a probability: P(Gamma(3, mean 2) ≤ 6) = 1 − e^−3(1 + 3 + 4.5) = 0.5768 (SciBench key). The options are the integers 1–10."
+4355,scibench-chemmc,SciBench chemmc 1-37,no correct option (introduced),F: 1.69e-28 kg,none,"Asks for the ground-state energy, first Bohr radius, and the energy and frequency of the n = 1 → 2 transition of a muonic atom. All options are masses; the key is the reduced mass, which the question does not ask for."
+9951,theoremQA-Physics,TheoremQA panlu/center_of_mass1,wrong key (inherited from source),C: 1.0,F: 9.0,900·6.0 = 600·x gives 9.0 m. The key is Ramon's final coordinate.
+8738,theoremQA-Math,TheoremQA wenhuchen/green2,wrong key (inherited from source),C: −75.396,F: 0,∮ y³dx + x³dy = ∬(3x² − 3y²)dA = 0 on a disk centred at the origin. −24π is the value for x³dy with a minus sign.
+8078,theoremQA-Math,TheoremQA wenhuchen/curvature1,wrong key (inherited from source),G: 0.16,B: 0.13,|r′×r″|/|r′|³ = 0.1328 at t = 4π/3.
+7869,theoremQA-Math,TheoremQA tonyxia/divisibility6,wrong key (inherited from source),G: 3,H: 7,"Brute force over a, b in 0–9: 7 pairs make 30a0b03 divisible by 13."
+8412,theoremQA-Math,TheoremQA tonyxia/divisibility4,wrong key (inherited from source),D: 13,I: 17,(n+1)(n+2) divisible by 6 for 17 values of n in 1–25.
+4182,scibench-atkins,SciBench atkins e2.12(a)(b),wrong key (inherited from source),C: 22 J/K/mol,E: 30 J/K/mol,Asks C_p: 229 J/(3.0 mol · 2.55 K) = 29.9. 22 is C_V (keys of the C_V and C_p items swapped in SciBench).
+9838,theoremQA-Physics,TheoremQA maxku/basic-electronics-6-3,"wrong key, no correct option (inherited from source)","G: [2.0, 1.32]","[1.32, 2.0] (not offered)","Asks [P_r, P_a]; P_r = 1.32 kVAR, P_a = 2 kVA; the key lists them reversed."
+9327,theoremQA-Physics,TheoremQA wenhuchen/relativity2,"wrong key, no correct option (inherited from source)",A: 4.2,95.8 km (not offered),Asks the altitude of decay; 4.2 km is the distance travelled.
+10066,theoremQA-Physics,TheoremQA wenhuchen/optics7,"wrong key, no correct option (inherited from source)",D: 1.8,0.69 (not offered),"Convex mirror R = 45.0 cm, object at 10 cm: m = 0.69."
+10267,theoremQA-Physics,TheoremQA xueguangma/physics_current_and_resistance,"wrong key, no correct option (inherited from source)",G: 2.5,0.0025 Ω (not offered),R = ρL/(π(ro² − ri²)) = 2.5e-3 Ω; the key drops the 1e-3.
+574,theoremQA-Finance,TheoremQA xueguangma/dividend_discount_model_3,"wrong key, no correct option (inherited from source)",G: 22.11,21.11 (not offered),1.90/0.09 = 21.11.
+833,theoremQA-Finance,TheoremQA xueguangma/amortization,"wrong key, no correct option (inherited from source)",H: 4638.83,377.32 (not offered),Asks the monthly payment; 4638.83 is the annual payment.
+8300,theoremQA-Math,TheoremQA jianyu_xu/Stirling_number_second_kind_4,"wrong key, no correct option (inherited from source)",A: 26335,34105 (not offered),"S(10,4) = 34105."
+8938,theoremQA-Math,TheoremQA jianyu_xu/Stirling_number_first_kind_2,"wrong key, no correct option (inherited from source)",G: 225,274 (not offered),"c(6,2) = 274."
+8316,theoremQA-Math,TheoremQA wenhuchen/Birg_vieta2,"wrong key, no correct option (inherited from source)",I: −1,−1.167 (not offered),Real root of x⁵ − x + 1 = 0 is −1.1673.
+8318,theoremQA-Math,TheoremQA mingyin/random-walk2,"wrong key, no correct option (inherited from source)",I: 0.01234567,0.004115 (not offered),P(max ≥ 5) = (1/3)^5 = 0.004115.
+8211,theoremQA-Math,TheoremQA jianyu_xu/Chinese_Remainder_Theorem_4,"wrong key, no correct option (inherited from source)",A: 17,5 (not offered),"5 ≡ 1 mod 4, 2 mod 3, 5 mod 7."
+7758,theoremQA-Math,TheoremQA wenhuchen/cauchy_residue3,"wrong key, no correct option (inherited from source)",A: −0.3926,−1.5708 (not offered),See TheoremQA issue #6.
+8510,theoremQA-Math,TheoremQA wenhuchen/ODE1,"wrong key, no correct option (inherited from source)",I: 19.095,17.862 (not offered),See TheoremQA issue #6.
+8944,theoremQA-Math,TheoremQA wenhuchen/chain_rule1,"wrong key, no correct option (inherited from source)",G: 0.3017,0.2658 (not offered),See TheoremQA issue #6.
+8310,theoremQA-Math,TheoremQA wenhuchen/Schwarz_lemma1,"wrong key, no correct option (inherited from source)",E: 1.9221,1.1658 (not offered),See TheoremQA issue #6.
+3730,scibench-matter,SciBench matter 64.5(a),"wrong key, no correct option (inherited from source)",D: −6.42 kJ/mol,−5.92 (not offered),See SciBench issue #10.
+9137,scibench-class,SciBench class Problem 3.2,"wrong key, no correct option (inherited from source)",D: 6.9e-2 s,ν0 = 1.59 Hz (not offered),Asks the natural frequency ν0 = (1/2π)√(k/m) = 1.59 Hz; options are times.
+10226,scibench-thermo,SciBench thermo 18.14,"wrong key, no correct option (inherited from source)",D: 1.43e24,7.4e3 per minute (not offered),10 mg of U-238 gives about 7.4e3 decays per minute.
+3899,scibench-matter,SciBench matter 66.5(a),"wrong key, no correct option (inherited from source)",E: 12 kJ,13.5 kJ (not offered),ΔG = VΔp = (35/0.789 cm³)(2999 atm) = 13.5 kJ. Same question as 4103.
+4103,scibench-atkins,SciBench atkins e3.18(a),"wrong key, no correct option (inherited from source)",H: 12 kJ,13.5 kJ (not offered),Same as 3899.
+8099,scibench-stat,SciBench stat 5.3-15,"wrong key, no correct option (inherited from source)",J: 0.0384,0.3844 (not offered),Decimal slip in the source key.
+4272,scibench-atkins,SciBench atkins e2.12(a)(a),"wrong key, no correct option (inherited from source)",A: 30 J/K/mol,21.6 ≈ 22 (not offered),Asks C_V; 30 is C_p (see 4182).
+4101,scibench-atkins,SciBench atkins e2.20(a)(b),"wrong key, no correct option (inherited from source)",D: 205 K,0.205 K (not offered),"Calorimeter constant 1.58 kJ/K; 10 mg phenol releases 0.325 kJ, ΔT = 0.205 K."
+9841,theoremQA-Physics,TheoremQA panlu/shock_wave1,unanswerable (inherited),I: 560,—,"The speed of sound is missing (""where the speed of sound is How long…""); 560 m/s is the plane's speed, not a time."
+9950,theoremQA-Physics,TheoremQA wenhuchen/relativity3,wrong key? (inherited),E: 4.32,F: 4.96 as literally asked,"Asks the interval observer S measures, which the question gives (4.96 µs); 4.32 µs is the proper time."
+7873,theoremQA-Math,TheoremQA wenhuchen/Graffe's_root1,key not reproducible (inherited),A: 1,H: 0?,x³ − 2x + 2 has roots −1.769 and 0.885 ± 0.590i; their sum is 0.
+8431,scibench-stat,SciBench stat 5.2-13,ill-posed (inherited),G: 0.5117,—,"Asks G(y1, y2) but gives no values of y1, y2."
+8514,theoremQA-Math,TheoremQA wenhuchen/line_integral2,ill-posed (inherited),G: 7.333,—,No interval for t; the key is for 0 ≤ t ≤ 2.
+8936,theoremQA-Math,TheoremQA wenhuchen/derivative3,ill-posed (inherited),G: −4.0,—,"Garbled (x = 4cos t, y = 8 sin x); no reading gives −4."
+9373,scibench-fund,SciBench fund 3.01,unit (inherited),G: 4.8 m,4.8 km (not offered),Displacements are in km; the keyed option says m.
+3816,scibench-matter,SciBench matter 2.1(a),typo (inherited),H: 48 mJ,39.7 mJ as written (not offered),Question gives g = 8.91 m/s² (typo for 9.81); the key uses 9.81.
+3638,scibench-matter,SciBench matter 2.7(a),non-relativistic key (inherited),H: 1.88e8 m/s,1.64e8 m/s (not offered),"Electron through 100 kV: γ = 1.196, v = 1.64e8 m/s; the key is the non-relativistic value."
+4173,scibench-matter,SciBench matter 49.1(a),key not reproducible (inherited),H: 5.9e-4 T,G: 9.3e-4 T?,"For ¹H, B1 = π/(γτ) = 9.4e-4 T for a 12.5 µs 180° pulse."

@@ -20,4 +20,4 @@ wenhuchen/cauchy_residue3.json,Math,-0.3926,-1.5708,"Only z = 2 lies inside |z �
 elainewan/math_algebra_6_4.json,Math,-3,0,"[[1,2,3],[4,5,6],[7,8,9]] is singular (row 3 = 2·row 2 − row 1); det = 0."
 wenhuchen/ODE1.json,Math,19.095,17.862,"(y/t²)' = t² sin 2t − 1 + 4t with y(π) = 3π⁴/2 gives y/t² = 2.5t² − t + π − 1/2 at t = π/2, so y(π/2) = 17.862 (numerical integration agrees)."
 wenhuchen/chain_rule1.json,Math,0.3017,0.2658,"dz/dx = e^u·2(1+x)/(1 + e^{2u}) with u = 2 at x = 0: 2e²/(1+e⁴) = 0.2658 (finite difference agrees)."
-mingyin/Schwarz_lemma1.json,Math,1.9221,1.1658,"g(z) = f(z)/(z e^z) has |g| ≤ 1 on |z| = 1, so |f(z)| ≤ |z||e^z| = 0.7071·1.6487 = 1.1658 at (1+i)/2, attained by f = z e^z."
+wenhuchen/Schwarz_lemma1.json,Math,1.9221,1.1658,"g(z) = f(z)/(z e^z) has |g| ≤ 1 on |z| = 1, so |f(z)| ≤ |z||e^z| = 0.7071·1.6487 = 1.1658 at (1+i)/2, attained by f = z e^z."

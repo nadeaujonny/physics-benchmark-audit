@@ -1,7 +1,7 @@
 id,field,key,issue
 panlu/shock_wave1.json,Physics,560,"The speed of sound is missing from the question ('where the speed of sound is How long...') and the unit says m/s for a time. 560 m/s is the plane's speed; the time asked is about 20.5 s with the source's 320 m/s."
 wenhuchen/relativity3.json,Physics,4.32,"Asks for the interval S measures, which the question gives (4.96 µs). 4.32 µs is the proper time sqrt(4.96² − (730 m/c)²); the second observer of the source problem was lost."
-wenhuchen/quantum5.json,Physics,4.1e-08,"Exact transmission is 4.38e-8 (κL = 9.165). The key carries the source's rounded κL, and 4.38e-8 is 7% off, outside the 4% tolerance of the eval."
+tonyxia/quantum5.json,Physics,4.1e-08,"Exact transmission is 4.38e-8 (κL = 9.165). The key carries the source's rounded κL, and 4.38e-8 is 7% off, outside the 4% tolerance of the eval."
 maxku/cv-videoprocessing1-digital-video.json,EECS,417,"Asks for 'Gbytes'. 1920·1080·2 bytes · 30 · 3600 = 4.48e11 bytes = 448 GB; 417 is the value in GiB, 7% away (outside the 4% tolerance)."
 maxku/cv-videoprocessing2-digital-video.json,EECS,69.6,"Asks for 'Mbits/s'. 352·288·24·30 = 73.0 Mbit/s; 69.6 is the value in Mibit/s, 4.9% away (outside the 4% tolerance)."
 maxku/ipnetwork12-tcp-RTO.json,EECS,114.28,"Convention-dependent: the key updates RTTD with the new RTTs (Forouzan's order). Jacobson's paper and RFC 6298 use the deviation from the old estimate, which gives 121.1 ms, 6% away."

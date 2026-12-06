@@ -1,0 +1,17 @@
+# MMLU-Pro: items taken from TheoremQA and SciBench
+
+MMLU-Pro (TIGER-Lab, NeurIPS 2024; 12,032 test questions) takes 598 questions from TheoremQA and 541 from SciBench and turns each into a 10-option multiple-choice item. Both sources were audited in this repository ([theoremqa/](../theoremqa/), [scibench/](../scibench/)). This folder checks what happened to those items in MMLU-Pro.
+
+Data: `TIGER-Lab/MMLU-Pro`, test split, read through the Hugging Face datasets-server on 2026-12-06.
+
+## What we ran
+1. Every one of the 1,139 TheoremQA/SciBench items was matched to its source question by text overlap (1,114 matched at ≥ 70% of 15-character windows).
+2. For the 1,112 matched items with a numeric source answer, the value of MMLU-Pro's keyed option was compared with the source key (2% tolerance). The 28 mismatches were read by hand: 18 are a different sub-part of the same textbook problem or a deliberately rewritten question whose key is right; 2 are source errors MMLU-Pro fixed; 1 is a source error carried over; 7 are errors introduced by MMLU-Pro (an eighth, the muonic-atom item, was found in step 3).
+3. Every wrong or unusable source key we had reported for TheoremQA and SciBench was looked up in MMLU-Pro.
+
+## Results (`issues.csv`, 47 rows)
+- **Errors MMLU-Pro introduced: 8.** In 4 the source key is right and the correct value is one of the options, but another letter is keyed (Lah number 720 for 1800; CAT-scan volume 1050 for 1110; parabola arc length 198.7 for 209.1, also noted in arXiv 2605.30504; stopping times [0,1,1] for [1,1,1]). In 4 the conversion produced options that cannot answer the question (a convergence yes/no question with numeric options; a count of 9! = 362880 with options that are probabilities; a probability of 0.5768 with options 1–10; a muonic-atom energy/frequency question whose options are masses).
+- **Source errors carried over: 29 of the 34 wrong keys we found in TheoremQA and SciBench appear in MMLU-Pro still wrong.** In 6 the correct value is among the options (e.g. center_of_mass1: keyed 1.0, option F is 9.0). In 23 it is not, so no option is correct. MMLU-Pro fixed 5 (TheoremQA math_algebra_6_4 and Poisson_process1 — the latter by changing the rate in the question to fit the key; SciBench stat 1.4.5, stat 5.3-3 and atkins p1.27(a)).
+- **10 more inherited problems**: unanswerable or ill-posed questions (missing speed of sound, missing interval, missing y1/y2, garbled text), a unit error, a typo in g, a non-relativistic key, and two keys we could not reproduce.
+
+Not checked: the 25 items that matched no source question well, items whose source answer is not a number (lists, booleans) beyond those listed, and the 6,810 MMLU and 4,083 STEM-website items.
