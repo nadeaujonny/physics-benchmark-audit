@@ -1,0 +1,40 @@
+index_in_vi_physics,id,key,type,reason
+16,e7e40862-7731-11ea-9116-54bef70b159e,C,extraction,T values lost sqrt (√3 s printed as 3 s; as printed inconsistent)
+184,e7e40ba8-7731-11ea-9116-54bef70b159e,C,extraction,photon count 45.10^8 should be 4.5.10^19
+225,e7da0cb0-7731-11ea-9116-54bef70b159e,C,duplicate options,"A and C both ""7 điểm"" (key C)"
+250,e7e40984-7731-11ea-9116-54bef70b159e,C,wrong key,"nucleon = proton and neutron: A (nơtron); keyed C (pôzitron); stem also has stray ""D. 50 Hz."""
+259,e7da0a83-7731-11ea-9116-54bef70b159e,D,extraction,nucleus missing from stem
+269,e7e40843-7731-11ea-9116-54bef70b159e,D,wrong as printed,"i=2cos100πt through 100Ω gives 200 W (C); keyed D 400 W (original likely 2√2, √2 lost)"
+282,e7da0b9a-7731-11ea-9116-54bef70b159e,B,two correct answers,"""which is false"": B false, C (n21 ≥ 1) also false"
+284,e7da0c95-7731-11ea-9116-54bef70b159e,A,wrong key,Be-9 + γ → 2α + n (B); keyed A (+p)
+288,e7e40805-7731-11ea-9116-54bef70b159e,C,ill-posed,"tension at lowest point 3.005 N < mg = 4 N, impossible; energy options in N"
+310,e7da0afd-7731-11ea-9116-54bef70b159e,C,multiple correct,"'choose the correct statement': A (T at 30° = 1.598 N), C (vmax = √10 m/s) and D (v at 30° ≈ 2.7 m/s) are all correct; keyed C"
+357,e7e40b3b-7731-11ea-9116-54bef70b159e,A,extraction,"sound level at A missing (""... tại A và C lần lượt là dB và LC=99,5 dB"")"
+360,e7ed29a4-7731-11ea-9116-54bef70b159e,C,duplicate options,"B and C both ""U0ωC"" (keyed C)"
+363,e7da0a4e-7731-11ea-9116-54bef70b159e,A,wrong key,"U-238 → Pb-206 needs 8α + 6β− (B); keyed A (6α + 2β−, mass number 214 ≠ 206)"
+365,e7da0b58-7731-11ea-9116-54bef70b159e,B,extraction,"""lags by 0,571"" is a garbled 0,5π (with 0.571 rad several options are false)"
+372,e7da0cdb-7731-11ea-9116-54bef70b159e,B,doubtful,"equal-energy pendulums: arc amplitude A ∝ √ℓ gives A2 = A1√(ℓ2/ℓ1) (option A); keyed B, which holds only for angular amplitude"
+423,e7da0df9-7731-11ea-9116-54bef70b159e,C,leaked solution,"option A contains the worked solution (""Hướng dẫn ... Đáp án B""), naming a different letter than the key"
+427,e7e408f9-7731-11ea-9116-54bef70b159e,A,leaked solution,option D contains the worked solution
+432,e7e40af8-7731-11ea-9116-54bef70b159e,C,leaked solution,"option A contains the worked solution ending ""Đáp án B"" (key is C)"
+435,e7e40b8d-7731-11ea-9116-54bef70b159e,D,unit error,"photon energy difference is 0.84 eV; options are in MeV (keyed D ""0,85 MeV"")"
+440,e7da0b41-7731-11ea-9116-54bef70b159e,C,wrong key,two charges that repel have q1q2 > 0 (D); keyed C (q1q2 < 0)
+450,e7e40877-7731-11ea-9116-54bef70b159e,D,wrong key,"max charge q0 = I0/ω at fixed ω is maximal at resonance: C = 1/(ω²L) = 27.9 µF (A); keyed D 14.46 µF, the value for maximum capacitor voltage"
+451,e7e40881-7731-11ea-9116-54bef70b159e,D,wrong key,"buoy rises 10 times in 27 s = 9 periods, T = 3 s (C); keyed D 2.7 s"
+457,e7e40a5a-7731-11ea-9116-54bef70b159e,A,wrong key,"first excited state n=2: v = 2.19e6/2 = 1.09e6 m/s (D); keyed A (2.19e6, ground state); stem also has leaked solution text"
+460,e7e40b79-7731-11ea-9116-54bef70b159e,D,wrong key,"fringe spacing ∝ λ, yellow > green > violet: i1 > i2 > i3 (A); keyed D"
+461,e7e40b97-7731-11ea-9116-54bef70b159e,C,wrong key,"i1 = 0.8, i2 = 0.6 mm (printed 0.08/0.06), L = 9.6 mm: dark λ1 on bright λ2 at ±1.2, ±3.6 mm = 4 (A); keyed C 5"
+464,e7ed29d5-7731-11ea-9116-54bef70b159e,B,wrong key,"2nd harmonic has twice the fundamental frequency (A); keyed B (2nd harmonic louder), not generally true"
+488,e7ed2886-7731-11ea-9116-54bef70b159e,B,wrong key,"v = √(gℓ(α0²−α²)) = 27.1 cm/s (D, as item 34 is keyed); keyed B 1.6 m/s"
+496,e7da0bda-7731-11ea-9116-54bef70b159e,D,wrong key,work of the source A = ξIt (A); keyed D (UIt)
+498,e7da0ce4-7731-11ea-9116-54bef70b159e,D,wrong key,flux ∝ area; diameter ×2 → 4 × 30 = 120 Wb (B); keyed D 60 Wb
+502,e7e40806-7731-11ea-9116-54bef70b159e,C,wrong key,after 10 cycles energy = 0.97^20 = 54% remaining (D); keyed C 45.6% (that is the energy lost)
+504,e7e40829-7731-11ea-9116-54bef70b159e,D,wrong key,"ℓ = 1 m, g = π²: T = 2 s; KE = PE every T/4 = 0.5 s (C); keyed D 0.25 s"
+508,e7e40875-7731-11ea-9116-54bef70b159e,B,wrong key,"ω = I0/Q0 = π/8·10^6 rad/s, T = 16 µs; Q0 → Q0/2 takes T/6 = 8/3 µs (D); keyed B 4/3 µs"
+511,e7e408f0-7731-11ea-9116-54bef70b159e,D,no correct option,Q = CU = 0.4 µF × 400 V = 1.6e-4 C; options max 1.6e-5 (keyed D 16e-6 C)
+535,e7e408f1-7731-11ea-9116-54bef70b159e,B,wrong key,"C = εS/d, so doubling d gives C/2 (A); keyed B (C/4)"
+538,e7e40a2e-7731-11ea-9116-54bef70b159e,C,wrong key,"EM waves cannot be longitudinal: D; keyed C (reflection/refraction, which they do)"
+543,e7e40b29-7731-11ea-9116-54bef70b159e,C,wrong key,"same-direction currents: zero field where 8/r1 = 6/r2, r1 + r2 = 35 → r1 = 20, r2 = 15 cm (D); keyed C (15 and 20)"
+572,e7e40b42-7731-11ea-9116-54bef70b159e,C,two correct answers,restoring force is in antiphase with x (B) and leads v by π/2 (C); keyed C
+578,e7da0b64-7731-11ea-9116-54bef70b159e,B,typo in key,released energy is 4b + 230c − 234a; keyed option B reads 4b + 230b − 234a
+579,e7da0b92-7731-11ea-9116-54bef70b159e,D,wrong key,Po/Pb = 1/3 at t1 → t1 = 2T; one half-life later Pb/Po = 7 (C); keyed D (1/7)

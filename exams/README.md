@@ -29,4 +29,16 @@ The other German physics keys check out.
 
 `test_format_issues.csv`: 53 of 19,736 test questions have a structural problem: 37 where the keyed option's text appears twice (so another letter is equally correct), 13 with other duplicate options, and 3 whose key is not one of the option labels. Most are Vietnamese (20) and Turkish (7).
 
+## 4. Vietnamese physics (all 604 test questions read)
+
+All 604 Vietnamese physics test questions were read and every computational one re-solved (`vietnamese_physics_issues.csv`). The first ~250 are mostly official national-exam items (many repeated across exam codes) and their keys are right. The rest, which look like practice-test items, contain **20 wrong keys** (3.3% of the 604), for example:
+
+- 451: a buoy rises 10 times in 27 s, so T = 27/9 = 3 s; keyed 2.7 s.
+- 502: amplitude drops 3% per cycle; after 10 cycles 0.97^20 = 54% of the energy remains; keyed 45.6% (the energy lost).
+- 363: U-238 → Pb-206 needs 8α and 6β−; keyed 6α + 2β−.
+- 450: the maximum capacitor charge at fixed ω occurs at resonance (27.9 µF); keyed the maximum-voltage value 14.46 µF.
+- 488 is keyed 1.6 m/s although the identical item 34 is keyed 27.1 cm/s (correct).
+
+Also: 2 more items wrong as printed (a lost √2; a charge with no correct option), 3 with two or three correct answers, 3 whose worked solution leaked into an option, and several extraction losses.
+
 Reported as https://github.com/mhardalov/exams-qa/issues/4.
