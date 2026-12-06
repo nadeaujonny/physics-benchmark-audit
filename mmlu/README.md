@@ -23,3 +23,11 @@ Also in [math_issues.csv](math_issues.csv): statistics 178 (key D, should be A),
 ## Follow-up 3: high_school_biology (310) and college_biology (144)
 
 [biology_issues.csv](biology_issues.csv): 3 wrong keys in high_school_biology (49: ozone destruction keyed as a biotic factor; 63 and 282: permafrost keyed Taiga and pine forests keyed Deciduous, apparently shifted by one), 3 items with more than one correct option (high-school 133 and 271, college 45), a stem that asks about glycolysis but is keyed to fermentation (264), a missing pedigree (111) and a lipid item with no correct statement (16). Redux flags in these subjects that this pass also found: high-school 51, 114, 292; college 39.
+
+
+Follow-up 4 (2026-12-06): read all of college_mathematics (100), college_computer_science (100) and high_school_computer_science (100), the full test sets for these subjects, all of which Redux 2.0 covers. Findings Redux 2.0 marks ok:
+- college_mathematics 18: keyed I, II and III; the answer is III only.
+- college_mathematics 54: two correct options (n = 4 and n = 12).
+- [cs_issues.csv](cs_issues.csv): high_school_computer_science 66 is a wrong key (the AP CSP max-value item; the answer is C). 9 and 41 are Python 2 print statements, keyed to their output, but the stem says Python 3, where they raise SyntaxError. 10 and 64 refer to an 'upgraded system' scenario that is missing.
+
+In college_computer_science, the keys checked out apart from 36, which is debatable: selection sort is as order-independent as merge sort.
