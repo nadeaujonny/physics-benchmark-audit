@@ -1,0 +1,6 @@
+line,label,issue
+59,C,"Five consecutive odd numbers sum to 5m with m odd, so the sum divided by 10 is never an integer; the solution uses four numbers."
+112,C,"Winning 20 matches while losing 30% gives 28.57 matches in total, not an integer; the solution's arithmetic (20/0.7 = 14) is wrong."
+115,C,"'Travel 700 m high in 40 s' is turned into passing a 700 m object; the question doesn't say so."
+117,C,"Answer options 8.71–8.79 do not match the problem (400 − 100π ≈ 85.8 cm²); the solution is unrelated."
+238,C,"The question says 2/5 are girls (girls = 66.7 with 100 boys); the solution treats 2/5 as boys."
