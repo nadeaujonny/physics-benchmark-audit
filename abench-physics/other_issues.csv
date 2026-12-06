@@ -54,3 +54,7 @@ mid,key,issue
 32 / 386,77 C,"The same problem twice; in both, Q is never defined."
 169 / 217,120 / 20,The same battery problem twice with different keys; 169's 120 is right (see 217).
 375 / B-94,1.2×10^5,"Duplicate of dynamic-set problem 94, subid 0 (consistent)."
+66,621 J,"Same inconsistent data as 194: with C = 2R(1 + T/100), V2/V1 = √2 forces T0 = 0."
+366,6.3×10^14,Electron mass printed as 9.1×10^-21 kg; the key uses 9.1×10^-31 kg.
+91,8000,Initial capacitance printed as '2θ µF'; the key fits C0 = 20 µF (U_total = U0·C0/C = 8000 V).
+29 / 69,2.06 / 0.01,The same barometer problem twice with different keys; 29's 2.06 cm is right (see 69).
