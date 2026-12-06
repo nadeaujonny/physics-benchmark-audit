@@ -59,3 +59,5 @@ mid,key,issue
 91,8000,Initial capacitance printed as '2θ µF'; the key fits C0 = 20 µF (U_total = U0·C0/C = 8000 V).
 29 / 69,2.06 / 0.01,The same barometer problem twice with different keys; 29's 2.06 cm is right (see 69).
 26,3.27×10^6 W,"The capacitance per unit length is printed as 10 µF/m; the key needs 10 pF/m (balance at I = λc = C0·U·c, so P = U·I). With 10 µF/m, P = 3.27×10^12 W."
+40,7.3°,"The glass's refractive index is never given, and the answer depends on it: the central maximum's width runs from about 7.1° (n = 1) to 7.6° (n = 1.6). The source problem (Irodov) gives n = 1.5."
+239,90,"No unit is stated. The standard result t = ρ_i L h²/(2 λ_i ΔT) gives 3.3×10^5 s = 92 h (2 s.f.), so the key 90 is presumably hours rounded to 1 s.f."
