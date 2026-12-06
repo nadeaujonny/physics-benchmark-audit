@@ -10,6 +10,6 @@ Source: github.com/wenhuchen/TheoremQA, `theoremqa_test.json` (800 questions). T
 Reported as [TheoremQA #6](https://github.com/wenhuchen/TheoremQA/issues/6) on 2026-12-05.
 
 ## Results
-- **16 wrong keys** (`confirmed_key_errors.csv`): 5 Physics, 2 Finance, 9 Math. In 7 of them the dataset's own solution has the right value and the key does not match it.
+- **16 wrong keys** (`confirmed_key_errors.csv`): 5 Physics, 2 Finance, 9 Math. In 4 the dataset's own solution has the right value and the key does not match it; in 3 (Stirling_number_first_kind_2, divisibility4, divisibility6) the own solution makes the same slip.
 - **8 more items** (`other_issues.csv`): 3 Physics and 2 Math questions that can't be scored as written, and 3 EECS keys that depend on an unstated convention (binary vs decimal prefixes for "Gbytes"/"Mbits/s"; the order of the Jacobson RTO update) and miss the other reading by more than the 4% tolerance. EECS had no clear wrong keys.
 - Already reported by others in issue #5 and not counted here: the 7-element ordered-partition count (the reporter reads it as 4!·S(7,4) = 8400; under the Lah-number reading the dataset intends, 4200 is right) and the Fermi temperature asked in eV but keyed in kelvin.
