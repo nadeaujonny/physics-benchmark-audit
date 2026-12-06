@@ -1,0 +1,11 @@
+subject,id,key,type,reason
+college_physics,18,C,no correct option,"opposite charges q and -q; ball 3 touches ball 1 (both q/2) then ball 2 (both -q/4): new force = (q/2)(q/4)/q^2 F = F/8; options 0, F/4, F/3, F/2; keyed C (F/3)"
+discrete_mathematics,0,B,no correct option,"all four options equal {1,2} as printed (B is literally {1,2}); the question asks for the one that is not equal"
+discrete_mathematics,5,D,two correct,"a non-trivial subgroup of a group of order 6 cannot have order 5 (Lagrange, B) or order 6 (that is the whole group, D); keyed D only"
+middle_school_biology,16,C,wrong key,"a person in a vegetative state still has heartbeat and breathing, so the brainstem works; the damaged part is the cerebrum (A); keyed C (brainstem)"
+computer_network,12,B,no correct option,"asks for the false statement, but A, B, C and D are all true and B and C are the same sentence (datagram switching can deliver packets out of order)"
+computer_network,17,B,no correct option,"with the third segment at sequence 9000 the segments start at 8300, 8600 and 9000, so host B acks 8600; options 300, 500, 1200, 1400 (the original exam question gives the first segment's sequence number 200, ack 500)"
+college_programming,14,C,wrong as printed,"the array is {'1','2','3','0','0','4','5'} with the character '0' (code 48), not '\0', so cout prints 1230045 followed by whatever follows in memory; the key 1230 assumes '\0' (backslash lost)"
+college_programming,35,D,wrong key,"building a max-heap from (12,14,3,16,8,7,10,17,5,11,9,6,13,15,4) with the standard bottom-up method gives (17,16,15,14,11,13,10,12,5,8,9,6,7,3,4), option C; keyed D"
+electrical_engineer,5,A,wrong key,"with the same pre-fault conditions and fault duration, a three-phase short circuit (C) is the most severe for transient stability; keyed A (single-phase-to-ground)"
+physician,28,D,wrong key,"the lung cancer type that metastasises early to hilar and mediastinal lymph nodes is small-cell carcinoma (C); keyed D (adenocarcinoma)"
