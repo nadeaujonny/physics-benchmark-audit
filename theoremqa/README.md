@@ -5,7 +5,8 @@ Source: github.com/wenhuchen/TheoremQA, `theoremqa_test.json` (800 questions). T
 ## What we ran
 1. All 131 Physics and 81 Finance questions, re-solved by hand or recomputed (figure questions skipped). The 128 EECS questions without a figure were read and recomputed where quick; about a dozen long ones (TCP timing, histogram thresholds, Fourier-descriptor judgments) were not.
 2. A random sample of 40 of the 424 Math questions without a figure (seed 20261205, `math_random_sample_40.csv`): 39 correct, 1 wrong. Then all remaining 384 were read and recomputed where needed (about a dozen long numerical-method items were not): 14 more wrong keys.
-3. For the 67 questions whose `explanation` points to a text solution, the key was matched against the numbers in that solution.
+3. The 35 Physics and Math questions that need a figure (17 + 18), solved from the figures in `images/`: all keys correct (basic-electronics-A1-1 has P1 = 51.2 mW where 25/480 W = 52.1 mW, inside the 4% tolerance). The 18 EECS figure questions were not checked.
+4. For the 67 questions whose `explanation` points to a text solution, the key was matched against the numbers in that solution.
 
 Reported as [TheoremQA #6](https://github.com/wenhuchen/TheoremQA/issues/6) on 2026-12-05.
 
