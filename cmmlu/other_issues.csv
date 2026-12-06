@@ -29,3 +29,4 @@ data/test/high_school_mathematics.csv,100,102,D (36),"a2 = 3, a3 = 9 give d = 6,
 data/test/high_school_mathematics.csv,119,121,A,"Two options are correct: y = x² − 1 and y = x⁴ are both even and increasing on (0, +∞)."
 data/test/high_school_mathematics.csv,153,155,C,"Probably wrong, as elementary_mathematics 103: {x | x = 2k, k a natural number} is only the non-negative even numbers."
 data/test/high_school_mathematics.csv,157,159,B (√10),"No such triangle: ½·1·√2·sin B = 1 needs sin B = √2. Item 47 of the same file has AB = 2, which gives √10."
+data/test/college_medical_statistics.csv,28,30,B,"Garbled stem. B says sampling error is measured by the standard deviation (it is the standard error); D (sampling error also exists between sample statistics from the same population) is the true statement."
