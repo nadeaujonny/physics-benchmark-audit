@@ -45,3 +45,6 @@ data/test/genetics.csv,115,117,C,A,"Asks for the incorrect statement about cytop
 data/test/genetics.csv,120,122,B (50AA:50aa),D (49AA:42Aa:9aa),"50:50 with no heterozygotes is far from Hardy–Weinberg proportions; 49:42:9 is exactly p² : 2pq : q² for p = 0.7 (C, fixed at p = 1, is trivially in equilibrium too)."
 data/test/genetics.csv,143,145,B,A,"In Darwin's theory natural selection is the main driving force of evolution; it does not cause variation (B)."
 data/test/genetics.csv,170,172,B (chromatid formation),D (chromosome pairing),"Chromatids form in every division; pairing of homologues (synapsis) happens only in meiosis."
+data/test/machine_learning.csv,22,24,B (maximum entropy model),C (syntactic and semantic analysis),"Maximum entropy, CRF and MEMM are statistical methods; the rule-based (grammar) approach is syntactic and semantic analysis."
+data/test/machine_learning.csv,74,76,D (removes dropout),C (much faster inference),"Asks for the incorrect statement. ALBERT did remove dropout (D is true), but parameter sharing does not reduce computation, so inference on downstream tasks is not markedly faster (C is false)."
+data/test/machine_learning.csv,108,110,C (multinomial),B (Dirichlet),"In LDA each topic's word distribution is multinomial and its prior is a Dirichlet distribution."

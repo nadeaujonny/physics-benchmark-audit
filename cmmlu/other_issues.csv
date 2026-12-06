@@ -33,3 +33,4 @@ data/test/college_medical_statistics.csv,28,30,B,"Garbled stem. B says sampling 
 data/test/college_actuarial_science.csv,102,104,D (0.9876),"The extra force falls linearly from 0.03 to 0 over the year, so its integral is 0.015 and p = 0.995·e^−0.015 = 0.9802, not an option. The key 0.9876 = 0.995·e^−0.0075 fits an integral half as large."
 data/test/genetics.csv,1,3,D (mitochondria),"Two correct options: in higher plants plastids (B) carry cytoplasmic genes as well as mitochondria (D)."
 data/test/genetics.csv,72,74,B (8),"Probably wrong: Drosophila gametes (生殖细胞) carry 4 chromosomes; 8 is the somatic number."
+data/test/machine_learning.csv,63,65,B,"Asks for the incorrect statement, but several are incorrect: besides B, C (SVM is robust to noise from other distributions) and D (all misclassified samples get the same weight update ratio in AdaBoost, as printed 'not the same') are false; the source is a multi-answer question."
