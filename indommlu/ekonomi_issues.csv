@@ -1,0 +1,31 @@
+id,level,kelas,key,type,reason
+9544,SMA,10,A,wrong,"Banks collect funds (funding) through savings (tabungan, B); kredit is lending."
+9559,SMA,10,A,wrong,"A rise in factor prices shifts supply to the left/up (kiri atas, B), not right/down."
+9562,SMA,10,E,wrong,The good's own price change moves along the demand curve (A); an expected price rise (keyed E) does shift demand.
+9575,SMA,11,D,wrong,"Central-government revenue is VAT and import duty (E), as 9594 (same question) keys; DAK is a transfer to regions and motor-vehicle tax is a regional tax."
+9584,SMA,11,C,wrong,"A deficit budget expands spending and employment (B); ""saving state spending"" (keyed C) is the opposite of a deficit."
+9597,SMA,11,A,wrong,"Under Law 33/2004, lain-lain pendapatan yang sah are grants and emergency funds (3, 4: C); PAD and dana perimbangan (keyed A) are separate categories."
+9644,SMA,11,E,wrong,"Trade balance -50 plus autonomous loans +10 gives a deficit of 40 (B), covered by the accommodating items 20 + 20; keyed 30."
+9645,SMA,11,B,wrong,The UN institution for development lending to developing countries is the World Bank (C); the IMF handles balance-of-payments stability.
+9666,SMA,11,D,wrong,"""Not a feature of preferred stock"": having no voting rights (keyed D) is a feature; A and B (influencing management, voting rights) are the non-features."
+9703,SMA,12,C,wrong,The core identity of a cooperative is that members are both owners and users (D); the meeting of members (keyed C) is a governance rule.
+9774,SMA,12,D,wrong,NNI = GNP - depreciation - indirect taxes = 24.0 - 2.75 - 3.0 = 18.25 million (B); keyed 21.25 is NNP.
+9779,SMA,12,B,wrong,Excess money in circulation calls for selling securities (D) or raising rates; buying securities (keyed B) adds money.
+9784,SMA,12,A,wrong,Safekeeping of securities is the custodian bank (E); wali amanat (keyed A) is the bond trustee.
+9785,Seleksi PTN,12,D,wrong,Shares with voting rights and dividends are common shares (A); preferred shares (keyed D) usually have no vote.
+9817,Seleksi PTN,12,A,wrong,"A tax increase lowers income by MPC/(1-MPC) times the tax, not by the tax itself, so the statement is false and the reason true (D); keyed A."
+9848,Seleksi PTN,12,B,wrong,Maximum output from input combinations with given technology is the production function (C); keyed B (production possibility curve).
+9876,Seleksi PTN,12,D,wrong,GNP < GDP means foreign factor income at home exceeds residents' factor income abroad (C); D (foreigners produce more than residents) is not implied.
+9878,Seleksi PTN,12,A,wrong,"BPRs may not offer payment-traffic services (D); ""BPR may accept giro deposits"" (keyed A) is false."
+9928,Seleksi PTN,12,C,wrong,"Real per-capita income rises about 6.29 - 1.5 = 4.79% (4 true); statement 2 (4.19%) is false, so the answer is D (4 only), not C."
+9942,Seleksi PTN,12,C,wrong,A price above equilibrium gives excess supply (D); the supply curve does not shift (keyed C).
+9956,Seleksi PTN,12,C,wrong,Few substitutes make demand inelastic (B); keyed C (elastic).
+9968,Seleksi PTN,12,E,wrong,Job losses from a shift from landlines to mobile phones are structural unemployment (C); keyed E (cyclical).
+9969,Seleksi PTN,12,E,wrong,"1998 crisis layoffs are cyclical unemployment (statement true), but cyclical unemployment is not caused by structural change (reason false): C; keyed E."
+9974,Seleksi PTN,12,A,wrong,"Economic growth is measured by the increase in the real value of goods and services (B), as 9920 keys; keyed A (higher consumption)."
+9739,SMA,12,C,no correct option,"Opening capital = 5,300,000 - 700,000 + 150,000 = 4,750,000, not among the options; keyed 4,550,000."
+9769,SMA,12,B,no correct option,"Q falls by 150 when P rises by 100 from (100, 400), so Q = 550 - 1.5P; none of the options (keyed Q = 600 - 0.2P) fits."
+9804,Seleksi PTN,12,E,no correct option,Consumer burden of the tax = 11 - 9 = 2 per unit; options are 6-10 (keyed 10).
+9933,Seleksi PTN,12,C,no correct option,"P = 1000 - 40Q and P = -600 + 400Q give Q = 3.64; the keyed (Q 40, P 200) fits coefficients of 20, not 40 and 400."
+9958,Seleksi PTN,12,D,no correct option,"Maximum profit is where MR = MC; none of the options (TR max, TC min, AC min, average profit max, MC min) states it; keyed D."
+9641,SMA,11,C,doubtful,Excess liquidity refers to cash and short-term (under one year) securities (A); keyed C (over one year).

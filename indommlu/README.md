@@ -52,3 +52,12 @@ A dataset-wide check for keys that are not among the listed options found only t
 17 groups of questions with the same text and options carry different keys; most are in the regional-language subjects. Clear cases are in `duplicate_conflicts.csv`.
 
 Reported as https://github.com/fajri91/IndoMMLU/issues/1.
+
+
+## Ekonomi (2026-12-06)
+
+All 488 Ekonomi questions read. Found 24 wrong keys and 5 questions with no correct option (6%), plus 1 doubtful. See [ekonomi_issues.csv](ekonomi_issues.csv). Examples:
+- 9779: excess money supply is keyed to *buying* securities.
+- 9785: shares with voting rights are keyed as preferred shares.
+- 9774: NNI is keyed to the NNP figure.
+- 9575 and 9594 are the same question with different keys.
