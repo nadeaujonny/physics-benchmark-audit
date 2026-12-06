@@ -1,0 +1,11 @@
+example_index,question_short,key,recomputed,note
+29,"A bicycle has momentum 24 kg*m/s; half the mass, three times the speed",72 kg*m/s,36 kg*m/s,p = (m/2)(3v) = 1.5 x 24 = 36; 72 would be the same mass at 3x speed
+42,"71 N push at 54.7 deg below horizontal on a 0.8 kg broom, mu = 0.59",1.56 or 1.66 m/s/s,2.77 m/s/s,"Fx = 41.0 N, N = 7.84 + 57.9 = 65.8 N, friction 38.8 N, a = 2.2/0.8"
+45,76 kg + 51 kg skaters at 6.4 m/s; female thrown forward at 9 m/s,5.01 m/s,4.66 m/s,(127 x 6.4 - 51 x 9)/76 = 4.66
+50,"2.25 mi S, 1.68 mi E, 0.4 mi N; magnitude of displacement",2.4 mi,2.5 mi,sqrt(1.85^2 + 1.68^2) = 2.499
+52,"Tortoise 2.5 cm/s over 1500 m; hare 1.5 m/s for 10 min, naps, then 0.8 m/s/s from rest; nap length",22.1 hr,16.5 hr,"tortoise needs 16.7 h in total, so a 22.1 h nap is impossible; 60000 - 600 - 38.7 s = 16.49 h"
+48,Resultant upstream velocity of a boat,0.9 m,0.9 m/s,"unit of the key is wrong; exact-match scoring rejects ""0.9 m/s"""
+49,Takeoff speed relative to the deck,85 mi,85 mi/hr,unit of the key is wrong
+0,(empty input),(empty),-,empty example; already reported as BIG-bench issue #982
+51,Ken run (same text as example 1),7187 m,-,duplicate of example 1
+14,Logan decelerates 8 to 0 m/s in 0.2 s,3120 N,-,no question is asked (the force is implied)

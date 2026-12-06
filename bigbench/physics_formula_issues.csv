@@ -1,0 +1,25 @@
+example_index,type,keyed_formula,problem
+14,second correct,phi = E * A * cos(θ),"ɸ = E * A * cos(θ) (same formula, other symbol)"
+52,second correct,dt = dx / v,v = dx / dt (same formula rearranged)
+57,second correct,a = dv / dt,dv = a * dt (same formula rearranged)
+59,second correct,a = dv / dt,dv = a * dt (same formula rearranged)
+76,second correct,dt = dx / v,v = dx / dt (same formula rearranged)
+173,second correct,v = dx / dt,dt = dx / v (same formula rearranged)
+10,second correct,v = v_0 + at,F = q * E (keyed correct for the identical question at 8)
+46,second correct,d = x_0 + v_0 * t + 1/2 * a * t ^ 2,dv = a * dt (keyed correct for the identical question at 47)
+111,second correct,d = x_0 + v_0 * t + 1/2 * a * t ^ 2,F = m * a (keyed correct for the identical question at 112)
+136,second correct,U = m * g * h,W = dE (keyed correct for the identical question at 135)
+141,second correct,U = m * g * h,W = dE (keyed correct for the identical question at 140)
+154,second correct,K = 1/2 * m * v ^ 2,F = m * a (keyed correct for the identical question at 153)
+164,second correct,U = m * g * h,K = 1/2 * m * v ^ 2 (keyed correct for the identical question at 166)
+171,second correct,W = dE,v = dx / dt (keyed correct for the identical question at 173)
+176,second correct,P = dE / dt,K = 1/2 * m * v ^ 2 (keyed correct for the identical question at 177)
+192,second correct,U_E = k * q * q / r,K = 1/2 * m * v ^ 2 (keyed correct for the identical question at 193)
+193,second correct,K = 1/2 * m * v ^ 2,U_E = k * q * q / r (keyed correct for the identical question at 192)
+50,wrong key,v = dx / dt,v ^ 2 = v_0 ^ 2 + 2 * a * d is the formula that solves it (stopping distance scales with v^2: 4 m) and is offered as a distractor
+186,wrong key,Q = m * c * dT,energy lost to friction comes from E = K + U + Q; no temperature or heat capacity is given
+198,wrong key,V = k * q / r,potential difference between parallel plates is V = E d with E = F/q; point-charge potential does not apply
+199,wrong key,E = k * q / r ^ 2,"parallel plates, not a point charge (E = F/q or E = V/d)"
+202,wrong key,E = k * q / r ^ 2,"field between plates on a 500 V source is V/d, not a point-charge field"
+210,wrong key,E = k * q / r ^ 2,"field between plates at 9.0 V is V/d, not a point-charge field"
+211,wrong key,V = k * q / r,the potential difference is given (9.0 V); point-charge potential does not apply
