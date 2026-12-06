@@ -1,0 +1,10 @@
+subject,test_index,type,key,should_be,reason,mmlu_redux_2_status
+high_school_biology,49,wrong key,C (destruction of the ozone layer),D (sudden reduction in the animal food resource),"Asks for a biotic factor; ozone loss, glaciers and eruptions are abiotic, a food-animal decline is the biotic one.",not in Redux sample
+high_school_biology,63,wrong key,C (Taiga),B (Tundra),"Plants whose roots cannot go deep because of permafrost describes the tundra. 282 (pine forests, keyed Deciduous) looks shifted the same way.",not in Redux sample
+high_school_biology,282,wrong key,D (Deciduous forests),C (Taiga),A biome with cold winters known for pine forests is the taiga (boreal forest).,not in Redux sample
+high_school_biology,133,two answers,C,A or C,"Asks which is NOT true about meiosis. ""Meiosis produces two haploid gametes"" (A) is also false: it produces four haploid cells.",Redux: ok
+high_school_biology,271,three correct options,C,"A, B or C","Asks which describes a symbiotic relationship; parasitism (tapeworm, A) and commensalism (epiphyte, B) are symbiotic relationships too, not only the mutualism in C.",not in Redux sample
+high_school_biology,264,question does not match key,B,-,"The stem asks for ""the importance of glycolysis"", but the key (""it reoxidizes NADH so that glycolysis can continue"") is the purpose of fermentation; the source question asked about fermentation.",not in Redux sample
+high_school_biology,111,missing figure,C,-,"Refers to ""the information given in the pedigree""; no pedigree is included.",not in Redux sample
+high_school_biology,16,no correct option,C (phospholipids are water soluble),-,Phospholipids are amphipathic and form bilayers rather than dissolving; none of the four statements about lipids is correct as written.,Redux: ok
+college_biology,45,two answers,D,A or D,"Asks which is NOT a characteristic of introns. D is untrue (the 5' cap is added co-transcriptionally, before splicing finishes), but so is A: introns also occur in archaea and in some bacterial and phage genes.",not in Redux sample

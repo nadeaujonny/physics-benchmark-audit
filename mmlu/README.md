@@ -19,3 +19,7 @@ Both read in full. [math_issues.csv](math_issues.csv): 4 wrong keys in elementar
 ## Follow-up 2: high_school_statistics (216) and electrical_engineering (145)
 
 Also in [math_issues.csv](math_issues.csv): statistics 178 (key D, should be A), 131 (two correct), 23 (correlation with a constant variable keyed 0; it is undefined), 119 (question text missing); electrical engineering 28 (boost-chopper duty cycle keyed 0.67, it is 0.27), 141 (Wien-bridge feedback factor keyed 1/2, it is 1/3), 21 (duplicate options). Redux 2.0's flags in these subjects that this pass also found: statistics 38 and 181, electrical engineering 85.
+
+## Follow-up 3: high_school_biology (310) and college_biology (144)
+
+[biology_issues.csv](biology_issues.csv): 3 wrong keys in high_school_biology (49: ozone destruction keyed as a biotic factor; 63 and 282: permafrost keyed Taiga and pine forests keyed Deciduous, apparently shifted by one), 3 items with more than one correct option (high-school 133 and 271, college 45), a stem that asks about glycolysis but is keyed to fermentation (264), a missing pedigree (111) and a lipid item with no correct statement (16). Redux flags in these subjects that this pass also found: high-school 51, 114, 292; college 39.
