@@ -64,3 +64,8 @@ Found while auditing ArabicMMLU, which copies 534 Arabic EXAMS test questions wi
 ## Other languages, spot checks (added 2026-12-06)
 
 Random samples of 15 from Hungarian physics and chemistry, Albanian, Macedonian, Turkish, Serbian chemistry and Croatian, Macedonian, Albanian, Turkish, Serbian physics, plus all 111 Italian chemistry questions: no broken blocks like the Bulgarian or Arabic ones; 6 wrong keys and 1 item with two correct options (`other_language_spot_checks.csv`).
+
+
+## Macedonian and Albanian physics/chemistry (2026-12-06)
+
+All 260 Macedonian (102 physics, 158 chemistry) and 182 Albanian (46 physics, 136 chemistry) test questions read. Albanian items are translations of the Macedonian ones. Found 6 wrong keys (4 distinct questions, 2 of them repeated in both languages) and 4 flawed items. Rows added to [other_language_spot_checks.csv](other_language_spot_checks.csv).

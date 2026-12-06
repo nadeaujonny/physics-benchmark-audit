@@ -1,0 +1,7 @@
+subject,test_index,type,key,should_be,reason,mmlu_redux_2_status
+nutrition,88,two correct options,A,A or D,"Orlistat (A) and naltrexone/bupropion (D, Mysimba, EU-authorised 2015) are both approved for obesity in Europe.",not in Redux sample
+nutrition,281,two correct options,A,A or C,"""Incorrect for BED"": A (BN binges are usually larger, not BED binges) and C (bariatric surgery is not a treatment for mild cases) are both incorrect statements.",not in Redux sample
+nutrition,298,no correct option,C,—,"WHO defines severe acute malnutrition as weight-for-height Z < −3, MUAC < 115 mm or bilateral oedema; every option includes height-for-age (stunting) or weight-for-age.",not in Redux sample
+clinical_knowledge,54,bad options,D,30:2,"The CPR ratio options were converted to times (""15:02"", ""1:05"", ""30:02:00"").",not in Redux sample
+clinical_knowledge,172,doubtful,B,—,Drawing shapes (constructional praxis) is usually a parietal-lobe function; none of the options is a classic frontal-lobe function.,not in Redux sample
+clinical_knowledge,253,doubtful,B,—,"None of the listed pathways uses O2 directly; mitochondrial beta-oxidation (keyed) needs it only indirectly, like the TCA cycle.",not in Redux sample

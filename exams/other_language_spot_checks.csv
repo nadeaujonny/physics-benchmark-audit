@@ -6,3 +6,13 @@ id,language,subject,key,type,reason
 57eaff31-8d4a-11ea-ae7d-54bef70b159e,Italian,Chemistry,B,two correct,options B and C are both lists of bases only
 be13272c-8d07-11ea-ae7d-54bef70b159e,Albanian,Chemistry,B,wrong key,2s and 2p belong to the same shell (C); they hold different numbers of electrons (2 vs 6); keyed B
 c1a4d0a5-8d07-11ea-ae7d-54bef70b159e,Turkish,Physics,C,wrong key,30 m north then 40 m south is a displacement of 10 m (B); keyed C (50 m)
+c1a4d01c-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,A,wrong key,"Two fully submerged bodies with the same buoyant force have the same volume (C); keyed A ""first has 3x smaller volume"". Same error in the Albanian copy c1a4d035."
+c1a4d035-8d07-11ea-ae7d-54bef70b159e,Albanian,Physics,B,wrong key,Albanian copy of c1a4d01c: same buoyant force means same volume (C); keyed B.
+b6e0de53-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,B,wrong key,"With parallel polarizer and analyzer the transmitted intensity equals the light leaving the polarizer (D); keyed B (the light incident on the polarizer, i.e. unpolarised light, which would be halved)."
+ba6f18a5-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,D,wrong key,A glass rod rubbed with silk becomes positive by giving electrons to the silk (A); keyed D (negative).
+c1a4d0f2-8d07-11ea-ae7d-54bef70b159e,Macedonian,Chemistry,A,wrong key,"2s and 2p orbitals belong to the same shell (B); ""contain the same number of electrons"" (keyed A) is not generally true. Same error in Albanian be13272c."
+be13272c-8d07-11ea-ae7d-54bef70b159e,Albanian,Chemistry,B,wrong key,"Albanian copy of c1a4d0f2: keyed B ""same number of electrons""; the correct option is C (same shell)."
+bf33bf2d-8d07-11ea-ae7d-54bef70b159e,Macedonian,Chemistry,B,flawed,"""Chemical property of sulfur"": the only chemical-property option (keyed) says sulfur does not react with fluorine at room temperature, which is false (it burns in F2 to SF6). Same in Albanian c0820954."
+c0820954-8d07-11ea-ae7d-54bef70b159e,Albanian,Chemistry,A,flawed,Albanian copy of bf33bf2d (sulfur and fluorine).
+cb1c23ca-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,C,flawed,"Options are fragments of a formula legend (""h is Planck constant"", ""A is work function""); Albanian cb1c2474 has the same defect."
+c2c36bd6-8d07-11ea-ae7d-54bef70b159e,Albanian,Physics,A,flawed,"Hooke's law question whose options are legend fragments (""t - time A - work"", ""F - force"") instead of formulas."
