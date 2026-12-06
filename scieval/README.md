@@ -21,4 +21,12 @@ Biology (254 SocraticQA items): a seeded random sample of 30 (seed 20261205). 1 
 - The other 23 templates (230 items) are consistent; 3 items of the specific-heat template differ only by option rounding to two decimals.
 - A second batch of 11 templates (helix and finite wires, adiabatic work, Clausius–Clapeyron, Schwarzschild radius, thruster specific impulse, thrust and power) is consistent. The argon-plasma density template (490–499) plugs the frequency in MHz straight into ω_p, without 2π, so its keys are (2π)² ≈ 39.5 times too small if "2.8 MHz" means an ordinary frequency (doubtful, not counted).
 
+## Dynamic chemistry subset (`dynamic_chem.json`) and its scorer
+
+2,000 generated fill-in items (molecular formula, weight, SMILES, name, atom count). Every item whose subject is a molecular formula or a SMILES string was recomputed with RDKit (791 items: 330 weights, 303 atom counts, 158 formulas):
+
+- **1 wrong key:** 959, the molecular weight of C(CCN)CC(C(=O)O)N (lysine), keyed 151.19; it is 146.19.
+- **346 items have many correct answers but one reference:** 159 ask for "the SMILES expression of" a bare molecular formula (e.g. C10H22N2S) and 187 for "the name of" one. Any isomer is a correct answer, but `eval_dynamic.py` scores against the single stored structure (exact match and BLEU).
+- **Scoring bug in `eval_dynamic.py`:** the exact-match line is `f"{d['answer'][0]}".lower() in d["pred"]`. It lowercases the key but not the prediction, so a correct formula or SMILES written normally ("C12H24O") never counts as an exact match.
+
 Reported as https://github.com/OpenDFM/SciEval/issues/2.
