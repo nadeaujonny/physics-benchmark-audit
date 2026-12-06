@@ -64,3 +64,4 @@ mid,key,issue
 33,7.2×10^3,"The wavelength A measures when the source recedes (λ2) is never given a value, and B's reading depends on it (λ_B = 1.2λ2). The key assumes λ2 = 6000 Å."
 138,1.20 K,"No latent heat or vapour-pressure data are given, so the boiling point at 1 mmHg cannot be computed from the stated data."
 356,1.74×10^11,"With no fixed charge V_T = 2φ_F + Q_d/C_ox = 0.60 + 1.01 = 1.61 V; positive fixed charge lowers V_T further, so a measured 2.6 V cannot come from positive charge. The unit (fc) is also garbled."
+261,0.0795,"The question asks to 'assess the accuracy of this approximation' without saying what number to report (relative error, percent, or n − 1 itself), and gives no reference value to compare against."
