@@ -1,0 +1,5 @@
+example_index,type,question_short,key,should_be,note
+42,wrong key,Train at 100 km/h east; ball thrown 100 km/h west; how is the train moving from the perspective of the ball?,200 km/h east,100 km/h east (offered),"The ball is at rest relative to the ground (example 33 keys exactly this), so the train moves 100 km/h east relative to it"
+63,wrong key,Primary interaction between two protons in different nuclei several miles apart,Gravitational force,Electromagnetic force (offered),Coulomb repulsion exceeds gravity by a factor of 1.2e36 at every distance; example 64 (1 micron) is keyed electromagnetic
+61,doubtful key,Primary interaction between two neutrons in different nuclei,Gravitational force,Electromagnetic force (magnetic dipole),Neutron magnetic dipole-dipole force exceeds gravity below roughly 400 m; no distance given
+75,more than one correct,A voltage is applied across a conducting wire. What happens inside the wire?,Current is induced,"also ""An electric field is created"" and ""A magnetic field is created""","The applied voltage sets up the field that drives the current, and the current makes a magnetic field"

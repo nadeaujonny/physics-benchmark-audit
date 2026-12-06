@@ -22,3 +22,7 @@ See [physics_formula_issues.csv](physics_formula_issues.csv).
 
 24 of 229 examples (10%) have a second correct option or a keyed formula that does not fit.
 
+
+## physical_intuition (81 multiple-choice examples)
+
+See [physical_intuition_issues.csv](physical_intuition_issues.csv). 2 wrong keys with the right answer offered: 42 (train seen from a ball thrown 100 km/h backwards keyed 200 km/h east; the ball is at rest relative to the ground, so 100 km/h east, as example 33 itself keys) and 63 (two protons miles apart keyed gravitational; Coulomb repulsion is 1.2e36 times stronger at any distance, and example 64 keys the same pair at 1 micron electromagnetic). 1 doubtful (61, neutrons in different nuclei keyed gravitational; their magnetic dipole force exceeds gravity below about 400 m) and 1 with three correct options (75).
