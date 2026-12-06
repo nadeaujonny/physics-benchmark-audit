@@ -73,3 +73,7 @@ data/test/world_religions.csv,128,130,B,"The stem asks for a century BC, but Chr
 data/test/world_religions.csv,75,77,B (Socrates),Item 31 of the same file names Plato's dualism as the main source of Christian theology; Philo is the other textbook answer. Socrates is not.
 data/test/ethnology.csv,46,48,C (1844),"The Holy Family was written in 1844 but published in February 1845, which is not an option."
 data/test/journalism.csv,80,82,A (law-popularisation through the media),Item 25 asks the same question and keys 'the process of managing news work by legal means'; using the media for legal education is not what press legislation means.
+data/test/construction_project_management.csv,32,34,A (50∠60),"Dip direction S30°E is azimuth 150°, so the attitude is 150∠60, which is not an option (item 21 has it as D)."
+data/test/chinese_civil_service_exam.csv,106,108,B,"Two options are false: B (nuclear plants run on uranium, not titanium) and D (a stethoscope does not increase the heart's vibration amplitude; it concentrates the sound)."
+data/test/business_ethics.csv,116,118,C,"The stem itself contains '（B）' in the blank, pointing to option B (财产权), while the key is C (所有制); item 185 is the same question with a clean stem."
+data/test/public_relations.csv,4,6,C (Ford),"Contradicts item 133, which asks the same question and is keyed C (AT&T)."

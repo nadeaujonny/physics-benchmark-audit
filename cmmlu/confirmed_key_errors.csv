@@ -123,3 +123,32 @@ data/test/world_religions.csv,119,121,D (Lotus Sutra),A (Nirvana Sutra),The teac
 data/test/ethnology.csv,1,3,A (father),D (father or mother),Chinese rules let a person's ethnic status follow either the father's or the mother's.
 data/test/ethnology.csv,114,116,A (reform and opening up),B (regional ethnic autonomy),"The stem describes regional ethnic autonomy, 'the basic policy for solving China's ethnic question and a basic system of the state'."
 data/test/journalism.csv,85,87,B (Maxwell),D (Marconi),Marconi is the one called the father of radio; Maxwell supplied the theory of electromagnetic waves.
+data/test/construction_project_management.csv,42,44,D (foundation type),C (the superstructure's tolerance of settlement and its use requirements),GB 50007 sets allowable foundation deformation from the superstructure's ability to adapt to settlement and its use requirements.
+data/test/construction_project_management.csv,83,85,A (building height),C (foundation width and embedment depth),Bearing-capacity characteristic values are corrected for foundation width and burial depth.
+data/test/construction_project_management.csv,97,99,A (dynamic rebound deflection),D (dynamic total deflection),A falling-weight deflectometer measures dynamic total deflection; the Benkelman beam measures static rebound deflection.
+data/test/construction_project_management.csv,121,123,B (a sound funding plan),C (assigning cost-management tasks and responsibilities),Spelling out each level's cost-management tasks and responsibilities is the organisational measure; a funding plan is an economic measure.
+data/test/construction_project_management.csv,128,130,C (fly-ash cement),B (Portland cement),Mass concrete should avoid high-heat Portland cement; fly-ash cement is one of the preferred low-heat options.
+data/test/construction_project_management.csv,136,138,D (cross strip footings),C (box foundation),"Of the options, a box foundation is the textbook choice for reducing settlement under high-rise buildings."
+data/test/human_sexuality.csv,110,112,A (week 26),B (weeks 10-16),"External genitalia become distinguishable at about weeks 12-16 of gestation, long before week 26."
+data/test/chinese_civil_service_exam.csv,25,27,D (no answer within the time limit can be challenged in court),"B (when unsure, the agency should simply withhold)","D is true; B is the false statement, since an agency unsure whether information can be released must refer it to the competent or secrecy authority."
+data/test/chinese_civil_service_exam.csv,150,152,C (food is the main source of vitamins),D (vitamin K maintains vision and immunity),"C is true; D is false because vitamin K's role is blood clotting, not vision or immunity."
+data/test/business_ethics.csv,23,25,D (商品竞销),"B (商品倾销, dumping)",Selling exports abroad below the home-market price or below cost to hit competitors is the textbook definition of dumping (倾销).
+data/test/public_relations.csv,5,7,C (Yale),A (Boston University),Boston University opened the first school of public relations in 1947.
+data/test/public_relations.csv,6,8,B (sales department),A (the general office),"In the department-attached arrangement, placing PR under the general office is the form that lets the top leader direct it; item 89 calls this the best form."
+data/test/public_relations.csv,44,46,B (maintenance PR),D (construction PR),Construction-type (建设型) PR is the textbook mode for an organisation's founding stage; maintenance PR is for steady periods.
+data/test/public_relations.csv,93,95,B (Lasswell's 'Structure and Function of Communication in Society'),A ('Channels of Group Life'),The gatekeeper concept comes from Kurt Lewin's 1947 'Channels of Group Life'.
+data/test/public_relations.csv,124,126,A (customer publics),D (internal publics),Employees are both the object of internal PR and the agents of external PR; customers are neither.
+data/test/public_relations.csv,134,136,A (make-up of the PR department),C (the public environment the organisation depends on),"PR 'state' means the organisation's state of social relations and opinion (items 99 and 159), not how its PR department is staffed."
+data/test/public_relations.csv,145,147,C (communicating information),A (serving the people wholeheartedly),"Item 101 asks the same question with the key A, which is the standard answer."
+data/test/public_relations.csv,149,151,C (leadership),D (recognisability),Recognisability is the basic function of a corporate logo in visual communication; leadership is one of its listed traits.
+data/test/public_relations.csv,170,172,D (in-depth survey),A (face-to-face survey),Visiting respondents and hearing their views in person is the definition of a face-to-face (面访) survey.
+data/test/sociology.csv,1,3,C (rebellion),A (innovation),Merton's 'innovation' is pursuing approved goals by unapproved means; item 74 is the same question keyed A.
+data/test/sociology.csv,2,4,A (nuclear family),C (stem family),A couple living with their parents and unmarried children is a stem (主干) family; a nuclear family has no grandparents.
+data/test/sociology.csv,14,16,B (physiological),A (biological),Item 198 is the same question keyed A; the 'born rule-breaker' view is the biological explanation of deviance.
+data/test/sociology.csv,36,38,A (Deng Xiaoping),D (Hu Qiaomu),At the March 1979 sociology symposium it was Hu Qiaomu who spoke for the Party Centre to restore sociology's standing.
+data/test/sociology.csv,89,91,C (corruption),B (food safety),"Corruption, like drugs and suicide, is a standard deviance-type social problem; food safety is not."
+data/test/sociology.csv,103,105,D (Baudrillard),A (Veblen),"Conspicuous consumption is Thorstein Veblen's concept (The Theory of the Leisure Class, 1899)."
+data/test/sociology.csv,152,154,D (违规行为),A (违例行为),"In the textbook typology, breaking established ways of life and customs is 违例; 违规 is breaking an organisation's rules."
+data/test/sociology.csv,167,169,D (collapse of social values),C (conflict of cultural values or interests),"Item 127 is the same question keyed C, which is the value-conflict theory's own claim."
+data/test/security_study.csv,25,27,"C (军内工作, 'in-army work')",D (National Guard),"US armed forces are the active forces, the National Guard and the reserves; 'in-army work' is not a component."
+data/test/security_study.csv,80,82,C (truthfully report),A (truthfully provide),Counter-Terrorism Law art. 49: units and individuals asked by police for information and materials 'shall provide them truthfully' (应当如实提供).
