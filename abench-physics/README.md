@@ -1,0 +1,13 @@
+# ABench-Physics (inclusionAI, 2025)
+
+Source: github.com/inclusionAI/ABench, `Physics/data/Phy_A_fixed_400.csv` (400 hard physics problems rewritten by DeepSeek-R1, with numeric answers graded at 1% tolerance) and `Phy_B_dynamic_100.csv` (100 of them in 4 number variants each). The README says every problem was solved by physicists. The best model in the paper scores 43%.
+
+## What we ran
+1. **Dynamic set:** compared variants whose answers did not change (21 pairs). Each is legitimate: the changed numbers cancel (e.g. m and k scaled together).
+2. **Static set:** a seeded random sample of 70 problems (pandas `sample(78, random_state=20261205)`, first 70), each solved by hand or numerically. 58 were judged; 12 needed more time than we had (394, 33, 137, 18, 167, 128, 183, 298, 285, 36, 276, 51).
+
+## Results on the sample
+- **12 wrong keys out of 58 judged (21%; 95% CI ≈ 11–33%)** (`confirmed_key_errors.csv`). Several come from the R1 rewrite changing the problem but not the answer: 141 tilts the gauge instead of slanting the rain, 309 says "below" instead of "above", 289 reads 10×10^10 V for 1×10^10 V, 28 drops the doping, and 80 keeps the answer to the other sub-question.
+- **8 ill-posed items** (`other_issues.csv`): missing data (376 distance, 135 γ, 386 undefined Q, 131 'van der Waals' dropped), a negative distance, no unit, and two duplicated problems, one pair with different keys.
+- **6 probable errors** (`probable_errors.csv`): estimation-style or convention-dependent problems where the key does not follow from the stated data.
+- Taken together, about a third of the sampled problems cannot be answered as keyed. Some of the gap between models (best 43%) and full marks is in the key, not the models.

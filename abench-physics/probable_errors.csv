@@ -1,0 +1,7 @@
+mid,key,our_value,note
+62,46 ℃,37 ℃,"Flory chain-end depression 1/Tm − 1/Tm0 = 2R/(ΔHu·Xn) gives Tm = 412.3 K, a drop of 36.8 ℃. We could not find a standard formula that gives 46."
+225,0.077 m^-1,0.064 m^-1,"μ = −ln(0.6)/2 = 0.255 m^-1; 25% of it is 0.064. The key equals 30% of μ."
+94,4.8 ℃,8.6 ℃,"Saturation vapour pressure at 13.4 ℃ is 15.3 hPa; e = 11.1 hPa gives a dew point of 8.6 ℃ (Magnus formula)."
+15,1.3×10^-6,≈1.2×10^-5 Pa·s,"Kinetic estimate η = (1/3)ρ·v̄·l for air at room temperature is about 1.2×10^-5 Pa·s (measured 1.8×10^-5). The key is a factor of 10 lower, and its unit field says kg."
+63,146 K,≈1.7×10^3 K,"For a body that absorbs and emits only near 500 nm, equilibrium means B_λ(T) = (R_sun/2R)²·B_λ(6000 K), giving T ≈ 1700 K. We could not reproduce 146 K."
+198,9.70 m,9.03 m,"With the centre of mass at H/2 = 0.95 m and g_moon/g_earth = 3.8²/81, the height is 0.95 + 1.44·81/3.8² = 9.03 m. An estimation problem, but 9.70 does not follow from the stated data."

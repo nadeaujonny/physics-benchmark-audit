@@ -13,6 +13,8 @@ Corrections for five public physics benchmarks used to evaluate language models:
 | [SciBench](https://github.com/mandyyyyii/scibench) (Wang et al., ICML 2024), 580 college physics, chemistry and math problems | 13 | 4 keys the eval can never match (thousands commas, Unicode minus); 1 unit field wrong (km keyed as m); 3 of the 13 wrong keys have a correct `answer_latex` but a wrong `answer_number`, the scored field | 1 of 13 physics/chemistry; all 580 checked: 13 (≈2%) |
 | [TheoremQA](https://github.com/wenhuchen/TheoremQA) (Chen et al., EMNLP 2023), 131 physics, 81 finance and 424 math questions (all without a figure) checked, 67 text solutions matched | 22 (5 physics, 2 finance, 15 math) | 7 questions unanswerable as written or not reproducible; 4 of the 22 contradict the dataset's own solution and in 3 more the own solution makes the same slip | 5 of 131 physics (≈4%); 15 of 424 math (≈3.5%); random 40-math sample: 1 |
 
+**ABench-Physics (added 2026-12-05):** [ABench-Physics](https://github.com/inclusionAI/ABench/tree/main/Physics), 400 hard physics problems rewritten by DeepSeek-R1, best model 43%. In a seeded random sample of 70 (58 judged), **12 keys are wrong** (21%, 95% CI ≈ 11–33%), 8 more items are ill-posed and 6 probably wrong. Many of the errors come from the rewrite changing the problem but not the answer. See [`abench-physics/`](abench-physics/).
+
 **Math (added 2026-12-05):** [UGMathBench](https://github.com/YangLabHKUST/UGMathBench) (Xu et al., ICLR 2025), the same group's math benchmark with 5,061 problems. Its keys hold up: 20 of 20 in a random sample were correct. The WeBWorK-to-text conversion, however, left 42 problems that its rule-based grader cannot mark correct. In 24, an answer blank was replaced by stray text or raw markup; 2 are code with no question; in 5, a multiple-choice answer was dropped from the key; in 11, the multiple-choice key is not among the listed options. See [`ugmathbench/`](ugmathbench/).
 
 **AGIEval AQuA-RAT (added 2026-12-05):** the 254 math word problems in [AGIEval](https://github.com/ruixiangcui/AGIEval) (taken from DeepMind's AQuA-RAT test set) have **16 wrong labels** (≈6%; 4 of 30 in a random sample). In 12 of them the correct value is not among the five options. See [`agieval/`](agieval/); reported as [AGIEval #31](https://github.com/ruixiangcui/AGIEval/issues/31).
@@ -53,6 +55,7 @@ physreason/ confirmed_key_errors.csv  translation_artifacts.csv  untranslated_an
 ugmathbench/ README.md  missing_blanks.csv  code_only.csv  dropped_mc_answer.csv  mc_key_not_option.csv  random_sample_20.csv
 odyssey/    README.md  confirmed_key_errors.csv  other_issues.csv
 tal-scq5k/  README.md  confirmed_key_errors.csv  other_issues.csv
+abench-physics/ README.md  confirmed_key_errors.csv  other_issues.csv  probable_errors.csv
 code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  ug_dimcheck.py  ug_units_question_check.py  prism_crosscheck.py  prism_dimcheck.py  ug_equation_dimcheck.py  ug_physics_crosscheck.py  physreason_check.py  olympiadbench_check.py  olympiadbench_math_check.py  ugmathbench_check.py  odyssey_check.py  tal_scq5k_screen.py
 ```
 
