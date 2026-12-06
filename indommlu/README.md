@@ -83,3 +83,13 @@ All 599 IPS (primary and junior-high social studies) questions read. Found 19 wr
 - 1671: the Nile keyed as passing through South Africa and Somalia.
 
 See [ips_issues.csv](ips_issues.csv).
+
+
+## Sejarah (2026-12-06)
+
+All 498 Sejarah (senior-high and university-entrance history) questions read. Found 13 wrong keys and 19 items that cannot be scored as written (6%), plus 5 doubtful. The 19 are: no correct option, two correct options, a false premise, a flawed stem, or one of 5 pairs of identical questions keyed differently. Examples:
+- 113: the Treaty of Tordesillas keyed as between Indonesia and Spain.
+- 244: TAP MPRS XV/1966 keyed to the Vice-President; there was none, and the decree names the holder of Supersemar.
+- 397: the reason says Apollo 13 landed on the Moon, and it is keyed true.
+
+See [sejarah_issues.csv](sejarah_issues.csv).

@@ -1,0 +1,38 @@
+id,level,kelas,key,type,reason
+104,SMA,11,D,wrong,"The clergyman who opposed the Cultivation System was Baron van Hoëvell (E), a Batavia minister; Van Deventer (keyed D) was a lawyer."
+113,SMA,11,E,wrong,"The Treaty of Tordesillas (1494) was between Portugal and Spain (B); keyed E ""Indonesia and Spain""."
+127,SMA,11,B,wrong,"""Not a reason for Sultan Agung's attack on Batavia (1628–29)"": the Giyanti treaty (C) dates from 1755; keyed B (VOC refusing to recognise Mataram) is a standard reason."
+194,SMA,12,A,wrong,KNIP was formed by the PPKI on 22 August 1945 (D); 18 August (keyed A) is the PPKI's first session.
+244,SMA,12,A,wrong,"TAP MPRS XV/1966 art. 1: if the President is unable, the holder of Supersemar takes the office (D); there was no Vice-President then; keyed A."
+282,SMA,10,A,wrong,"Indian trade contact led to acculturation (akulturasi, B), the standard textbook term; assimilation (keyed A) means the local culture was absorbed."
+361,Seleksi PTN,PTN,A,wrong,"The boat as a vehicle for souls in the early metal age is shown on kettledrum decoration (2) and boat-shaped burials (4) = C; Borobudur reliefs and 7th–14th-century Srivijaya boats (1, 3; keyed A) are from the Hindu-Buddhist era."
+374,Seleksi PTN,PTN,E,wrong,"Key E (all four) includes the Warsaw Pact, founded in 1955, ten years after Yalta; zones for Germany and unconditional surrender (2, 4) = C."
+383,Seleksi PTN,PTN,C,wrong,"Egyptian scribes ranked high because they were literate/educated (B); keyed C ""they wore white linen""."
+397,Seleksi PTN,PTN,A,wrong,"The reason says Armstrong reached the Moon on Apollo 13; it was Apollo 11 (Apollo 13 never landed), so the reason is false (C); keyed A."
+407,Seleksi PTN,PTN,C,wrong,"Gandhi's non-violence rested on humanism (A); keyed C ""the education system demands patience"" is not a recognised reason."
+420,Seleksi PTN,PTN,D,wrong,"""Not a reason IP was banned"": Suwardi's 1913 pamphlet protested the centenary of Dutch liberation from France (D, a true reason); ""from Spain"" (A) is the false statement."
+433,Seleksi PTN,PTN,C,wrong,Gathering sources (heuristics) = examining newspaper reports (E); interpreting sources (keyed C) is the interpretation stage.
+99,SMA,10,A,false premise,"Hinduism arose in India c. 1500 BC; it reached Indonesia in the early centuries AD, so ""appeared in Indonesia c. 1500 BC"" (keyed) is false."
+132,SMA,11,D,no correct option,Daendels' sale of land to private owners has no listed name; landelijk stelsel (keyed D) is Raffles' land-rent system.
+200,SMA,12,E,no correct option,"Parties were authorised by the Government Edict of 3 November 1945; option E says 3 October; C is the Vice-President's Edict No. X (16 Oct), which gave the KNIP legislative powers."
+261,SMA,12,B,no correct option,The Semanggi incidents were on 13 Nov 1998 and 24 Sep 1999; all options are May 1998 dates; keyed B 12 May is the Trisakti shooting.
+279,SMA,12,C,no correct option,"The MPR decree on human rights is TAP XVII/MPR/1998; none of the listed decrees (keyed C, X/1998 on reform) is about human rights."
+280,SMA,10,E,no correct option,"Sudras are labourers and servants; ""outcasts"" (keyed E) are the paria, outside the caste system; no option names Sudras."
+283,SMA,10,C,two correct options,"The first Hindu inscriptions (Yupa) were found in Kutai (C), which is in Kalimantan (A)."
+300,Seleksi PTN,PTN,D,no correct option,"""Causes of WWI except"": militarism, alliances, imperialism, the arms race (keyed D) and nationalism are all standard causes."
+339,Seleksi PTN,PTN,B,flawed,"The stem itself states that the expedition's main aim was to extend Singhasari's territory (option A), but B is keyed."
+340,Seleksi PTN,PTN,B,false premise,"Land rent (sewa tanah) was Raffles' system (1811–16), not Daendels' (1808–11); Daendels sold land to private owners."
+256,SMA,12,C,false premise,No election was held in 1990; 48 parties contested the 1999 election.
+389,Seleksi PTN,PTN,E,flawed,"Items 1 and 2 are two halves of one title (the Convention Against Torture); item 4 names no real convention; keyed E ""all correct""."
+487,Seleksi PTN,PTN,B,flawed,"""The following candi"" is missing; the question names no temple."
+496,Seleksi PTN,PTN,E,flawed,"Garbled stem (presidential system + Colombo Plan text); the same Colombo Plan question (id 404) is keyed C, this copy E (IGGI)."
+424;442,Seleksi PTN,PTN,C/B,inconsistent duplicate,Identical Arya/Ganges question keyed C in 424 and B in 442.
+425;447,Seleksi PTN,PTN,B/A,inconsistent duplicate,Identical Nusantara–China direct-trade question keyed B in 425 and A in 447.
+427;471,Seleksi PTN,PTN,B/A,inconsistent duplicate,"Identical ""TNI gets defence authority / civil supremacy"" question keyed B in 427 and A in 471."
+432;473,Seleksi PTN,PTN,C/E,inconsistent duplicate,"Identical ""effects of foreign culture under the New Order"" question keyed C in 432 and E in 473."
+421;474,Seleksi PTN,PTN,E/A,inconsistent duplicate,"Same New Order political-restriction ""except"" question keyed E in 421 and A in 474 (A is right: civil servants were not barred from voting)."
+79,SMA,10,A,doubtful,"Textbook functions of oral tradition include depicting the community's ""mental facts"" (A, keyed as the exception); B (descent from gods) is the likelier exception."
+206,SMA,12,A,doubtful,Andi Azis's revolt is usually explained as rejecting the entry of APRIS/TNI troops into South Sulawesi (E); keyed A.
+226,SMA,12,E,doubtful,The Benteng programme's stated aim was credit to native entrepreneurs (A); keyed E (protecting domestic industry).
+381,Seleksi PTN,PTN,A,doubtful,The Djuanda Declaration's point was to make inter-island seas territorial waters (B); keyed A (wider seas) is vaguer.
+411,Seleksi PTN,PTN,C,doubtful,"Fertiliser use is one of the five Panca Usaha Tani measures, so the reason is true; keyed C says it is false."
