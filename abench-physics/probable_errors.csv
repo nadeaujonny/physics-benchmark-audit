@@ -19,3 +19,5 @@ mid,key,our_value,note
 298,373.29 K,373.45 K,"At fixed volume the vapour mass grows by dp/p − dT/T = 3.7×10^3/101325 − 1/373.15 = 0.0338 per K, so 1 g more needs ΔT = 0.296 K: 373.15 + 0.30 = 373.45 K at the 5 s.f. requested. The key starts from 373 K."
 248,373.3 K,373.4 K,Same problem as 298 at 4 s.f.: starting from 373.15 K the final temperature is 373.45 K; the key starts from 373 K.
 158,101.3 cm,100.0 cm,"Condensation starts when the gas is compressed to 75% of its volume, so the pressure rises by 1×10^5/3 Pa = 25.0 cm Hg and the container must be 4 × 25.0 = 100.0 cm long. The key equates 1×10^5 Pa with 76 cm Hg."
+182,5.2°,7.4°,"The rod's axis can tilt in two directions, so ⟨θ²⟩ = 4D_r t with D_r = kT/ζ = 4.14×10^-4 rad²/s, giving 0.129 rad = 7.4° after 10 s. The key uses the one-axis result 2D_r t (5.2°)."
+88,3.6,3.7 m²/s,"Taking 1000 m as the Ekman depth, K = f D²/(2π²) with f = 2Ω sin 30° = 7.29×10^-5 s^-1 gives 3.69 ≈ 3.7 m²/s; no unit is stated."
