@@ -16,3 +16,5 @@ All 258 Physics questions (Palestine, high school) were read and the computation
 ## Identical questions keyed differently
 
 A screen for questions with the same text and the same options (order ignored) but a different keyed option text found 7 pairs in the whole file (`duplicate_conflicts.csv`). In 4 pairs one key is plainly wrong, in 1 both are wrong, 1 is a fiqh ruling where the two keys disagree, and 1 is ambiguous because the word asked about occurs twice in the verse.
+
+Reported as [mbzuai-nlp/ArabicMMLU#3](https://github.com/mbzuai-nlp/ArabicMMLU/issues/3).
