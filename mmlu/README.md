@@ -55,3 +55,10 @@ Follow-up 7 (2026-12-06):
 - Rows are in [social_professional_issues.csv](social_professional_issues.csv).
 
 [all_issues_by_subject.csv](all_issues_by_subject.csv) merges every row from the CSVs in this folder, sorted by subject and row, with the Redux annotator each subject was assigned to in mmlu-redux#9.
+
+Follow-up 8 (2026-12-06): every item outside the Redux 2.0 sample in high_school_geography (98), prehistory (224), high_school_psychology (445) and professional_psychology (512), 1,279 questions. Rows are in [humanities_psychology_issues.csv](humanities_psychology_issues.csv).
+- Wrong keys (8): prehistory 108 (earliest bronze keyed China); high_school_psychology 309 (stages = continuity vs discontinuity, keyed nature vs nurture), 346 (love, not surprise, is the non-primary expression), 533 (systematic desensitization keyed "existential therapy"), 147 (keys the firing itself as what follows firing); professional_psychology 288 (self-control easiest early in a response chain), 383 (stimulus control keyed "self-monitoring"), 60 (norm group does not affect reliability).
+- No or two correct options (5): geography 116 (France and China are both unitary), psychology 362 (median = mode = $60), 418 (gravity receptors are vestibular), professional_psychology 346 and 378 (every option is a correct statement).
+- Broken text: professional_psychology 80, 137, 397, 419 (the stem's start is missing), 356 (keyed option is "#NAME?"); psychology 132 and 516 (statements I–III missing); geography 178 (= and + printed as 5 and 1); prehistory 40 and 83 (refer to a missing image).
+- Doubtful: geography 80, prehistory 275, psychology 240, professional_psychology 104, 214, 291.
+- Professional psychology is an EPPP-prep question bank with many conversion defects, unlike professional medicine and accounting (see follow-up 7).

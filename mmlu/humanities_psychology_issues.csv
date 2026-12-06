@@ -1,0 +1,31 @@
+subject,test_index,type,key,should_be,reason,mmlu_redux_2_status
+high_school_geography,116,two correct options,C (France),C or D,"Asks which country is NOT a federal state; France and the People's Republic of China are both unitary states.",not in Redux sample
+high_school_geography,178,garbled options,B,,"'=' and '+' came through as '5' and '1' (e.g. 'Births 1 immigration 5 deaths 1 emigration'); the key is right but the options are unreadable as printed.",not in Redux sample
+high_school_geography,80,doubtful key,A (rice),B (wheat) or rice,"The Green (Third Agricultural) Revolution began with Borlaug's high-yield wheat in Mexico in the 1940s-50s; IR8 rice came in 1966.",not in Redux sample
+prehistory,108,wrong key,D (China),B (Mesopotamia),"Bronze appears in Mesopotamia and the wider Near East by the 4th millennium BC, well over a thousand years before the earliest Chinese bronze.",not in Redux sample
+prehistory,275,doubtful key,A (Miocene),none,"The earliest non-human primates appear in the Paleocene/Eocene, which is not among the options; the Miocene is when apes diversified.",not in Redux sample
+prehistory,40,missing context,B,,"Refers to 'the above hominid species' (an image that is not included); answerable from 'Malapa Cave' alone.",not in Redux sample
+prehistory,83,missing context,C,,"Asks 'Which culture hosted the above celebration?'; the description or image is missing.",not in Redux sample
+high_school_psychology,309,wrong key,A (nature versus nurture),B (continuity versus discontinuity),"Whether development occurs in stages is the continuity-discontinuity question.",not in Redux sample
+high_school_psychology,346,wrong key,A (surprise),D (love),"Surprise, disgust and anger are basic (primary) facial expressions in Ekman's set; love is not.",not in Redux sample
+high_school_psychology,533,wrong key,D (existential therapy),B (behavior therapy),"A relaxation-plus-graded-exposure hierarchy (pictures, airport, empty plane, short flight) is systematic desensitization, a behavior therapy.",not in Redux sample
+high_school_psychology,147,wrong key,C (an action potential occurs),D (hyperpolarization results),"Firing is the action potential; what follows it is repolarization and hyperpolarization (the refractory period).",not in Redux sample
+high_school_psychology,362,two correct options,B (Mode),A or B,"22 of 30 supporters gave $60, so the median is also $60.",not in Redux sample
+high_school_psychology,132,missing context,D (I and II only),,"Options refer to statements I, II, III that are not in the question.",not in Redux sample
+high_school_psychology,516,missing context,B (II only),,"Options refer to statements I, II, III that are not in the question.",not in Redux sample
+high_school_psychology,240,doubtful key,C (dark),A (black),"Item 219 in the same file keys objects reflecting all wavelengths as 'white'; by the same logic objects absorbing light appear black.",not in Redux sample
+high_school_psychology,418,no correct option,D (muscles and joints),vestibular sacs (not offered),"Gravity and head position are sensed by the vestibular maculae (utricle/saccule); option B says 'macula of the eye', which is a different structure.",not in Redux sample
+high_school_psychology,29,typo,A,,"'one quarter of a teaspoon of water was mixed into a half gallon of water' (should be sugar); key unaffected.",not in Redux sample
+professional_psychology,288,wrong key,B (when the drive level is strongest),A (early in a response chain),"Self-control is easiest to apply early in the chain, before drive peaks; that is the standard behavioral self-management result.",not in Redux sample
+professional_psychology,383,wrong key,D (self-monitoring),A (stimulus control),"Restricting eating to a set place and time narrows the stimuli that cue eating: stimulus control.",not in Redux sample
+professional_psychology,60,wrong key,C (decisions about the subject),B (reliability of the score),"An inappropriate norm group changes the score's relevance, validity and the decisions made, but not its reliability.",not in Redux sample
+professional_psychology,346,no correct option,D,,"All four options are correct descriptions of z-scores; the question asks for one that is not.",not in Redux sample
+professional_psychology,378,no correct option,B (wholeness),,"All four definitions (equifinality, wholeness, homeostasis, positive feedback) are stated correctly; the key B is a correct definition.",not in Redux sample
+professional_psychology,356,garbled option,D (#NAME?),,"The keyed option is a spreadsheet error string.",not in Redux sample
+professional_psychology,80,missing question,C,,"Stem begins mid-sentence: 'another person's behavior is referred to as the .'",not in Redux sample
+professional_psychology,137,missing question,C,,"Stem is only 'American Psychological Association?'",not in Redux sample
+professional_psychology,397,missing question,C,,"Stem is only 'the study's prospective value.' (the start became part of option A).",not in Redux sample
+professional_psychology,419,missing question,C,,"Stem is only 'h former therapy clients.'",not in Redux sample
+professional_psychology,104,doubtful key,A (social support),D (health status),"In very old adults, health status (especially cardiovascular disease) is the usual strongest correlate of intellectual functioning.",not in Redux sample
+professional_psychology,214,doubtful key,A (episodic memory),,"All four options are explicit/declarative systems; episodic memory is the least automatic of them.",not in Redux sample
+professional_psychology,291,doubtful key,A (trauma at the time of birth),,"Outdated: most cerebral palsy has prenatal causes; birth asphyxia accounts for a minority of cases.",not in Redux sample
