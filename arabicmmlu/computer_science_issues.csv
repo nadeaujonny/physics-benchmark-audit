@@ -1,0 +1,9 @@
+ID,level,country,key,type,reason
+7300,Univ,KSA,B,wrong,the component that sets a computer's speed and performance is the CPU (A); keyed B (graphics card)
+7361,Primary,Palestine,A,wrong,"the digit 1 means current is present; ""no electrical value"" is 0 (7356 keys 0); the statement is false (B); keyed A (true)"
+7364,Primary,Palestine,B,wrong,"a byte is the memory space that holds one character, digit or symbol: true (A); keyed B (false)"
+7408,Primary,Palestine,B,wrong,shapes or drawings that can be programmed to respond to commands are sprites/objects (C); keyed B (blocks)
+7492,High,Palestine,B,wrong,IPv6 addresses are written in hexadecimal (D); keyed B (octal)
+7505,Primary,Palestine,B,wrong,"the link between the user and the hardware without which the computer cannot run is the operating system (C); keyed B (""the program"")"
+7521,Primary,Palestine,B,wrong,"the Minecraft Hour of Code characters are Alex and Steve (D, both); keyed B (Steve only)"
+7732,High,Jordan,A,wrong,depth-first search is called vertical search (B); keyed A (horizontal); 7650 keys it correctly as vertical

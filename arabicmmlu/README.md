@@ -37,6 +37,10 @@ Because the EXAMS-derived biology was so bad, I also read the other 339 EXAMS-de
 
 Across all 534 EXAMS-derived questions, 131 keys (25%) are wrong; by EXAMS subject and grade the worst are Biology 12 (18/24), Islamic Studies 5 (11/17), Social 6 (18/29), Biology 11 (5/12) and Social 4 (10/25). All 131 carry the same key in EXAMS (`../exams/arabic_wrong_keys.csv`).
 
+## Computer Science (all 554 read)
+
+All 554 Computer Science questions (Saudi university, Jordanian and Palestinian school): **8 wrong keys** (1.4%, `computer_science_issues.csv`), e.g. 7492 (IPv6 keyed as octal) and 7732 (depth-first search keyed "horizontal search", while 7650 keys it correctly). Curriculum-specific Scratch and Minecraft items were taken at face value.
+
 ## Identical questions keyed differently
 
 A screen for questions with the same text and the same options (order ignored) but a different keyed option text found 7 pairs in the whole file (`duplicate_conflicts.csv`). In 4 pairs one key is plainly wrong, in 1 both are wrong, 1 is a fiqh ruling where the two keys disagree, and 1 is ambiguous because the word asked about occurs twice in the verse.
