@@ -33,3 +33,5 @@ mid,key,issue
 334,−18.8 cm/s,"Same as 168: the phase at t = 0 is not given, so the velocity at 0.5 s is undetermined."
 67,5.7×10^7,Asks to 'write the differential equation for H' but expects a number (unit field 'E').
 315,3,"Distance printed as 1.5 µm; the key, 3 µm displacement amplitude, fits r = 1.5 m. The answer's unit is missing."
+50,2.1 cm,"The surface tension is given only as the symbol α. With water's 0.073 N/m, Δh = (2α/ρg)(1/r1 − 1/r2) = 2.0 cm; the key 2.1 implies α ≈ 0.077."
+304,3.75 cm,Says 'mirror' (镜) but asks for a lens focal length. Only a lens gives a reduced real image 16 cm from the object; the key fits a lens.

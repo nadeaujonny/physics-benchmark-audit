@@ -53,3 +53,8 @@ mid,key,corrected,reason
 349,3.13×10^4,6.26×10^4 m/s,"The threshold is 10.2 eV of CM energy, mv²/4 = 10.2 eV, so v = 6.26×10^4 m/s. The duplicate problem 245 is keyed 6.26×10^4; this copy has half."
 5,0.35 rad,3.5×10^-5 rad,"Dark-fringe spacing Δx = λ/(2nθ), so θ = 632.8×10^-9/(2 · 1.50 · 6×10^-3) = 3.5×10^-5 rad."
 363,1.9×10^5,≈2.7×10^3 Pa (adiabatic),"1.9×10^5 Pa is the pressure itself, nRT/V = 0.3·8.314·300/0.004 = 1.87×10^5 Pa, not its change. With the given γ's (an adiabatic change), Δp = γ_mix·p·1% = (0.95/0.65)·1.87×10^5·0.01 ≈ 2.7×10^3 Pa (1.9×10^3 if isothermal)."
+1,2.46×10^15 Hz,5.77×10^15 Hz,"Photon energy = electron KE (½mv² = 10.3 eV) + 13.6 eV = 23.9 eV, so f = 5.77×10^15 Hz. The key corresponds to about 10.2 eV, i.e. the KE alone."
+140,3.3,3,"d/λ = 2×10^-6/589.3×10^-9 = 3.39, so the highest observable order is 3 (orders are integers)."
+142,31,0.032,The question asks for nuclear energy ÷ gravitational energy: 0.0072c²/(GM/R) = 6.5×10^14/2.0×10^16 = 0.032. The key 31 is the inverse ratio.
+204,150 MeV,0.30 MeV,"ΔE ≈ ħ/τ = 6.58×10^-22 MeV·s / 2.2×10^-21 s = 0.30 MeV. (150 MeV is the real ρ width, which goes with τ ≈ 4.4×10^-24 s.)"
+313,9.9×10^-13 kg,6.3×10^-2 kg,"20 days = 4 half-lives, so 1 kg/16 = 0.0625 kg remains."
