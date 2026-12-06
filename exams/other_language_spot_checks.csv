@@ -48,3 +48,6 @@ e143a576-839f-11ea-8e1f-8c85906c192b,Serbian,Chemistry,A,wrong key,SO2 + 2 NaOH 
 473e7c33-8d4a-11ea-ae7d-54bef70b159e,Serbian,Physics,B,flawed,"de Broglie wavelength printed as ""2015λ"" (the exam year merged into ""2λ""); keyed p/2."
 72f3e410-88c6-11ea-9580-e90b5d216c49,Serbian,Physics,D,flawed,"Options garbled: B reads only ""value."" and D merges the isobaric and adiabatic options."
 79256e76-88c6-11ea-9948-f539ccb75afc,Serbian,Physics,@,flawed,"Key stored as ""@"" (the answer, 3 m/s², is C)."
+77ff23ac-88c6-11ea-b79e-af0cba50c6c0,Croatian,Physics,A,wrong key,"Which phenomenon is explained by thermal (random molecular) motion: perfume spreading through a room (C, diffusion); keyed A (sea breeze, which is convection)."
+78147810-88c6-11ea-b79e-af0cba50c6c0,Hungarian,Physics,B,wrong key,Hungarian original of 77ff23ac: the perfume option (A) is explained by thermal motion; keyed B (sea breeze).
+558b7e5b-8d4a-11ea-ae7d-54bef70b159e,Croatian,Physics,A,flawed,"Stem lost the symbols (""maximum kinetic energy ... if the amplitude is increased to""), and the options are garbled."
