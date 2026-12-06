@@ -77,3 +77,5 @@ data/test/construction_project_management.csv,32,34,A (50∠60),"Dip direction S
 data/test/chinese_civil_service_exam.csv,106,108,B,"Two options are false: B (nuclear plants run on uranium, not titanium) and D (a stethoscope does not increase the heart's vibration amplitude; it concentrates the sound)."
 data/test/business_ethics.csv,116,118,C,"The stem itself contains '（B）' in the blank, pointing to option B (财产权), while the key is C (所有制); item 185 is the same question with a clean stem."
 data/test/public_relations.csv,4,6,C (Ford),"Contradicts item 133, which asks the same question and is keyed C (AT&T)."
+data/test/marxist_theory.csv,51,53,C,Key C ('scientific progress is the purpose of practice') does not follow from Engels's line; none of the options says practice drives cognition.
+data/test/marxist_theory.csv,55,57,D,Option C repeats the question stem word for word.
