@@ -28,3 +28,5 @@ The other German physics keys check out.
 ## 3. Structural screen of the whole test split
 
 `test_format_issues.csv`: 53 of 19,736 test questions have a structural problem: 37 where the keyed option's text appears twice (so another letter is equally correct), 13 with other duplicate options, and 3 whose key is not one of the option labels. Most are Vietnamese (20) and Turkish (7).
+
+Reported as https://github.com/mhardalov/exams-qa/issues/4.
