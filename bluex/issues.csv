@@ -1,0 +1,8 @@
+id,key,correct,type,reason
+USP_2021_5,A,D,wrong key,"Card-machine fee of 6%: the merchant keeps 0.94·V, so V = P/0.94 (D). The key A (V = P + 0,06) is not even dimensionally a price change. Published resolutions of Fuvest 2021 give D."
+UNICAMP_2018_38,C,A,wrong key,"Newton's second law in the Principia: a change in motion is proportional to the motive force impressed and takes place along the straight line in which that force is impressed; applied to discrete (impulse) cases and to continuous action. That is A (motion, force, straight, impressed, discrete, continuous); C swaps straight/impressed and discrete/continuous."
+UNICAMP_2018_27,D,D (as printed in the exam),extraction,"The line x + 3y = 10 is at distance √10 from the origin, so the answer is r > √10. The extracted option D reads 'r > 10' (the root sign was lost), which as written is not an 'if and only if' condition."
+UNICAMP_2019_69,C,-,extraction,"The circle reads x² + y² − y + 3 = 0, which has no real points (x² + (y − 1/2)² = −11/4). The exam's circle is x² + y² − 4y + 3 = 0, which meets the parabola y = 3x² + 1 in three points (C); the digit 4 was lost."
+USP_2020_79,C,-,extraction,"Options a, c and d all read 'P1 < P2 < P3' (the inequality symbols were lost in extraction), so the item cannot be answered as printed. The physics gives P2 < P1 < P3."
+UNICAMP_2019_60,None,-,no key,"Annulled question kept in the dataset with answer null."
+USP_2022_54,None,-,no key,"Annulled question kept in the dataset with answer null."
