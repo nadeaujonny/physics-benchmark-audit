@@ -58,3 +58,7 @@ e143a576-839f-11ea-8e1f-8c85906c192b,Serbian,Chemistry,A,wrong key,SO2 + 2 NaOH 
 738e3c72-88c6-11ea-b7b7-c16a18ebefaa,Hungarian,Physics,A,flawed,"Atomic mass unit item: the fraction and comparison symbols were lost, so the options read ""1AU a tömegdefektus miatt."" etc."
 79abd448-88c6-11ea-9825-59f16e832e86,Hungarian,Physics,C,flawed,"Displacement after half a period: options A and C both read ""2 R"" (the π was lost from one of them)."
 797da230-88c6-11ea-9580-e90b5d216c49,Hungarian,Physics,B,flawed,"Coulomb force at 4x distance: options A and B both read ""részére csökken"" (the fractions 1/4 and 1/16 were lost)."
+75073374-88c6-11ea-9825-59f16e832e86,Hungarian,Chemistry,A,wrong key,"In which reaction is the sulfur atom of a compound oxidised: H2S + I2 = 2 HI + S (E, S -2 -> 0; text garbled as ""H S + I = 2 HI + S 2 2""); keyed A (SO2 + NaOH, not a redox reaction)."
+75077a8c-88c6-11ea-9825-59f16e832e86,Hungarian,Chemistry,C,wrong key,"Which reaction does not give the products written: Cu + H2SO4 = CuSO4 + H2 (A; copper does not liberate hydrogen); keyed C (2 Cu + O2 = 2 CuO, which is correct)."
+7c27b9a8-88c6-11ea-9580-e90b5d216c49,Hungarian,Chemistry,A,wrong key,"Burning 2 dm3 of hydrogen needs 1 dm3 of oxygen (C, 2 H2 + O2); keyed A (2 dm3)."
+74c37fbc-88c6-11ea-b03c-fd2767892dea,Hungarian,Chemistry,C,two correct options,"""Metal that dissolves in nitric acid regardless of concentration"": zinc (keyed C) but copper (D) also dissolves in both dilute and concentrated HNO3."
