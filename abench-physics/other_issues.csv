@@ -48,3 +48,9 @@ mid,key,issue
 203,17 K,"On-time printed as 8×10^-1 s; the key needs 8×10^-3 s. As written, the temperature swing would be about 10³ K."
 344,0.78 A,"With C = 12 nF as printed, I0 = 50·sqrt(1/R² + (ωC)²) = 0.50 A. The key 0.78 A needs C = 12 µF."
 160 / 320 and 22 / 365,,More duplicate problems (consistent keys).
+112,1.75,"A fourth copy of the triple-point problem (with 149, 284 and 352), again with Q = 2.25×10^5 J; the key fits Q = 0.255 kJ."
+45,4.3×10^-29 kg,"Nuclei misnamed: 'tritium nucleus 1.1 MeV' and 'hydrogen nucleus 7.1 MeV' should be deuteron and helium-4; the key, 24 MeV/c², is for d + d → He-4."
+242,1.02×10^8 W,"The key needs an efficiency of 49% (70% of Carnot, as in problem 4); the '70%' was dropped. With Carnot efficiency the input is 71.4 MW."
+32 / 386,77 C,"The same problem twice; in both, Q is never defined."
+169 / 217,120 / 20,The same battery problem twice with different keys; 169's 120 is right (see 217).
+375 / B-94,1.2×10^5,"Duplicate of dynamic-set problem 94, subid 0 (consistent)."
