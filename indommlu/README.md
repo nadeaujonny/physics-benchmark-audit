@@ -24,6 +24,19 @@ Every chemistry question was read and the computational ones recomputed (`kimia_
 - 2483: Kc computed from moles instead of concentrations (keyed 0.05, correct 0.025).
 - 2600: "the pH of pure water stays 7 when heated" keyed as true.
 
+## IPA (all 970 read)
+
+The primary- and junior-high science questions (`ipa_issues.csv`): **45 wrong keys, 4 questions with no correct option, and one key (4223, E) that is not among its four options** (5%). Examples:
+
+- 3612: Earth lies between Mars and Jupiter (keyed); 3614: 2009 keyed as a leap year.
+- 3772: human hearing keyed as 20–10,000 Hz.
+- 3883: molten rock inside the Earth keyed "lava"; 3888: the Sun keyed as mostly hydrogen and oxygen.
+- 3961: 500 N on 1000 kg keyed 1 m/s².
+- 4061: a 3:1 cross with 48 offspring keyed 3 recessive instead of 12.
+- Several twins disagree: 3930/4032 (keyed spermatogonium as the first haploid stage) are wrong both times, 4162 keys Saturn as having the most moons and 4181 keys Jupiter.
+
+A dataset-wide check for keys that are not among the listed options found only two: 4223 (IPA) and 14150 (Bahasa Indonesia, key D with options A–C).
+
 ## Identical questions keyed differently
 
 17 groups of questions with the same text and options carry different keys; most are in the regional-language subjects. Clear cases are in `duplicate_conflicts.csv`.

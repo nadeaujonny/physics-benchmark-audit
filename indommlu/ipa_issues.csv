@@ -1,0 +1,51 @@
+id,level,kelas,key,type,reason
+3550,SD,6,C,wrong,"echolocation uses sound alone (B); keyed C ""eyes and sound"""
+3552,SD,6,D,wrong,insect-eating plants do it to get nitrogen (B); keyed D water
+3612,SD,6,B,wrong,Earth lies between Venus and Mars (D); keyed B Mars and Jupiter
+3613,SD,6,C,wrong,21 June to 23 September is winter in the southern hemisphere (D); keyed C spring
+3614,SD,6,C,wrong,2008 is the leap year (B); keyed C 2009
+3645,SD,6,A,wrong,"coloured soap bubbles show that light can be split into colours (B); keyed A ""passes through clear objects"""
+3651,SD,6,D,wrong,"because Earth rotates west to east, people in Jakarta see the sun rise first in Ambon (B); keyed D (longer December days in the south, which is due to the axial tilt, not rotation)"
+3674,SD,6,B,wrong,a lever load feels lighter when the effort arm is lengthened (A); keyed B shortened
+3683,SD,6,D,wrong,a material that does not conduct electricity is an electrical insulator (A); keyed D heat conductor
+3730,SD,4,B,wrong,benalu (mistletoe) is a parasite on its host (D); keyed B epiphyte (3760 in the same set calls it parasitism)
+3772,SD,4,C,wrong,"normal human hearing is 20-20,000 Hz (D); keyed C 20-10,000 Hz"
+3782,SD,6,B,wrong,"day and night come from Earth's rotation, not its revolution; keyed B"
+3783,SD,6,C,wrong,a Moon that enters only the penumbra gives a penumbral eclipse (A); keyed C total
+3789,SD,6,A,wrong,"a calculator runs on a solar cell or battery, not grid power from a nuclear plant; keyed A, while radio, TV and fan are the grid devices"
+3811,SD,6,C,wrong,"the planet textbooks call the most beautiful is Saturn, for its rings (B); keyed C Jupiter"
+3812,SD,6,A,wrong,a small body whose distance from the Sun is sometimes very large is a comet (C); keyed A asteroid
+3841,SD,5,C,wrong,"""not a result of deforestation"": tsunami (B); keyed C flood, which deforestation does cause"
+3844,SD,5,B,wrong,the benefit of an eruption is fertile soil (A); keyed B building damage
+3875,SD,5,C,wrong,"the coin lands first because air holds back the paper (A); keyed C ""the coin is heavier"""
+3882,SD,5,D,wrong,limestone under heat and pressure becomes marble (C); keyed D slate (from shale)
+3883,SD,5,D,wrong,molten rock inside the Earth is magma (C); keyed D lava
+3886,SD,5,C,wrong,"""not a layer of the atmosphere"": hydrosphere (D); keyed C troposphere"
+3887,SD,5,A,wrong,dark soil rich in humus is humus soil (C); keyed A clay
+3888,SD,5,C,wrong,the Sun is mostly hydrogen and helium (B); keyed C hydrogen and oxygen
+3903,SD,4,C,wrong,"the seed-eating bird is the sparrow (pipit, A); keyed C swiftlet (walet), which eats insects"
+3905,SD,4,C,no_correct,"no option pairs two complete metamorphosers: cockroaches and crickets, grasshoppers and frogs undergo incomplete or different development; keyed C cockroach and butterfly"
+3906,SD,4,B,no_correct,"cockroach eggs hatch into nymphs; options caterpillar, larva, cocoon, pupa; keyed B larva"
+3924,SD,4,C,no_correct,"commensalism is remora-shark (1) and orchid-host (2) only; bee-flower (3) and clownfish-anemone (4) are mutualism; no option is {1,2}; keyed C (1, 2, 3)"
+3927,SD,4,C,wrong,asexual propagation with human help is artificial vegetative reproduction (B); keyed C natural vegetative
+3930,SD,4,A,wrong,"cells first become haploid at the secondary spermatocyte stage (C); keyed A spermatogonium, which is diploid"
+3950,SD,4,D,wrong,an unbroken food chain indicates a balanced ecosystem (B); keyed D imbalance
+3961,SD,4,C,wrong,a = 500 N / 1000 kg = 0.5 m/s2 (D); keyed C 1 m/s2
+3972,SD,4,A,no_correct,"every option is false: melting absorbs heat, freezing releases it, evaporation absorbs, condensation releases; keyed A ""melting releases heat"""
+4032,SMP,9,A,wrong,same as 3930: haploid from the secondary spermatocyte (C); keyed A spermatogonium
+4041,SMP,9,C,wrong,same as 3927: artificial vegetative reproduction (B); keyed C natural
+4061,SMP,9,B,wrong,F2 of Mm x Mm: 1/4 of 48 = 12 white (C); keyed B 3
+4126,SMP,7,B,wrong,"sexual (generative) reproduction in Paramecium is conjugation (A); keyed B binary fission, which is asexual"
+4135,SMP,7,D,wrong,"guava and apple are both air-layered (A); keyed D includes cassava, which is grown from stem cuttings"
+4141,SMP,7,A,wrong,"hanging anthers, light abundant pollen and plain white petals mark wind pollination (anemogamy, B); keyed A water pollination"
+4149,SMP,7,C,wrong,"to test whether light matters, put one group of seeds in the light and one in the dark (B); keyed C (all in warm light, no control)"
+4159,SMP,7,D,wrong,"salt pans, tidal rice fields and ships docking all use the tides; plantations (keyed D) do not (the stem has likely lost ""except"")"
+4173,SMP,7,D,wrong,"satellites, space laboratories and planetary exploration are purposes of space exploration; recreation (keyed D) is the odd one out (the stem has likely lost ""except"")"
+4181,SMP,7,A,wrong,"Saturn has the most known moons (B), as its twin 4162 is keyed; keyed A Jupiter"
+4223,SMP,7,E,key_not_an_option,key E but only options A-D exist; the twin 4276 is keyed B
+4232,SMP,7,B,wrong,DDT in female birds causes thin eggshells (D); keyed B sterility
+4237,SMP,7,A,wrong,acid rain from coal and vehicles comes from sulfur dioxide (C); keyed A carbon dioxide
+4239,SMP,7,D,wrong,"""not an advantage of solar panels"": producing power at night (C), which they cannot do; keyed D (no SO2), which is an advantage"
+4311,SMP,9,C,wrong,"abiotic components are water (2), mud (5) and air (6) (D); keyed C includes earthworms (4)"
+4320,SMP,9,C,wrong,"chemical changes are rusting (1) and making cheese (4) (B); keyed C (boiling water and melting tin, both physical)"
+4362,SMP,9,D,wrong,reproduction is shown by a flower becoming fruit (1) and amoeba fission (2) (A); keyed D (tail shedding and colour change)
