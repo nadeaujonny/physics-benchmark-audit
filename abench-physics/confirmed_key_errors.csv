@@ -34,3 +34,4 @@ mid,key,corrected,reason
 219,4.46 kg/s,0.446 kg/s,"Vertical pipe: Δp_eff = (4.13 − 1.72)×10^5 − ρgL = 1.04×10^5 Pa; Poiseuille Q = πr⁴Δp/(8ηL) = 4.80×10^-4 m³/s, i.e. 0.446 kg/s. The key is ten times too large."
 295,30 cm,5.0×10^-6 cm,Mean free path = v̄·τ = 500 m/s · 10^-10 s = 5×10^-8 m = 5×10^-6 cm (the 60 km/h wind is negligible and doesn't change this).
 396,2×10^-2 m,4×10^-10 m,a³ = 4μ/(ρN_A) gives a = 5.59×10^-10 m; the nearest Na–Na distance is a/√2 = 3.95×10^-10 m (Na–Cl = 2.8×10^-10). The key 2×10^-2 m is off by eight orders of magnitude.
+358,2.25×10^-7 s,3.50×10^-7 s,Δt' = γ(t − vx/c²) = 1.25·(3.0×10^-7 − 0.6·10/(3×10^8)) = 1.25·2.8×10^-7 = 3.5×10^-7 s.
