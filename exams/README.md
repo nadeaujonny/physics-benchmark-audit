@@ -59,4 +59,4 @@ Reported as https://github.com/mhardalov/exams-qa/issues/4.
 
 ## Arabic (added 2026-12-06)
 
-Found while auditing ArabicMMLU, which copies 534 Arabic EXAMS test questions with the same keys (`arabic_wrong_keys.csv`, 130 rows, 24% of the 534 read). Biology grade 12: 18 of 24 keys wrong; grade 11: 5 of 12. Islamic Studies grade 5: 11 of 17. Social (grades 4-12): 78 of 262. Physics: 8 of 46. Science: 4 of 124.
+Found while auditing ArabicMMLU, which copies 534 Arabic EXAMS test questions with the same keys (`arabic_wrong_keys.csv`, 130 rows, 24% of the 534 read). Biology grade 12: 18 of 24 keys wrong; grade 11: 5 of 12. Islamic Studies grade 5: 11 of 17. Social (grades 4-12): 78 of 262. Physics: 8 of 46. Science: 4 of 110.
