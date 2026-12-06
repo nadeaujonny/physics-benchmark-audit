@@ -27,3 +27,6 @@ mid,key,issue
 168,10.4,"The initial phase (or position at t = 0) is not given, so x(0.5 s) is undetermined. The key 12·cos(π/6) assumes one."
 56 / 193,12.5,Duplicate problems (consistent keys).
 166,4.8 d,"Says the semi-major axis is known but never gives it. Vis-viva from r_p and v gives a = 8.60×10^9 m and T = 5.0 d, not 4.8."
+78,1.4×10^11,Same garbled distance as 57 (a = 1.75×10^4 R0); the key needs 1.75×10^9 R0.
+72,199 km,"With one end open and one measurement, the fault resistance is unknown, so the position is undetermined. (The source problem has a second measurement.)"
+23 / 323,40,Duplicate problems (consistent keys).

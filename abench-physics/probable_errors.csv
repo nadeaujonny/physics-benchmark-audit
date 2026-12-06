@@ -5,3 +5,4 @@ mid,key,our_value,note
 63,146 K,≈1.7×10^3 K,"For a body that absorbs and emits only near 500 nm, equilibrium means B_λ(T) = (R_sun/2R)²·B_λ(6000 K), giving T ≈ 1700 K. We could not reproduce 146 K."
 198,9.70 m,9.03 m,"With the centre of mass at H/2 = 0.95 m and g_moon/g_earth = 3.8²/81, the height is 0.95 + 1.44·81/3.8² = 9.03 m. An estimation problem, but 9.70 does not follow from the stated data."
 212,−1.03 kg/m^4,−0.513 kg/m^4,"Half the CO2 molecules are 14CO2: ρ = ½·n0·46 u = 1.03 kg/m³, falling to zero over 2 m, so the gradient is −0.51 kg/m⁴. The key is twice that: either all molecules or a 1 m tube."
+16,1.25,1.00 mm,Geometric image size f·d/L = 160 m · 2 m / 320 km = 1.0 mm (the Airy disk is 0.09 mm). We could not reproduce 1.25.
