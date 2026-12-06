@@ -60,3 +60,7 @@ Reported as https://github.com/mhardalov/exams-qa/issues/4.
 ## Arabic (added 2026-12-06)
 
 Found while auditing ArabicMMLU, which copies 534 Arabic EXAMS test questions with the same keys (`arabic_wrong_keys.csv`, 131 rows, 25% of the 534 read; two of them, the camel items, were already in `duplicate_key_conflicts.csv`). Biology grade 12: 18 of 24 keys wrong; grade 11: 5 of 12. Islamic Studies grade 5: 11 of 17; Islamic Studies overall 18 of 77. Social (grades 4-12): 78 of 262. Physics: 8 of 46. Science: 4 of 110.
+
+## Other languages, spot checks (added 2026-12-06)
+
+Random samples of 15 from Hungarian physics and chemistry, Albanian, Macedonian, Turkish, Serbian chemistry and Croatian, Macedonian, Albanian, Turkish, Serbian physics, plus all 111 Italian chemistry questions: no broken blocks like the Bulgarian or Arabic ones; 6 wrong keys and 1 item with two correct options (`other_language_spot_checks.csv`).
