@@ -11,4 +11,6 @@ Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **electrical_engineering: 2 wrong keys** — 36 (voltage keyed as a relative quantity), 69 (superposition: voltage source → short, current source → open, keyed the other way round; item 28 of the same file has it right); 2 items with no correct option (98, apparent power; 104, a 110 kV line's natural power). Questions that hinge on Chinese grid codes and operating rules were not judged.
 - **high_school_chemistry: 1 wrong key** — 87 (keys 'burning large amounts of firewood is low-carbon living' as the true statement; item 130 treats it as false); 1 item with two incorrect statements (55).
 
-In total 17 of 726 keys are wrong (2.3%); 27 of 726 items (3.7%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
+Also answered by hand, with no wrong keys found: `college_mathematics.csv` (105) and `high_school_biology.csv` (169), which gives a sense of how unevenly the errors are spread.
+
+In the five files with findings, 17 of 726 keys are wrong (2.3%); 27 of 726 items (3.7%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
