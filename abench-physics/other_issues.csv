@@ -7,3 +7,4 @@ mid,key,issue
 53,10,"No unit. The kinetic mean free path at 1.33×10^-3 Pa is 7.8 m, so the effective value is the vessel size, 10^-2 m; the key '10' fits only if the unit is mm."
 58 / 380,8.57 / 8.53,"The same problem appears twice with different keys. The divider calculation gives 8.53 Ω; problem 58 also says the rheostat is in series, which would make the 0.6 efficiency requirement automatic."
 188 / 379,19.5,"The same problem appears twice (same key). Both say 'square well' but give sides a and b."
+167,3.84×10^5 V,"Exponent garbled: with a = 0.50×10^20 (Ω·m³)^-1 the potential difference is V = E(R)·(π/2)·sqrt(γ0/a) ≈ 4×10^-10 V. The key 3.84×10^5 V corresponds to a = 0.50×10^-10."
