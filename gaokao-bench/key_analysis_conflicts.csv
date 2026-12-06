@@ -1,0 +1,8 @@
+file,index,year,sub_question,key,analysis_says,verdict
+2010-2022_English_Reading_Comp.json,123,2022,1 (Q12 Sydney first paragraph),D,C,key wrong: the paragraph ends "it is the harbor that makes the city" (C: the key to Sydney's development); D (1960s tourist attractions) is not its subject; the item's own analysis gives C
+2010-2022_English_Reading_Comp.json,23,2012,1 (Q67),A,B,analysis typo: its reasoning supports A
+2010-2022_English_Reading_Comp.json,23,2012,2 (Q68),D,C,analysis typo: its reasoning (examples) supports D
+2010-2022_Political_Science_MCQs.json,278,2021,1,D,C,analysis typo: it marks 2 and 4 correct (= D) but ends "故本题选C"
+2010-2022_Biology_MCQs.json,9,2011,1,B,BD,analysis typo: it marks D wrong but ends "故选：BD"
+2010-2022_English_Fill_in_Blanks.json,9,2015,12 (Q52),C,A,analysis typo: ends "故选A项" after "52．C"
+2012-2022_English_Cloze_Test.json,5,2015,1 (Q36),B,D,analysis typo: ends "故选D" after "36．B"
