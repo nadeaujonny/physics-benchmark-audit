@@ -19,6 +19,6 @@ Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **computer_science: 3 wrong keys** — 22 (Cisco ISL keyed for a multi-vendor trunk), 127, 203 (keys a spreadsheet-mangled '2.00708E+13'); 3 flawed or doubtful (87, 141, 194).
 - **virology: 5 wrong keys** — 10, 27, 38 (the epidemiological triangle), 146 (enveloped viruses keyed as entering by lysing the membrane), 159 (a naked virion keyed as having an envelope); 1 item with no correct option (71).
 
-Also answered by hand, with no wrong keys found: `college_mathematics.csv` (105) and `high_school_biology.csv` (169), which gives a sense of how unevenly the errors are spread.
+Also answered by hand, with no wrong keys found: `college_mathematics.csv` (105), `high_school_biology.csv` (169) and `college_engineering_hydrology.csv` (106), which gives a sense of how unevenly the errors are spread.
 
 In the thirteen files with findings, 57 of 2,003 keys are newly found wrong (2.8%); 96 of 2,003 items (4.8%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
