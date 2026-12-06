@@ -95,3 +95,7 @@ All 920 test questions read (Croatian 242, Serbian 251, Macedonian 264, Albanian
 ## Bulgarian, Italian and Hungarian biology (2026-12-06)
 
 All 577 test questions read (Bulgarian 347, Italian 184, Hungarian 46). Bulgarian biology keys are almost all right (2 wrong of 347), unlike Bulgarian physics and chemistry. Italian (translated from the Croatian state matura): 5 wrong keys, 4 of them from translation (a dropped negation, oviduct rendered as ovary, a reflex-arc key and a sprain key that differ from the correct Croatian originals); one more Italian item (4c16f920) was already counted. Hungarian: no wrong keys, 2 flawed items.
+
+## Vietnamese biology (2026-12-06)
+
+All 336 test questions read, recomputing the genetics and count-the-true-statements items. 2 wrong keys (a lac-operon item whose statements were edited from an exam original but whose key was not, and an mRNA-from-coding-strand item keyed to the complement), 1 with two correct options, 2 doubtful.
