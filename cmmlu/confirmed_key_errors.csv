@@ -192,3 +192,4 @@ data/test/elementary_chinese.csv,176,178,A (two),D (three),"The 108 heroes of th
 data/test/elementary_chinese.csv,187,189,B (Qin Shi Huang),C (Wu Zetian),The famous blank stele in Shaanxi stands at the Qianling tomb of Wu Zetian.
 data/test/elementary_chinese.csv,202,204,A (midsummer),D (late spring),"绿肥红瘦 (Li Qingzhao, 如梦令) describes late spring after a night of wind and rain."
 data/test/elementary_chinese.csv,221,223,A (枫桥夜泊),B (夜书所见),'萧萧梧叶送寒声，江上秋风动客情' opens Ye Shaoweng's 夜书所见.
+data/test/world_history.csv,108,110,D (Geneva Conference),B (Bandung Conference),"Dulles feared Asian and African states meeting 'with the West absent'; the 1954 Geneva Conference included the US, UK and France, the 1955 Bandung Conference did not."
