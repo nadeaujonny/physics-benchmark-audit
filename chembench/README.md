@@ -9,4 +9,4 @@ The screen independently finds most of the items already reported in [chembench#
 - Wrong key (7): parallel reactions of different order (key states the reverse of the rule), cationic polymerisation of styrene keyed fastest in water, GC retention keyed to decrease with boiling point and with analyte polarity, N-vinylcarbazole keyed as anionically polymerisable, "ethyl nitrite" keyed as more acidic than malononitrile (the key fits nitroethane), and an assertion/reason item where the reason does explain the assertion.
 - Key leaves out a correct option (3): sodium chlorate as the oxidiser in sugar/chlorate mixtures, LDPE transparency from its amorphous structure, and peak area in GC quantitation. A model that gives the full answer scores 0 on these.
 
-Reported as https://github.com/lamalab-org/chembench/issues/ (see the top-level README for the link).
+Reported as https://github.com/lamalab-org/chembench/issues/867.
