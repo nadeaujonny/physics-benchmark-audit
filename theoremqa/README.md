@@ -3,7 +3,7 @@
 Source: github.com/wenhuchen/TheoremQA, `theoremqa_test.json` (800 questions). The eval accepts a number within 4% of the key.
 
 ## What we ran
-1. All 131 Physics and 81 Finance questions, and the 128 EECS questions without a figure, re-solved by hand or recomputed (figure questions skipped).
+1. All 131 Physics and 81 Finance questions, re-solved by hand or recomputed (figure questions skipped). The 128 EECS questions without a figure were read and recomputed where quick; about a dozen long ones (TCP timing, histogram thresholds, Fourier-descriptor judgments) were not.
 2. For the 67 questions whose `explanation` points to a text solution, the key was matched against the numbers in that solution.
 
 Reported as [TheoremQA #6](https://github.com/wenhuchen/TheoremQA/issues/6) on 2026-12-05.
