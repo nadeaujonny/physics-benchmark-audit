@@ -43,3 +43,8 @@ mid,key,issue
 37,−49,"No unit. Δx′ = γ(Δx − vΔt) = −1.48×10^10 m, which is −49 light-seconds; the key fits only that unit."
 114,1.86×10^-1,Resistance printed as 3.28×10^3 Ω/m (should be 10^-3). The key matches neither the electric (≈5×10^-15 J/m³) nor the magnetic (≈1 J/m³ at the surface) energy density.
 123 / 316,17,Duplicate problems (316's unit field is garbled).
+326,4,Thorium is printed with Z = 80 (as in problem 28 and the dynamic set). With Z = 80 the decay to Pb-82 needs 14 β⁻ decays; the key 4 uses the real Z = 90.
+216,2.6×10^7,"The mirror reflectivity is not given, so the resolving power is undetermined. The key implies a finesse of about 156 (R ≈ 0.98)."
+203,17 K,"On-time printed as 8×10^-1 s; the key needs 8×10^-3 s. As written, the temperature swing would be about 10³ K."
+344,0.78 A,"With C = 12 nF as printed, I0 = 50·sqrt(1/R² + (ωC)²) = 0.50 A. The key 0.78 A needs C = 12 µF."
+160 / 320 and 22 / 365,,More duplicate problems (consistent keys).
