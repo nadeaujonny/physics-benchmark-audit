@@ -1,0 +1,20 @@
+file,line_1based,type,detail
+gaokao-english.jsonl,89,answer leaked,The question text contains the answer letter 'D' (label D).
+gaokao-english.jsonl,95,answer leaked,The question text contains the answer letter 'D' (label D).
+gaokao-english.jsonl,96,answer leaked,The question text contains the answer letter 'A' (label A).
+gaokao-english.jsonl,97,answer leaked,The question text contains the answer letter 'C' (label C).
+gaokao-english.jsonl,98,answer leaked,The question text contains the answer letter 'B' (label B).
+gaokao-english.jsonl,99,answer leaked,The question text contains the answer letter 'C' (label C).
+gaokao-english.jsonl,100,answer leaked,The question text contains the answer letter 'D' (label D).
+gaokao-english.jsonl,101,answer leaked,The question text contains the answer letter 'B' (label B).
+gaokao-physics.jsonl,156,empty options,"Options B, C and D are empty strings; the label is D (an empty option)."
+aqua-rat.jsonl,118,keyed answer duplicated,keyed C 8.75 is also option A; a model choosing the twin letter is scored wrong.
+aqua-rat.jsonl,125,keyed answer duplicated,keyed E 6 kmph is also option B; a model choosing the twin letter is scored wrong.
+aqua-rat.jsonl,127,keyed answer duplicated,keyed B 59:91 is also option D; a model choosing the twin letter is scored wrong.
+aqua-rat.jsonl,194,keyed answer duplicated,"keyed D L(x,y) < R(x,y) is also option C; a model choosing the twin letter is scored wrong."
+jec-qa-kd.jsonl,188,keyed answer duplicated,keyed D is word-for-word the same as option A; a model choosing the twin letter is scored wrong.
+gaokao-mathqa.jsonl,228,duplicate options,A and B are both √3/2 (one sign probably lost); label D unaffected.
+lsat-rc.jsonl,111,duplicate options,"D and E are both ""stampedes""; label B unaffected."
+aqua-rat.jsonl,121,duplicate options,A and D both 277; label E unaffected.
+aqua-rat.jsonl,186,duplicate options,A and E both 20 min; label D unaffected.
+aqua-rat.jsonl,199,duplicate options,A and E both 80 kmph; label C unaffected.
