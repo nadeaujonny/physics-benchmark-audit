@@ -109,3 +109,15 @@ c65931f0-8d07-11ea-ae7d-54bef70b159e,Albanian,Biology,D,two correct options,Alba
 b5ac9ce6-8d07-11ea-ae7d-54bef70b159e,Albanian,Biology,C,flawed,"Options A and C are identical (""nga një molekulë të ADN-së kromozomike""); keyed C."
 be132870-8d07-11ea-ae7d-54bef70b159e,Albanian,Biology,B,flawed,"The keyed option B is truncated (""përçurja e inpulseve nervore në aksomet amielinike është"")."
 b5ac9c7e-8d07-11ea-ae7d-54bef70b159e,Albanian,Biology,B,flawed,Options B (alkaline) and C (basic) are synonyms; keyed B.
+35dd6ab2-7e71-11ea-9eb1-54bef70b159e,Bulgarian,Biology,B,wrong key,"Genotype of an individual homozygous for one gene: aa or AA (D); keyed B (AaBb, heterozygous for two genes)."
+35dd6b55-7e71-11ea-9eb1-54bef70b159e,Bulgarian,Biology,C,wrong key,"Climax is the equilibrium state of an ecosystem (B; cf. 35dd6b70, which keys D as that definition of climax by elimination); keyed C (death of an ecosystem)."
+35dd6ad6-7e71-11ea-9eb1-54bef70b159e,Bulgarian,Biology,D,flawed,"Stem says horse sperm have 64 chromosomes (horse 2n = 64, so gametes have 32); key D (64) follows the wrong stem."
+40220ea3-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,B,wrong key,"Mother AB, father A: the child can be A, B or AB but not 0; keyed B (group 0). The Croatian original (3dd32baf) asks which group Ana can NOT have; the Italian translation dropped the negation."
+488023e4-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,A,wrong key,"Keyed A, ""fertilization takes place in the ovary""; the Croatian original (44e0ab81) is about the oviduct, mistranslated as ovary. For the ovary B (influences pubertal changes) is correct."
+4c16f915-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,A,wrong key,Reflex arc: sensory neuron -> interneuron -> motor neuron (D); keyed A (sensory -> motor -> interneuron). The Croatian original 48802409 keys the correct order.
+65065d9f-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,C,wrong key,"Most starch is broken down by alpha-amylase in the small intestine (D); keyed C (mouth), same error as Croatian 63fd844b."
+65065db1-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,D,wrong key,Ligaments stretched with the head still in the joint capsule is a sprain (B); keyed D (dislocation). The Croatian original 63fd845d keys sprain.
+40220e9f-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,D,doubtful,Keyed testosterone as the hormone whose rise stimulates the pituitary to secrete gonadotropin; testosterone feeds back negatively (same item as Croatian 3dd32bab).
+4c16f922-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,A,flawed,"Stem truncated to ""metabolismo."" (Italian copy of Croatian 48802416)."
+4a02b195-8d4a-11ea-ae7d-54bef70b159e,Hungarian,Biology,C,flawed,"Stem is just ""2 2""."
+4a02b18f-8d4a-11ea-ae7d-54bef70b159e,Hungarian,Biology,C,flawed,"Asks for a human atavism ""(vestigial organ)"" and keys mammary glands; the Croatian original meant supernumerary mammary glands, and as translated the other three options (appendix, arrector pili, wisdom teeth) are the vestigial organs."

@@ -91,3 +91,7 @@ The last two sets were then read too. German chemistry (14 test questions) has 4
 ## Croatian, Serbian, Macedonian and Albanian biology (2026-12-06)
 
 All 920 test questions read (Croatian 242, Serbian 251, Macedonian 264, Albanian 163). Found 9 wrong keys: Macedonian 6 (e.g. ovulation keyed to FSH, twice; body temperature keyed as evidence of common descent with primates), Croatian 1 (starch digestion keyed to the mouth) with its Serbian copy, and 1 Albanian copy of a Macedonian item. Also 3 items with no correct option, 2 with two correct options, 1 doubtful and 5 flawed (truncated stems or options, duplicate options).
+
+## Bulgarian, Italian and Hungarian biology (2026-12-06)
+
+All 577 test questions read (Bulgarian 347, Italian 184, Hungarian 46). Bulgarian biology keys are almost all right (2 wrong of 347), unlike Bulgarian physics and chemistry. Italian (translated from the Croatian state matura): 5 wrong keys, 4 of them from translation (a dropped negation, oviduct rendered as ovary, a reflex-arc key and a sprain key that differ from the correct Croatian originals); one more Italian item (4c16f920) was already counted. Hungarian: no wrong keys, 2 flawed items.
