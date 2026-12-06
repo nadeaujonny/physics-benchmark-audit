@@ -62,3 +62,5 @@ Follow-up 8 (2026-12-06): every item outside the Redux 2.0 sample in high_school
 - Broken text: professional_psychology 80, 137, 397, 419 (the stem's start is missing), 356 (keyed option is "#NAME?"); psychology 132 and 516 (statements I–III missing); geography 178 (= and + printed as 5 and 1); prehistory 40 and 83 (refer to a missing image).
 - Doubtful: geography 80, prehistory 275, psychology 240, professional_psychology 104, 214, 291.
 - Professional psychology is an EPPP-prep question bank with many conversion defects, unlike professional medicine and accounting (see follow-up 7).
+
+Follow-up 9 (2026-12-06, not posted separately): every item outside the Redux 2.0 sample in high_school_government_and_politics (93), sociology (101), marketing (134) and management (3), 331 questions. No clear errors. Two doubtful sociology keys: 148 (Weber's ideal-type bureaucracy does include written files, keyed as "extensive paperwork" being absent) and 151 (19th-century race theories could not have used genetics, yet "height" is keyed as the idea not considered). Running total read: 6,142.
