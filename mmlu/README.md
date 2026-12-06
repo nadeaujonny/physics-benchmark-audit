@@ -15,3 +15,7 @@ Reported as [mmlu-redux#9](https://github.com/aryopg/mmlu-redux/issues/9).
 ## Follow-up: high_school_mathematics (270) and elementary_mathematics (378)
 
 Both read in full. [math_issues.csv](math_issues.csv): 4 wrong keys in elementary_mathematics (signed-number and addition items: 179, 266, 333, 372), 2 items with no correct option (elementary 163, high-school 249), 1 with three correct options (high-school 43), 2 with the question missing (elementary 222, high-school 181), and spreadsheet date/time conversions of fractions and ratios. None is flagged in Redux 2.0. One miss on our side: Redux's flag on elementary_mathematics 342 (12/18 = ?/9 keyed 4, should be 6) is right and this pass had passed it.
+
+## Follow-up 2: high_school_statistics (216) and electrical_engineering (145)
+
+Also in [math_issues.csv](math_issues.csv): statistics 178 (key D, should be A), 131 (two correct), 23 (correlation with a constant variable keyed 0; it is undefined), 119 (question text missing); electrical engineering 28 (boost-chopper duty cycle keyed 0.67, it is 0.27), 141 (Wien-bridge feedback factor keyed 1/2, it is 1/3), 21 (duplicate options). Redux 2.0's flags in these subjects that this pass also found: statistics 38 and 181, electrical engineering 85.

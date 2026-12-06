@@ -10,3 +10,10 @@ elementary_mathematics,327,garbled options,D,D,"Fractions turned into dates: ""7
 high_school_mathematics,249,no correct option,"C ([-1/2, -1/20])","[-1/2, 1/20]",2u >= -1 and -20u >= -1 give -1/2 <= u <= 1/20; the keyed interval has the wrong sign on 1/20.,not in Redux sample
 high_school_mathematics,43,three correct options,C,"A, B or C","36 - 9x^2 = (6-3x)(6+3x) = (-3x+6)(3x+6) = 9(2-x)(2+x): A, B and C are all correct factorizations.",not in Redux sample
 high_school_mathematics,181,missing question,D,-,"Stem is only ""A curve is given parametrically by the equations""; the equations and the question are missing.",not in Redux sample
+high_school_statistics,178,wrong key,D,A,"50 boys and 40 girls sampled at random: both samples are large, so an unknown population shape does not rule out a two-sample t-test; A (unknown sigma, conditions met, use a t-test) is the correct choice.",not in Redux sample
+high_school_statistics,131,two correct options,B,B or C,A one-sided test significant at 5% means 3.5 lies below the lower limit of the 90% interval: C is true and implies B.,not in Redux sample
+high_school_statistics,23,no correct option,B (0),undefined,"Every student studied 10 hours for the second exam, so that variable has zero variance and the correlation is undefined, not 0.",not in Redux sample
+high_school_statistics,119,missing question,D,-,"""Two possible wordings for a questionnaire ... are as follows:"" but the wordings and results (58%, 13%) the options refer to are missing.",Redux: ok
+electrical_engineering,28,wrong key,B (0.67),D (0.27),"Boost (step-up) chopper: Vo = Vin/(1-D), so D = 1 - 110/150 = 0.27; 0.67 is 1-D.",Redux: ok
+electrical_engineering,141,wrong key,C (1/2),A (1/3),The Wien-bridge feedback network gives beta = 1/3 at resonance (hence the amplifier gain of 3).,Redux: ok
+electrical_engineering,21,duplicate options,B,B,"Options A and C are both ""0.015 joule"". The key (0.15 J) is right: L = mu0 N^2 A / l = 2.96 mH, energy 0.148 J.",Redux: ok
