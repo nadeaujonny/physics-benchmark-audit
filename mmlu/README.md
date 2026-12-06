@@ -9,3 +9,5 @@ Source: the original MMLU test CSVs (hendrycks/test; same row order as `cais/mml
 - 1 with two correct answers (high_school_physics 109), 2 doubtful (high_school_physics 30, 81), 2 with the question missing (high_school_chemistry 1, 20), 4 format defects (spreadsheet time conversions in high_school_physics 133 and 145, reversed inequality notation in high_school_chemistry 135, duplicate options in 140).
 
 As a check on the method: in college_chemistry, where Redux annotated all 100 rows, this pass independently found 22 of Redux's 25 flags. Three Redux labels in these subjects look wrong to us and the original keys right: conceptual_physics 225 (electrical forces in the nucleus push protons apart; Redux relabels to "hold particles together"), conceptual_physics 152 (interference cannot build up to more than the sum of amplitudes; Redux relabels to "both"), astronomy 10 (the ion tail is driven by the solar wind; radiation pressure drives the dust tail; Redux relabels to radiation pressure).
+
+Reported as [mmlu-redux#9](https://github.com/aryopg/mmlu-redux/issues/9).
