@@ -1,0 +1,4 @@
+file,id,csv_line,key,correct,reason
+data/test/high_school_physics.csv,17,19,B (100 N),C (500 N),"A secondary-school student's weight is about 50 kg × 10 m/s² = 500 N."
+data/test/high_school_physics.csv,98,100,B,C,"The question asks which figure is a time interval (时间) rather than a moment (时刻). Only C (the 30-minute news programme) is an interval; A, B and D are moments."
+data/test/high_school_physics.csv,109,111,B (up; m(v1−v2)),A (up; m(v1+v2)),"The velocity reverses from v1 down to v2 up, so the ground's impulse is Δp = m v2 − (−m v1) = m(v1 + v2), upward (gravity's impulse is negligible over the short collision)."
