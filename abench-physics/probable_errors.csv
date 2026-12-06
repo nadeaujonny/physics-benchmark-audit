@@ -12,3 +12,4 @@ mid,key,our_value,note
 60,0.26,0.29 mm,Nodal point to retina = n·R/(n − 1) − R = 16.65 mm; image = 16.65 mm × (1° in rad) = 0.29 mm.
 176,8.6×10^2 (no unit),3.2×10^20 m ≈ 1.0×10^4 pc,Δt = (L/2c)·ω_p²·(1/ω1² − 1/ω2²) with N = 10^5 m^-3 gives L = 3.2×10^20 m. The key 860 matches no unit we tried.
 127,76.36 cmHg,≈76.5–76.7 cmHg,Capillary depression 4σ·|cos θ|/(ρgd) = 0.92 cm·|cos θ|. Mercury's θ ≈ 140° gives 0.70 cm (76.50 cmHg); full non-wetting gives 76.72. The key implies |cos θ| ≈ 0.6.
+9,0.76,0.82 V,"N_D = 1/(eρμ) = 6.2×10^15 cm^-3, N_A = 2.1×10^18 cm^-3, so V_bi = kT·ln(N_A·N_D/n_i²) = 0.82 V (n_i = 1.5×10^10). We could not reproduce 0.76."

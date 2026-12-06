@@ -64,3 +64,5 @@ mid,key,corrected,reason
 348,6.150′,0.6150′,θ_max ≈ sqrt(2δ) = sqrt(3.2×10^-8) = 1.789×10^-4 rad = 0.6150′. The key has the decimal point shifted.
 327,6.0×10^-18 J,9.9×10^-16 J,Photon with λ = 0.20 nm: E = hc/λ = 9.9×10^-16 J. The keys of this problem and problem 308 (an electron with the same λ) are swapped.
 354,2.53×10^-6 C/m²,2.53×10^-7 C/m²,σ0 = ε0U/d = 2.95×10^-7 C/m² stays fixed after disconnection; σ′ = σ0(1 − 1/εr) = 2.53×10^-7 C/m². The key is ten times too large.
+133,0.062 m,0.031 m,"No slipping needs Aω² ≤ μg, so A_max = μg/(2πf)² = 0.5·9.8/(4π)² = 0.031 m. The key is twice that."
+214,9.8×10^6 V/m,9.8×10^7 V/m,E = σ/(ε0·εr) = 5.2×10^-3/(8.854×10^-12 · 6.0) = 9.8×10^7 V/m.
