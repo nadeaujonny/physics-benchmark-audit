@@ -10,4 +10,6 @@ Method: all 164 read; every numeric item recomputed in Python (g = 9.8 m/s²).
 
 Chemistry (643 SocraticQA items in the same split): a seeded random sample of 40 (seed 20261205) read and the numeric ones recomputed. All 40 keys right; 2 items flawed: 1074 asks about "this molecule" with no molecule given, and 1170 (2Fe + O2 → 2FeO) is both a combination reaction (keyed) and a redox reaction (option C).
 
+Biology (254 SocraticQA items): a seeded random sample of 30 (seed 20261205). 1 wrong key: 539 keys "Genetic drift doesn't affect the Hardy-Weinberg equilibrium", but drift in a finite population is one of the forces that break it. 2 doubtful: 383 keys lysogeny ("remains dormant") as what happens in viral replication; 384 keys "by being warm-blooded" over "blubber for insulation" for how whales control temperature.
+
 Reported as https://github.com/OpenDFM/SciEval/issues/2.
