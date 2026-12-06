@@ -1,11 +1,11 @@
-# CMMLU: high-school physics
+# CMMLU: high-school and conceptual physics
 
-Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 four-option questions, Chinese). Checked 2026-12-05.
+Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 questions) and `data/test/conceptual_physics.csv` (147 questions), four-option, Chinese. Checked 2026-12-05.
 
-Method: every one of the 110 questions answered by hand and compared with the key.
+Method: all 257 questions answered by hand and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1.
 
 Results:
-- **3 wrong keys** (`confirmed_key_errors.csv`): id 17 (a student's weight keyed as 100 N), id 98 (a moment keyed as a time interval), id 109 (impulse of a bounce keyed as m(v1 − v2)).
-- **1 item with no correct option** (`other_issues.csv`): id 56, whose stem is truncated; the key is the answer to a different question.
+- **5 wrong keys** (`confirmed_key_errors.csv`): high_school_physics 17 (a student's weight keyed as 100 N, not 500 N), 98 (a moment keyed as a time interval), 109 (a bounce's impulse keyed as m(v1 − v2), not m(v1 + v2)); conceptual_physics 48 (landing speed of two stones thrown at the same speed from the same height keyed as different), 75 (keys 'a hotter body always has more internal energy').
+- **4 flawed items** (`other_issues.csv`): high_school_physics 56 (truncated stem, no correct option); conceptual_physics 51 (two incorrect statements as printed), 53 (two correct options), 76 (no incorrect option, because a clause of the source question was dropped).
 
-3 of 110 (2.7%) keys are wrong; 4 of 110 (3.6%) items cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures in other files, not these items.
+5 of 257 keys are wrong (1.9%); 9 of 257 items (3.5%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items.

@@ -1,2 +1,5 @@
 file,id,csv_line,key,issue
 data/test/high_school_physics.csv,56,58,A (8 m),"The stem is cut off (第2s内的…). If it asks for the displacement in the 2nd second, the answer is 6 m (a = 4 m/s², 8 − 2), which is not among the options; the key 8 m is the displacement over the first 2 s."
+data/test/conceptual_physics.csv,51,53,A,"Asks for the incorrect statement. A is incorrect, but so is B as printed: the wavelength is the distance between points with phase difference 2π, and the item says 2 (π lost)."
+data/test/conceptual_physics.csv,53,55,C,"Two options are true: A (fission and fusion are the two ways to obtain nuclear energy) and C (atomic and hydrogen bombs use fission and fusion)."
+data/test/conceptual_physics.csv,76,78,A,"Asks for the incorrect analogy, but all four are correct as printed. The source question's option also said both waves need a medium to propagate ('传播都需要介质'), which made it wrong; that clause was dropped."
