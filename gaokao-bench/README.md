@@ -8,4 +8,4 @@ Method: every item stores an `answer` list and an `analysis` (the published expl
 - **6 analyses that contradict a correct key** (typos in the explanation text): English_Reading_Comp 23 (two sub-questions), Political_Science 278, Biology 9, English_Fill_in_Blanks 9, English_Cloze_Test 5. These do not change scoring but mislead anyone using the analyses as rationales.
 - Earlier: Math_I Fill-in-the-Blank 2018 #16 key `3√3/2` drops the minus sign that its own analysis keeps (−3√3/2).
 
-Duplicates, the truncated Chemistry 33 stem and the multi-select answer format are already reported in OpenLMLab/GAOKAO-Bench#43 and are not repeated here.
+Duplicates, the truncated Chemistry 33 stem and the multi-select answer format are already reported in OpenLMLab/GAOKAO-Bench#43 and are not repeated here. Reported as https://github.com/OpenLMLab/GAOKAO-Bench/issues/44.
