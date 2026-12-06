@@ -30,6 +30,13 @@ The Jordanian biology items (Tawjihi style) are mostly computational and mostly 
 
 Items depending on right-to-left rendering of comparisons or equations (e.g. 9221, 9230, 9450, 9536) were not counted.
 
+
+## EXAMS-derived Islamic Studies, social studies, history and geography (all 339 read)
+
+Because the EXAMS-derived biology was so bad, I also read the other 339 EXAMS-derived questions (Islamic Studies 77; History, Geography, Social Science, Civics, Economics and General Knowledge 262; mostly Qatari school exams). **95 keys are wrong** (`exams_derived_humanities_issues.csv`): Islamic Studies 17 (11 of the 17 grade-5 items), social subjects 78 (30%). Many are plain: fasting Ramadan keyed "recommended", the Friday prayer keyed at forenoon, tayammum keyed "with flour", the Arab League headquarters keyed "Qatar", smoking keyed as a way to keep healthy, air temperature keyed as measured with a hygrometer, the Security Council's permanent members keyed as the International Court of Justice. Only clear-cut cases are counted; items depending on a particular textbook's wording were left alone.
+
+Across all 534 EXAMS-derived questions, 130 keys (24%) are wrong; by EXAMS subject and grade the worst are Biology 12 (18/24), Islamic Studies 5 (11/17), Social 6 (18/29), Biology 11 (5/12) and Social 4 (10/25). All 130 carry the same key in EXAMS (`../exams/arabic_wrong_keys.csv`).
+
 ## Identical questions keyed differently
 
 A screen for questions with the same text and the same options (order ignored) but a different keyed option text found 7 pairs in the whole file (`duplicate_conflicts.csv`). In 4 pairs one key is plainly wrong, in 1 both are wrong, 1 is a fiqh ruling where the two keys disagree, and 1 is ambiguous because the word asked about occurs twice in the verse.

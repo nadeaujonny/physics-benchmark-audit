@@ -1,0 +1,96 @@
+ID,subject,exams_subject,exams_grade,exams_id,key,type,reason
+3379,History,Social,4,28a8e809-7722-11ea-9116-54bef70b159e,D,wrong,"Islam was spread in Oman by Amr ibn al-As (B), sent with the Prophet's letter; keyed D (Khalid ibn al-Walid)"
+3380,History,Social,4,28a8e80a-7722-11ea-9116-54bef70b159e,D,wrong,the old craft that uses bellows and an anvil is blacksmithing (C); keyed D (weaving)
+3394,History,Social,10,28a8e951-7722-11ea-9116-54bef70b159e,B,wrong,the shipbuilder in old Qatar was the qallaf (C); the nokhada (B) was the captain
+3406,History,Social,11,28a8e9a6-7722-11ea-9116-54bef70b159e,A,wrong,the real founder of the Ottoman state is Osman son of Ertugrul (D); keyed A (Bayezid II)
+3407,History,Social,11,28a8e9a7-7722-11ea-9116-54bef70b159e,D,wrong,"the 1929 Palestinian uprising is the Buraq revolt (A); keyed D (Izz al-Din al-Qassam, 1935)"
+3410,History,Social,11,28a8e9ad-7722-11ea-9116-54bef70b159e,A,wrong,"chronological order of colonial powers in the Muslim world: Portuguese, Spanish, Dutch, British (C); keyed A"
+3411,History,Social,11,28a8e9ae-7722-11ea-9116-54bef70b159e,A,wrong,"in May 1967 Egypt closed the Straits of Tiran (C), not the Suez Canal; keyed A"
+3412,History,Social,12,28a8ea42-7722-11ea-9116-54bef70b159e,B,wrong,"Al Thani rulers in order: Mohammed bin Thani, Jassim bin Mohammed, Ali bin Abdullah, Ahmad bin Ali (A); keyed B, which lists Ali first and Ahmad twice"
+3414,History,Social,12,28a8ea47-7722-11ea-9116-54bef70b159e,B,wrong,the US moved toward entering WWI after the sinking of the Lusitania (A); the Sarajevo assassination (B) started the war; keyed B
+3415,History,Social,12,28a8ea4c-7722-11ea-9116-54bef70b159e,B,wrong,settling Jews in Palestine under the Balfour Declaration led to the Palestinian refugee problem (A); keyed B (weakening of the Zionist movement)
+3425,History,Social,12,28a8ea6c-7722-11ea-9116-54bef70b159e,C,wrong,"Russia, France and Britain formed the Triple Entente in 1907 (D); the Triple Alliance (C) was Germany's side"
+4631,General Knowledge,Social,12,28a8ea4f-7722-11ea-9116-54bef70b159e,C,wrong,banking and teaching are tertiary-sector jobs (D); keyed C (primary)
+4632,General Knowledge,Social,4,28a8e811-7722-11ea-9116-54bef70b159e,C,wrong,homes are accident-prone because of their many electrical appliances (B); keyed C (turning off the tap when leaving)
+5218,Social Science,Social,6,28a8e9f9-7722-11ea-9116-54bef70b159e,D,wrong,"Abbasid caliphs in order: al-Mansur, Harun al-Rashid, al-Ma'mun (C); keyed D"
+5219,Social Science,Social,6,28a8e9fa-7722-11ea-9116-54bef70b159e,D,wrong,at Nahrawan Ali fought the Kharijites (B); keyed D (the Jews)
+5220,Social Science,Social,6,28a8e9fb-7722-11ea-9116-54bef70b159e,B,wrong,high land with a summit and steep sides is a mountain (A); a plateau has a flat top; keyed B
+5221,Social Science,Social,6,28a8e9fc-7722-11ea-9116-54bef70b159e,D,wrong,olives (A) are a main crop of Tunisia; keyed D (mango)
+5222,Social Science,Social,6,28a8e9fd-7722-11ea-9116-54bef70b159e,B,wrong,the largest climate region of the Arab world is the desert (C); keyed B (Mediterranean)
+5223,Social Science,Social,6,28a8e9fe-7722-11ea-9116-54bef70b159e,B,wrong,"summer (monsoon) rain falls on southern Oman, Dhofar (C); keyed B (southern Jordan)"
+5226,Social Science,Social,6,28a8ea01-7722-11ea-9116-54bef70b159e,D,wrong,plastics belong to the petroleum-based industries (B); keyed D (textiles)
+5227,Social Science,Social,6,28a8ea02-7722-11ea-9116-54bef70b159e,B,wrong,population growth in the Arab world is high (D); keyed B (fixed)
+5229,Social Science,Social,6,28a8ea04-7722-11ea-9116-54bef70b159e,A,wrong,the means of communication and understanding among Arabs is the Arabic language (C); keyed A (Islam)
+5232,Social Science,Social,5,28a8e83d-7722-11ea-9116-54bef70b159e,D,wrong,"of the options, the good pre-Islamic Arab trait is keeping promises (A); keyed D (tribal fanaticism)"
+5234,Social Science,Social,5,28a8e83f-7722-11ea-9116-54bef70b159e,D,wrong,Ghumdan palace shows the ancient Yemenis' skill in building and art (A); keyed D (literature)
+5237,Social Science,Social,5,28a8e842-7722-11ea-9116-54bef70b159e,C,wrong,Rawdatain (A) is a Kuwaiti oil field; Dukhan (C) is in Qatar; keyed C
+5239,Social Science,Social,5,28a8e844-7722-11ea-9116-54bef70b159e,C,wrong,aflaj irrigation is used in Oman (A); keyed C (Yemen)
+5241,Social Science,Social,5,28a8e846-7722-11ea-9116-54bef70b159e,D,wrong,births minus deaths is natural increase (A); keyed D (natural density); the same question 5246 is keyed natural increase
+5250,Social Science,Social,5,28a8e84f-7722-11ea-9116-54bef70b159e,D,wrong,dumping factory waste in soil spreads disease (A); keyed D (raises crop production)
+5252,Social Science,Social,5,28a8e851-7722-11ea-9116-54bef70b159e,D,wrong,"""work based on planning and arranging"" is order/organisation (C); keyed D (social solidarity)"
+5253,Social Science,Social,5,28a8e852-7722-11ea-9116-54bef70b159e,B,wrong,"the Sheikh Faisal bin Qassim museum was built to spread cultural and historical awareness (A); keyed B (""only to collect artifacts"")"
+5255,Social Science,Social,5,28a8e854-7722-11ea-9116-54bef70b159e,C,wrong,traffic accidents are caused by not following traffic rules (D); keyed C (first-aid training)
+5258,Social Science,Social,6,28a8e87c-7722-11ea-9116-54bef70b159e,D,wrong,the Abbasid state was at its height under Harun al-Rashid (B); keyed D (al-Mansur)
+5260,Social Science,Social,6,28a8e87e-7722-11ea-9116-54bef70b159e,C,wrong,the Arab world's varied relief is due to its vast area (D); keyed C (many gulfs)
+5261,Social Science,Social,6,28a8e87f-7722-11ea-9116-54bef70b159e,D,wrong,"natural gas matters because it is used in industry (B); keyed D (""available in small amounts"")"
+5262,Social Science,Social,6,28a8e880-7722-11ea-9116-54bef70b159e,A,wrong,"of the options, pollution is caused by oil leaking from ships (D); keyed A (making use of waste)"
+5263,Social Science,Social,6,28a8e881-7722-11ea-9116-54bef70b159e,A,wrong,most villagers work in farming (B); keyed A (trade)
+5264,Social Science,Social,6,28a8e882-7722-11ea-9116-54bef70b159e,D,wrong,forests cover little of the Arab world because rain is scarce (B); keyed D (fertile soil)
+5265,Social Science,Social,6,28a8e883-7722-11ea-9116-54bef70b159e,B,wrong,trade benefits most from sea transport because it is the cheapest (C); keyed B (speed)
+5267,Social Science,Social,6,28a8e885-7722-11ea-9116-54bef70b159e,A,wrong,a strategy for better health is providing vaccines (B); keyed A (neglecting exercise)
+5269,Social Science,Social,6,28a8e887-7722-11ea-9116-54bef70b159e,D,wrong,the Arab League's headquarters was set in Egypt (B); keyed D (Qatar)
+5277,Social Science,Social,7,28a8e8ac-7722-11ea-9116-54bef70b159e,C,wrong,visiting sulphur springs is therapeutic tourism (A); keyed C (recreational)
+5278,Social Science,Social,7,28a8e8ad-7722-11ea-9116-54bef70b159e,B,wrong,Mesaieed (Qatar) and Shuaiba (Kuwait) share oil refining (D); keyed B (fodder and grain farming)
+5283,Social Science,Social,7,28a8e8b2-7722-11ea-9116-54bef70b159e,D,wrong,the nuclear family differs in having its own home (C); keyed D (depending on the grandparents)
+5287,Social Science,Social,7,28a8e8b6-7722-11ea-9116-54bef70b159e,D,wrong,city populations in the Gulf rose after oil because services became available (B); keyed D (desert areas)
+5288,Social Science,Social,7,28a8e8b7-7722-11ea-9116-54bef70b159e,A,wrong,the town in western Qatar that grew after oil was found is Dukhan (C); Mesaieed is on the east coast; keyed A
+5289,Social Science,Social,7,28a8e8b8-7722-11ea-9116-54bef70b159e,B,wrong,the 23.5-degree parallel through three Gulf states is the Tropic of Cancer (C); keyed B (the equator)
+5291,Social Science,Social,7,28a8e8ba-7722-11ea-9116-54bef70b159e,D,wrong,"coral rock masses off the Qatari coast are fashts (B); keyed D (dohas, bays)"
+5292,Social Science,Social,7,28a8e8bb-7722-11ea-9116-54bef70b159e,D,wrong,"the stage of maturity, responsibility and forming a family is adulthood (C); keyed D (childhood)"
+5293,Social Science,Social,7,28a8e8bc-7722-11ea-9116-54bef70b159e,C,wrong,authority exercised by the Emir with the Council of Ministers is executive (B); keyed C (legislative)
+5294,Social Science,Social,7,28a8e8bd-7722-11ea-9116-54bef70b159e,D,wrong,health is kept by exercise (C); keyed D (smoking)
+5295,Social Science,Social,7,28a8e8be-7722-11ea-9116-54bef70b159e,D,wrong,the groom's gift of jewellery and clothes before the wedding is the dazza (A); keyed D (the thobe)
+5296,Social Science,Social,7,28a8e8bf-7722-11ea-9116-54bef70b159e,B,wrong,young people's health problems are treated with sound eating habits (D); keyed B (eating fast food)
+5297,Social Science,Social,8,28a8e8e0-7722-11ea-9116-54bef70b159e,A,wrong,Britain imposed the Mandate on Iraq and Palestine (C); keyed A (trusteeship)
+5298,Social Science,Social,8,28a8e8e1-7722-11ea-9116-54bef70b159e,B,wrong,the Chaldean (Neo-Babylonian) state ended in 538 BC at the hands of the Persians (D); keyed B (the Romans)
+5299,Social Science,Social,8,28a8e8e2-7722-11ea-9116-54bef70b159e,B,wrong,big merchants and craftsmen in ancient Egypt were the middle class (D); keyed B (lower class)
+5300,Social Science,Social,8,28a8e8e3-7722-11ea-9116-54bef70b159e,D,wrong,the founder of the Ottoman state is Osman son of Ertugrul (C); keyed D (Orhan)
+5302,Social Science,Social,8,28a8e8e5-7722-11ea-9116-54bef70b159e,D,wrong,Ayun Musa (the springs of Moses) are in Sinai (C); keyed D (al-Ain)
+5303,Social Science,Social,8,28a8e8e6-7722-11ea-9116-54bef70b159e,B,wrong,transport increases trade (A); keyed B (congestion)
+5306,Social Science,Social,8,28a8e8e9-7722-11ea-9116-54bef70b159e,C,wrong,the Muslim world's population is concentrated in plains with a moderate climate (A); keyed C (sandy deserts)
+5310,Social Science,Social,8,28a8e8ed-7722-11ea-9116-54bef70b159e,C,wrong,the main means of communication that passes on the ancestors' culture is the Arabic language (B); keyed C (other cultures)
+8776,Geography,Social,4,28a8e808-7722-11ea-9116-54bef70b159e,C,wrong,farming on Failaka was due to fertile soil (A); keyed C (wind)
+8778,Geography,Social,4,28a8e80c-7722-11ea-9116-54bef70b159e,C,wrong,"oil matters because it is an energy source (B); keyed C (""it goes into crops"")"
+8779,Geography,Social,4,28a8e80d-7722-11ea-9116-54bef70b159e,D,wrong,"of the options, the natural factor affecting where people live is plains (A); capitals (D) are not natural; keyed D"
+8780,Geography,Social,4,28a8e80e-7722-11ea-9116-54bef70b159e,B,wrong,growing crops out of season is protected (greenhouse) agriculture (C); keyed B (irrigated)
+8781,Geography,Social,4,28a8e80f-7722-11ea-9116-54bef70b159e,A,wrong,"the Gulf iron and steel industry thrives because steel is used in many industries (B); keyed A (""available in small amounts"")"
+8784,Geography,Social,9,28a8e91b-7722-11ea-9116-54bef70b159e,B,wrong,North America's coasts are mild because of the oceans (A); keyed B (dense vegetation)
+8787,Geography,Social,9,28a8e91e-7722-11ea-9116-54bef70b159e,A,wrong,"of the options, the natural cause of climate change is volcanic dust (D); sea-level rise (A) is an effect; keyed A"
+8816,Geography,Social,11,28a8e9a8-7722-11ea-9116-54bef70b159e,A,wrong,the natural requirement for farming among the options is fertile soil (C); transport (A) is a human factor; keyed A
+8824,Geography,Social,12,28a8ea46-7722-11ea-9116-54bef70b159e,C,wrong,"the US, UK, China, France and the USSR are the permanent members of the Security Council (D); keyed C (the International Court of Justice)"
+8826,Geography,Social,12,28a8ea49-7722-11ea-9116-54bef70b159e,C,wrong,"the mesosphere protects Earth from meteors, which burn up in it (D); UV protection is the ozone layer in the stratosphere; keyed C"
+8828,Geography,Social,12,28a8ea4b-7722-11ea-9116-54bef70b159e,D,wrong,Turkey was stripped of its vast possessions by the Treaty of Sevres (A); keyed D (Lausanne)
+8829,Geography,Social,12,28a8ea4d-7722-11ea-9116-54bef70b159e,B,wrong,the salt road links the Maghreb with West Africa (A); keyed B (Sinai)
+8831,Geography,Social,12,28a8ea51-7722-11ea-9116-54bef70b159e,A,wrong,visiting the al-Reem and Mashabiya nature reserves is eco-tourism (C); keyed A (cultural)
+8848,Geography,Social,12,28a8ea6d-7722-11ea-9116-54bef70b159e,D,wrong,air temperature is measured with a thermometer (B); keyed D (hygrometer)
+8850,Geography,Social,12,28a8ea6f-7722-11ea-9116-54bef70b159e,B,wrong,Qatar's dahls (sinkholes) form by dissolution (C); the same question 8821 is keyed dissolution; keyed B (oxidation)
+12667,Islamic Studies,Islamic Studies,4,28a8e7dd-7722-11ea-9116-54bef70b159e,B,wrong,"the trait that moves a person to do good and leave what is ugly is modesty, al-haya' (A); keyed B (trustworthiness)"
+12691,Islamic Studies,Islamic Studies,9,28a8e908-7722-11ea-9116-54bef70b159e,C,wrong,the Islamic criterion for choosing a spouse is religion (D); keyed C (lineage)
+12696,Islamic Studies,Islamic Studies,5,28a8e815-7722-11ea-9116-54bef70b159e,C,wrong,"the spring the righteous drink from is Tasnim (A, misspelt); keyed C, a name associated with Hellfire (Sa'ir)"
+12697,Islamic Studies,Islamic Studies,5,28a8e816-7722-11ea-9116-54bef70b159e,B,wrong,the criterion for leaving what does not concern you is the Shari'a (A); keyed B (one's own thinking)
+12698,Islamic Studies,Islamic Studies,5,28a8e817-7722-11ea-9116-54bef70b159e,A,wrong,a Muslim who learns a brother's secret must keep it hidden (D); keyed A (tell him)
+12699,Islamic Studies,Islamic Studies,5,28a8e819-7722-11ea-9116-54bef70b159e,C,wrong,fasting Ramadan is obligatory (B); keyed C (recommended)
+12700,Islamic Studies,Islamic Studies,5,28a8e81a-7722-11ea-9116-54bef70b159e,B,wrong,"the time of the Friday prayer is the time of Dhuhr (D); keyed B (forenoon, duha)"
+12702,Islamic Studies,Islamic Studies,5,28a8e81c-7722-11ea-9116-54bef70b159e,C,wrong,"putting others' needs before one's own is al-ithar (D); keyed C (al-athara, selfishness)"
+12703,Islamic Studies,Islamic Studies,5,28a8e81e-7722-11ea-9116-54bef70b159e,D,wrong,the opening of Surat al-Mutaffifin was revealed because the people of Medina were among the worst in giving measure (B); keyed D (the best)
+12707,Islamic Studies,Islamic Studies,5,28a8e822-7722-11ea-9116-54bef70b159e,B,wrong,Allah's names and attributes are known from the Qur'an and the Sunnah (D); keyed B (stories)
+12708,Islamic Studies,Islamic Studies,5,28a8e823-7722-11ea-9116-54bef70b159e,C,wrong,"fasting the day of Arafah is sunnah (B); fasting the ""day of doubt"" is disliked or forbidden; keyed C"
+12709,Islamic Studies,Islamic Studies,5,28a8e824-7722-11ea-9116-54bef70b159e,C,wrong,tayammum is done with earth/soil (B); keyed C (flour)
+12711,Islamic Studies,Islamic Studies,5,28a8e826-7722-11ea-9116-54bef70b159e,D,wrong,"keeping ties of kinship (A) is the cause of blessing in provision and life in the hadith; keyed D (fasting, which also appears as B)"
+12718,Islamic Studies,Islamic Studies,6,28a8e865-7722-11ea-9116-54bef70b159e,A,wrong,pure (tahur) water is used both in worship and in ordinary use (D); keyed A (worship only)
+12726,Islamic Studies,Islamic Studies,7,28a8e893-7722-11ea-9116-54bef70b159e,A,wrong,shortening the prayer requires a journey of about 81 km or more (D); keyed A (18 km or more)
+12732,Islamic Studies,Islamic Studies,8,28a8e8c3-7722-11ea-9116-54bef70b159e,D,wrong,"the Friday prayer is obligatory on the resident (B), not the traveller; keyed D"
+12741,Islamic Studies,Islamic Studies,8,28a8e8cd-7722-11ea-9116-54bef70b159e,B,wrong,Mus'ab ibn Umair was martyred at Uhud (C); keyed B (Hunayn)
+14562,Civics,Social,4,28a8e813-7722-11ea-9116-54bef70b159e,D,wrong,"of the options, the shared Gulf custom is hospitality (A); keyed D (cutting family ties)"
+14563,Civics,Social,4,28a8e814-7722-11ea-9116-54bef70b159e,A,wrong,"of the options, the right the homeland gives its citizens is education (B); keyed A (trade)"
+14564,Civics,Social,9,28a8e91f-7722-11ea-9116-54bef70b159e,A,wrong,holding to customs and traditions (B) expresses belonging to the homeland; keyed A (encouraging Western products)
