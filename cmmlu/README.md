@@ -2,7 +2,7 @@
 
 Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 questions), `data/test/conceptual_physics.csv` (147), `data/test/astronomy.csv` (165), `data/test/electrical_engineering.csv` (172) `data/test/high_school_chemistry.csv` (132) `data/test/elementary_mathematics.csv` (230) `data/test/high_school_mathematics.csv` (164) `data/test/college_medical_statistics.csv` (106) `data/test/college_actuarial_science.csv` (106) `data/test/genetics.csv` (176) `data/test/machine_learning.csv` (122) `data/test/computer_science.csv` (204) `data/test/virology.csv` (169) and `data/test/anatomy.csv` (148); four-option, Chinese. Checked 2026-12-05.
 
-Method: all 4,966 questions in the 31 files listed here answered by hand (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
+Method: all 7,484 questions in the 45 files listed here read by hand (high_school_politics only partly judged: its interpretation items follow official exam answers) (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
 
 Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **high_school_physics: 3 wrong keys** — 17 (a student's weight keyed as 100 N, not 500 N), 98 (a moment keyed as a time interval), 109 (a bounce's impulse keyed as m(v1 − v2), not m(v1 + v2)); 1 truncated item with no correct option (56).
@@ -33,6 +33,21 @@ Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **logical: 1 wrong key** — 84 (keys 'all premises false and conclusion false' as the mark of invalidity; item 85, the same question, keys 'all premises true and conclusion false').
 - **high_school_geography, computer_security: no wrong keys**; 1 flawed item each (geography 117, a multiple-answer item cut to one key; computer_security 5, two false statements).
 
+- **traditional_chinese_medicine: 5 wrong keys** — 27, 38 (chest heat with cold, loose stools keyed as true cold/false heat instead of heat above, cold below), 63 (true deficiency with false excess keyed the other way round), 111 (a bulging fontanelle keyed as essence deficiency), 182 (warming treatment keyed for the stagnant-heat patient of item 137); 2 flawed (116: two options say the same thing; 152).
+- **professional_medicine: 3 wrong keys** — 29 (paradoxical breathing keyed to closed pneumothorax rather than flail chest), 58 (percutaneous discectomy keyed for extruded discs), 259 (metacarpals keyed as the usual site of haematogenous osteomyelitis); 1 flawed (196).
+- **economics: 3 wrong keys** — 10 (two cash-flow streams with equal totals, the earlier one obviously worth more, keyed 'must discount to tell'), 62 (linear programming keyed as solved by differentiation), 72 (unit elasticity).
+- **management: 2 wrong keys** — 92 (inbound logistics keyed as a support activity in the value chain), 142 (unity of command keyed as not one of Fayol's principles); 1 item with two identical options (42).
+- **marketing: 2 wrong keys** — 5, 21 (outdoor billboards keyed as the best medium for CNC machine tools).
+- **professional_psychology: 3 wrong keys** — 67 (learning that 'book' means a book keyed as concept learning, not representational learning), 118 (naturalistic observation keyed as the survey method), 166 (reciting a poem keyed as a motor skill); 2 doubtful (68, 76).
+- **education: 4 wrong keys** — 65, 74 (laboratory equipment keyed as not a teaching facility), 114 (contradicts item 131, the same question), 140 (China's first class teaching keyed 1901, not 1862); 1 doubtful (100).
+- **chinese_food_culture: 3 wrong keys** — 82 (Japan keyed as the home of tea), 90 (Shanghai cuisine keyed as the core of Jiangsu cuisine although the stem lists Huaiyang, Suxi and Xuhai), 101; 1 item with two names for the same book (37).
+- **arts: 2 wrong keys** — 14 (Qi Baishi's 'Frog Calls Ten Li' keyed as showing frogs; it famously shows only tadpoles), 70 (two solo dances keyed as trios).
+- **world_religions: 2 wrong keys** — 87 (Taoism keyed as having the most followers in China), 119 (icchantika Buddhahood keyed to the Lotus Sutra, not the Nirvana Sutra); 3 flawed (75, 113, 128).
+- **ethnology: 2 wrong keys** — 1 (ethnic status keyed as following only the father), 114 (reform and opening keyed as the basic policy on ethnic questions); 1 flawed (46).
+- **journalism: 1 wrong key** — 85 (Maxwell keyed as the father of radio); 1 flawed (80).
+- **high_school_politics: 1 wrong key** — 33.
+- **college_education: no wrong keys.**
+
 Also answered by hand, with no wrong keys or flawed items found: `college_mathematics.csv` (105), `high_school_biology.csv` (169), `college_engineering_hydrology.csv` (106) and `chinese_driving_rule.csv` (131), which gives a sense of how unevenly the errors are spread.
 
-Across the 31 files, **91 of 4,966 keys are newly found wrong (1.8%)**, and 152 items (3.1%) cannot be scored as keyed once the 61 flawed or doubtful items are added. Not yet checked: the humanities and social-science files, `traditional_chinese_medicine`, `professional_medicine`, `professional_psychology`, and most of the long-vignette and interpretation-style history items. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
+Across the 45 files, **124 of 7,484 keys are newly found wrong (1.7%)**, and 198 items (2.6%) cannot be scored as keyed once the 74 flawed or doubtful items are added. Not yet checked: the law, literature, Chinese-language, history (beyond a skim), philosophy and other humanities and social-science files. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).

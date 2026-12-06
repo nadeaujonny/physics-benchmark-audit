@@ -60,3 +60,16 @@ data/test/elementary_commonsense.csv,39,41,B,"Options lost the word 万 (ten tho
 data/test/elementary_commonsense.csv,71,73,B (1896),"The congress that chose Athens for the first modern Olympics met in 1894, which is not an option; 1896 is the year of the Games."
 data/test/elementary_commonsense.csv,87,89,C (winter),Pomelos ripen in autumn (around October-November).
 data/test/elementary_commonsense.csv,165,167,B (Tianshui),"Two correct options: the Maijishan Grottoes are in Tianshui (B), Gansu (D)."
+data/test/traditional_chinese_medicine.csv,116,118,A,Options A (了解病位深浅) and C (辨别病位深浅) say the same thing.
+data/test/traditional_chinese_medicine.csv,152,154,B,"Both B (cannot tolerate heat or cold) and C (likes moisture, dislikes dryness) are standard properties of the lung."
+data/test/professional_medicine.csv,196,198,D,"Central venous pressure also rises on going from inspiration to expiration (B), so two options are correct."
+data/test/management.csv,42,44,D,Options C and D are word-for-word identical.
+data/test/professional_psychology.csv,76,78,C,Drive-reduction theory explains physiological needs such as a fed cat seeking water (D); 'a poor child reads as if starving' is a metaphor.
+data/test/professional_psychology.csv,68,70,C (implicit memory),"Consciously recognising a word one cannot recall is recognition, a form of explicit memory, not implicit memory."
+data/test/education.csv,100,102,C (head-teacher work),Chinese pedagogy textbooks give subject teaching (思想政治课与其他各科教学) as the basic route of moral education; head-teacher work is one route among several.
+data/test/chinese_food_culture.csv,37,39,C,Options B (千金要方) and C (备急千金要方) are the same book.
+data/test/world_religions.csv,113,115,D (阿难),"Options B (阿难陀) and D (阿难) are the same disciple, Ananda."
+data/test/world_religions.csv,128,130,B,"The stem asks for a century BC, but Christianity arose in the 1st century AD."
+data/test/world_religions.csv,75,77,B (Socrates),Item 31 of the same file names Plato's dualism as the main source of Christian theology; Philo is the other textbook answer. Socrates is not.
+data/test/ethnology.csv,46,48,C (1844),"The Holy Family was written in 1844 but published in February 1845, which is not an option."
+data/test/journalism.csv,80,82,A (law-popularisation through the media),Item 25 asks the same question and keys 'the process of managing news work by legal means'; using the media for legal education is not what press legislation means.
