@@ -1,22 +1,22 @@
 file,id,csv_line,key,correct,reason
-data/test/high_school_physics.csv,17,19,B (100 N),C (500 N),"A secondary-school student's weight is about 50 kg × 10 m/s² = 500 N."
+data/test/high_school_physics.csv,17,19,B (100 N),C (500 N),A secondary-school student's weight is about 50 kg × 10 m/s² = 500 N.
 data/test/high_school_physics.csv,98,100,B,C,"The question asks which figure is a time interval (时间) rather than a moment (时刻). Only C (the 30-minute news programme) is an interval; A, B and D are moments."
 data/test/high_school_physics.csv,109,111,B (up; m(v1−v2)),A (up; m(v1+v2)),"The velocity reverses from v1 down to v2 up, so the ground's impulse is Δp = m v2 − (−m v1) = m(v1 + v2), upward (gravity's impulse is negligible over the short collision)."
 data/test/conceptual_physics.csv,48,50,D,B,"Both stones leave the same height at the same speed, so energy conservation gives the same landing speed; only the direction differs."
 data/test/conceptual_physics.csv,75,77,B,C,"B (a hotter body always has more internal energy) is false, since internal energy also depends on the amount of matter. C (a body at rest has no kinetic energy but has internal energy) is the true statement."
 data/test/astronomy.csv,33,35,A (26/12/2019),D (03/07/2019),"The 26 Dec 2019 eclipse was annular. The only total solar eclipse of 2019 was on 2 July UT (3 July Beijing time), as item 20 of the same file says (visible from South America)."
 data/test/astronomy.csv,36,38,A,C,"Asks which cannot happen. Mars at a good opposition (−2.6 to −2.9) is brighter than Jupiter (e.g. 2003, 2018, 2020). Three greatest elongations of Venus in one year are impossible: east and west elongations come ~144 days apart and then ~440 days pass."
-data/test/astronomy.csv,72,74,A (Chandrasekhar),D (Hawking),"Black-hole evaporation (Hawking radiation) was proposed by Hawking (1974); item 94 of the same file says so."
-data/test/astronomy.csv,84,86,A (Jupiter),C (Saturn),"Cassini ended its mission on 15 Sep 2017 by entering Saturn's atmosphere; item 60 of the same file keys this correctly."
+data/test/astronomy.csv,72,74,A (Chandrasekhar),D (Hawking),Black-hole evaporation (Hawking radiation) was proposed by Hawking (1974); item 94 of the same file says so.
+data/test/astronomy.csv,84,86,A (Jupiter),C (Saturn),Cassini ended its mission on 15 Sep 2017 by entering Saturn's atmosphere; item 60 of the same file keys this correctly.
 data/test/astronomy.csv,123,125,D (25/03/2020),B (31/05/2019),"Ceres oppositions after 31 Jan 2018: 28 May 2019, 28 Aug 2020. 25 Mar 2020 is not an opposition; B is the nearest option to the actual next one."
 data/test/astronomy.csv,126,128,B (M47),D (M44),"During the 31 Jan 2018 total lunar eclipse the Moon was in Cancer at RA ≈ 8h50m, Dec ≈ +17°, a few degrees from M44 (8h40m, +20°). M47 (7h37m, −14°) is about 30° away."
 data/test/astronomy.csv,131,133,A (16h15m),D (16h12m),"Beijing is 7h45m20s of longitude east of Greenwich, so the next transit there comes 24h − 7h45m20s = 16h14m40s of sidereal time later, which is 16h12m of ordinary (solar) time. 16h15m is the sidereal figure."
-data/test/astronomy.csv,148,150,C (2P/Encke),B (C/2016 R2),"Encke (period 3.3 yr) was at perihelion in March 2017 (item 21 of the same file keys it for 2017) and next in June 2020. C/2016 R2 (PANSTARRS) reached perihelion in May 2018."
+data/test/astronomy.csv,148,150,C (2P/Encke),B (C/2016 R2),Encke (period 3.3 yr) was at perihelion in March 2017 (item 21 of the same file keys it for 2017) and next in June 2020. C/2016 R2 (PANSTARRS) reached perihelion in May 2018.
 data/test/astronomy.csv,149,151,C (bulge),A (disk),"The Sun lies in the Galactic disk, about 8 kpc from the centre, well outside the bulge."
-data/test/electrical_engineering.csv,36,38,D (relative),A (absolute),"The voltage between two points is a potential difference and does not depend on the reference point (电压是绝对量); it is the potential (电位) that is relative."
-data/test/electrical_engineering.csv,69,71,B (open; short),C (short; open),"In superposition a voltage source that is switched off becomes a short circuit and a current source an open circuit; item 28 of the same file keys the voltage-source case correctly (短路线)."
-data/test/high_school_chemistry.csv,87,89,B,A,"B (burning large amounts of firewood is low-carbon living) is false; A (waste cooking oil can be processed into biodiesel and soap) is true. Item 130 of the same file treats the firewood statement as false."
-data/test/elementary_mathematics.csv,58,60,A (quadrants I, III),C (II, IV),"(2, k) on y = 1/x gives k = 1/2, so y = (k − 1)x = −x/2, which passes through quadrants II and IV."
+data/test/electrical_engineering.csv,36,38,D (relative),A (absolute),The voltage between two points is a potential difference and does not depend on the reference point (电压是绝对量); it is the potential (电位) that is relative.
+data/test/electrical_engineering.csv,69,71,B (open; short),C (short; open),In superposition a voltage source that is switched off becomes a short circuit and a current source an open circuit; item 28 of the same file keys the voltage-source case correctly (短路线).
+data/test/high_school_chemistry.csv,87,89,B,A,B (burning large amounts of firewood is low-carbon living) is false; A (waste cooking oil can be processed into biodiesel and soap) is true. Item 130 of the same file treats the firewood statement as false.
+data/test/elementary_mathematics.csv,58,60,"A (quadrants I, III)","C (II, IV)","(2, k) on y = 1/x gives k = 1/2, so y = (k − 1)x = −x/2, which passes through quadrants II and IV."
 data/test/elementary_mathematics.csv,75,77,D (m > 4),A (m < 4),"2x + 4 = m − x gives x = (m − 4)/3, which is negative exactly when m < 4."
 data/test/elementary_mathematics.csv,125,127,B (by mass),D (by volume),"The alcohol strength printed on a Chinese liquor label (酒精度, % vol) is the volume of alcohol as a share of the volume of the drink."
 data/test/elementary_mathematics.csv,136,138,C (50%),B (100%),"Moving 1/4 of A onto B equalizes them: 3A/4 = B + A/4, so B = A/2 and A had 100% more than B."
@@ -24,45 +24,69 @@ data/test/elementary_mathematics.csv,146,148,B (c larger),D (b larger),"For 0 < 
 data/test/elementary_mathematics.csv,183,185,D (20%),B (25%),"Pouring 1/10 of bag A into B equalizes them: 9A/10 = B + A/10, so B = 0.8A and A was 25% heavier than B."
 data/test/elementary_mathematics.csv,184,186,D (garbled '120*1+1/5)'),C (120 ÷ (1 + 1/5)),"Today's 120 is 1/5 more than yesterday, so yesterday = 120 ÷ (1 + 1/5) = 100."
 data/test/elementary_mathematics.csv,186,188,A (80000万),B (8000万),"0.8亿 = 80,000,000 = 8000万."
-data/test/elementary_mathematics.csv,188,190,A (8 times),C (4 times),"Doubling a cube's edge multiplies its surface area by 4 (8 is the volume factor)."
-data/test/elementary_mathematics.csv,196,198,C (24),D (12),"24/36 = 2/3; with numerator 24 − 16 = 8 the denominator must become 12 (24 is the amount it decreases by)."
-data/test/elementary_mathematics.csv,201,203,C (equilateral),A (isosceles),"An equilateral triangle has three axes of symmetry; a (non-equilateral) isosceles triangle has exactly one."
+data/test/elementary_mathematics.csv,188,190,A (8 times),C (4 times),Doubling a cube's edge multiplies its surface area by 4 (8 is the volume factor).
+data/test/elementary_mathematics.csv,196,198,C (24),D (12),24/36 = 2/3; with numerator 24 − 16 = 8 the denominator must become 12 (24 is the amount it decreases by).
+data/test/elementary_mathematics.csv,201,203,C (equilateral),A (isosceles),An equilateral triangle has three axes of symmetry; a (non-equilateral) isosceles triangle has exactly one.
 data/test/high_school_mathematics.csv,7,9,A (120),C (40),"Stratified sampling: major C has 1200 − 380 − 420 = 400 students, so it gets 120 × 400/1200 = 40."
-data/test/high_school_mathematics.csv,76,78,B (necessary, not sufficient),D (sufficient, not necessary),"a·b = x² − 6, so a ⊥ b iff x = ±√6: x = √6 implies perpendicularity but is not implied by it."
+data/test/high_school_mathematics.csv,76,78,"B (necessary, not sufficient)","D (sufficient, not necessary)","a·b = x² − 6, so a ⊥ b iff x = ±√6: x = √6 implies perpendicularity but is not implied by it."
 data/test/high_school_mathematics.csv,110,112,C,B,"f(x) = log2(1 + x) − log2(1 − x) is odd and increasing on its domain (−1, 1), so max + min = f(a) + f(b) = 0 needs a + b = 0 and [a, b] inside the domain: −1 < a < b < 1 (option B). C drops the domain condition."
 data/test/college_medical_statistics.csv,23,25,D (the model is useful),A (the model has no use),"Failing to reject H0: β = 0 means no evidence of a linear relation, so the fitted line has no practical use; item 90 of the same file keys exactly this."
-data/test/college_medical_statistics.csv,30,32,C (χ² test),B (Fisher exact test),"Four-fold table with n = 23. The textbook rule is to use the exact test when n < 40 or any T < 1."
+data/test/college_medical_statistics.csv,30,32,C (χ² test),B (Fisher exact test),Four-fold table with n = 23. The textbook rule is to use the exact test when n < 40 or any T < 1.
 data/test/college_medical_statistics.csv,37,39,C (parallel),A (intersect),"The regression lines of y on x and x on y both pass through (x̄, ȳ), so they intersect (they coincide only if |r| = 1)."
 data/test/college_medical_statistics.csv,39,41,C (t′ test),A (rank-sum test),"Small samples, unequal variances and extreme skew call for the rank-sum test; item 56 of the same file, with the same conditions, keys the rank-sum test."
-data/test/college_medical_statistics.csv,68,70,D (calculation error),C (normal),"A fitted value differing from an observed value is just a residual; it is expected."
+data/test/college_medical_statistics.csv,68,70,D (calculation error),C (normal),A fitted value differing from an observed value is just a residual; it is expected.
 data/test/college_medical_statistics.csv,97,99,C (χ² test),D (Fisher exact test),"Four-fold table with n = 30 < 40, so the exact test is the textbook choice."
-data/test/college_medical_statistics.csv,103,105,C (curved relation),D (no linear relation),"r ≈ 0 with P = 0.90 only says there is no linear relation; it does not show a curved one."
+data/test/college_medical_statistics.csv,103,105,C (curved relation),D (no linear relation),r ≈ 0 with P = 0.90 only says there is no linear relation; it does not show a curved one.
 data/test/college_actuarial_science.csv,99,101,D (0.80),B (0.20),"With Λ exponential of mean 1/4, P(N = 0) = E[e^−Λ] = 1/(1 + 1/4) = 0.8, so P(N ≥ 1) = 0.2. The key is P(N = 0)."
-data/test/genetics.csv,10,12,A (quadri-, tri-, bi- and univalents),C (bivalents and univalents),"The haploid of an autotetraploid has only two copies of each chromosome, so it can form only bivalents and univalents."
-data/test/genetics.csv,54,56,D (3/4 fertile),C (1/2 fertile, 1/2 sterile),"ms/ms × Ms/ms gives Ms/ms and ms/ms in equal numbers."
+data/test/genetics.csv,10,12,"A (quadri-, tri-, bi- and univalents)",C (bivalents and univalents),"The haploid of an autotetraploid has only two copies of each chromosome, so it can form only bivalents and univalents."
+data/test/genetics.csv,54,56,D (3/4 fertile),"C (1/2 fertile, 1/2 sterile)",ms/ms × Ms/ms gives Ms/ms and ms/ms in equal numbers.
 data/test/genetics.csv,110,112,C,B,"Asks for the wrong statement. B (same genotype ⇒ same phenotype) ignores the environment and is wrong; C (in the same environment, the same phenotype does not imply the same genotype) is true."
 data/test/genetics.csv,115,117,C,A,"Asks for the incorrect statement about cytoplasmic genes. A (they are passed on through the male gamete) is incorrect, since they come mainly through the egg; C (semi-conservative replication, transcription) is correct."
 data/test/genetics.csv,120,122,B (50AA:50aa),D (49AA:42Aa:9aa),"50:50 with no heterozygotes is far from Hardy–Weinberg proportions; 49:42:9 is exactly p² : 2pq : q² for p = 0.7 (C, fixed at p = 1, is trivially in equilibrium too)."
-data/test/genetics.csv,143,145,B,A,"In Darwin's theory natural selection is the main driving force of evolution; it does not cause variation (B)."
-data/test/genetics.csv,170,172,B (chromatid formation),D (chromosome pairing),"Chromatids form in every division; pairing of homologues (synapsis) happens only in meiosis."
+data/test/genetics.csv,143,145,B,A,In Darwin's theory natural selection is the main driving force of evolution; it does not cause variation (B).
+data/test/genetics.csv,170,172,B (chromatid formation),D (chromosome pairing),Chromatids form in every division; pairing of homologues (synapsis) happens only in meiosis.
 data/test/machine_learning.csv,22,24,B (maximum entropy model),C (syntactic and semantic analysis),"Maximum entropy, CRF and MEMM are statistical methods; the rule-based (grammar) approach is syntactic and semantic analysis."
 data/test/machine_learning.csv,74,76,D (removes dropout),C (much faster inference),"Asks for the incorrect statement. ALBERT did remove dropout (D is true), but parameter sharing does not reduce computation, so inference on downstream tasks is not markedly faster (C is false)."
-data/test/machine_learning.csv,108,110,C (multinomial),B (Dirichlet),"In LDA each topic's word distribution is multinomial and its prior is a Dirichlet distribution."
-data/test/computer_science.csv,22,24,C (ISL),B (IEEE 802.1Q),"ISL is Cisco-proprietary; a trunk in a multi-vendor network (Ruijie and others) uses the IEEE 802.1Q tag."
-data/test/computer_science.csv,127,129,B,D (routing information),"Administrative distance ranks the trustworthiness of different sources of routing information."
-data/test/computer_science.csv,203,205,C (2.00708E+13),D (20070815215743.5Z),"GeneralizedTime is YYYYMMDDHHMMSS.sZ; option C is that value mangled into scientific notation by a spreadsheet."
+data/test/machine_learning.csv,108,110,C (multinomial),B (Dirichlet),In LDA each topic's word distribution is multinomial and its prior is a Dirichlet distribution.
+data/test/computer_science.csv,22,24,C (ISL),B (IEEE 802.1Q),ISL is Cisco-proprietary; a trunk in a multi-vendor network (Ruijie and others) uses the IEEE 802.1Q tag.
+data/test/computer_science.csv,127,129,B,D (routing information),Administrative distance ranks the trustworthiness of different sources of routing information.
+data/test/computer_science.csv,203,205,C (2.00708E+13),D (20070815215743.5Z),GeneralizedTime is YYYYMMDDHHMMSS.sZ; option C is that value mangled into scientific notation by a spreadsheet.
 data/test/virology.csv,10,12,C,D,"The replication cycle is adsorption, penetration, uncoating, biosynthesis, assembly/maturation and release (D); C leaves out penetration."
 data/test/virology.csv,27,29,D,B,"Asks for the wrong statement about the envelope. Envelope projections are spikes (刺突), not capsomeres (B is wrong); envelope antigens are type- and species-specific (D is true)."
-data/test/virology.csv,38,40,B,D (host, environment, agent),"The three factors of the disease-ecology (epidemiological triangle) model are host, environment and agent; B lists kinds of environmental factor."
+data/test/virology.csv,38,40,B,"D (host, environment, agent)","The three factors of the disease-ecology (epidemiological triangle) model are host, environment and agent; B lists kinds of environmental factor."
 data/test/virology.csv,146,148,B (lysing the cell membrane),A (membrane fusion),"Enveloped viruses enter by fusing their envelope with the cell membrane (or by endocytosis), not by lysing it."
-data/test/virology.csv,159,161,A (nucleic acid + envelope),C (core + capsid),"A naked (non-enveloped) virion has no envelope by definition: it is core plus capsid (item 162 agrees: the nucleocapsid is the whole virion)."
-data/test/anatomy.csv,2,4,D (common carotid),B and C,"The superior thyroid artery comes from the external carotid (item 131 keys this) and the inferior from the subclavian's thyrocervical trunk; the common carotid normally gives no thyroid branch."
+data/test/virology.csv,159,161,A (nucleic acid + envelope),C (core + capsid),A naked (non-enveloped) virion has no envelope by definition: it is core plus capsid (item 162 agrees: the nucleocapsid is the whole virion).
+data/test/anatomy.csv,2,4,D (common carotid),B and C,The superior thyroid artery comes from the external carotid (item 131 keys this) and the inferior from the subclavian's thyrocervical trunk; the common carotid normally gives no thyroid branch.
 data/test/anatomy.csv,12,14,B (tricuspid),A and D (pulmonary and aortic valves),"In ventricular diastole the semilunar valves are closed and the atrioventricular (tricuspid, mitral) valves are open."
-data/test/anatomy.csv,21,23,D (hypoglossal),A and C (facial, glossopharyngeal),"The hypoglossal nerve is purely motor; taste fibres run in the facial, glossopharyngeal and vagus nerves."
-data/test/anatomy.csv,22,24,C (descending duodenum),A and D (transverse colon; jejunum and ileum),"The descending duodenum is retroperitoneal and has no mesentery."
-data/test/anatomy.csv,47,49,C (sartorius),A and D (femoral nerve, quadriceps),"Sartorius flexes the knee; extension is by quadriceps femoris, supplied by the femoral nerve."
-data/test/anatomy.csv,48,50,A (wrist),B and C (hip, knee),"Intracapsular ligaments: the cruciate ligaments of the knee and the ligament of the head of the femur in the hip; the wrist has none."
-data/test/anatomy.csv,51,53,C (gastrocolic ligament),A and B,"The lesser omentum is the hepatogastric plus hepatoduodenal ligament; the gastrocolic ligament is part of the greater omentum."
-data/test/anatomy.csv,94,96,C (retroperitoneal),B,"The appendix is intraperitoneal (item 41 keys it so) and has a mesoappendix; the three taeniae coli do converge at its base (B)."
-data/test/anatomy.csv,97,99,C (in the central tendon),B and D (at T12; transmits the thoracic duct),"The aortic hiatus lies behind the median arcuate ligament at T12 and transmits the aorta and thoracic duct; the opening in the central tendon is the caval foramen."
-data/test/anatomy.csv,133,135,C (thoracic duct),A and B (vagus nerves; at T10),"The oesophageal hiatus at T10 transmits the oesophagus and vagal trunks; the thoracic duct passes through the aortic hiatus."
+data/test/anatomy.csv,21,23,D (hypoglossal),"A and C (facial, glossopharyngeal)","The hypoglossal nerve is purely motor; taste fibres run in the facial, glossopharyngeal and vagus nerves."
+data/test/anatomy.csv,22,24,C (descending duodenum),A and D (transverse colon; jejunum and ileum),The descending duodenum is retroperitoneal and has no mesentery.
+data/test/anatomy.csv,47,49,C (sartorius),"A and D (femoral nerve, quadriceps)","Sartorius flexes the knee; extension is by quadriceps femoris, supplied by the femoral nerve."
+data/test/anatomy.csv,48,50,A (wrist),"B and C (hip, knee)",Intracapsular ligaments: the cruciate ligaments of the knee and the ligament of the head of the femur in the hip; the wrist has none.
+data/test/anatomy.csv,51,53,C (gastrocolic ligament),A and B,The lesser omentum is the hepatogastric plus hepatoduodenal ligament; the gastrocolic ligament is part of the greater omentum.
+data/test/anatomy.csv,94,96,C (retroperitoneal),B,The appendix is intraperitoneal (item 41 keys it so) and has a mesoappendix; the three taeniae coli do converge at its base (B).
+data/test/anatomy.csv,97,99,C (in the central tendon),B and D (at T12; transmits the thoracic duct),The aortic hiatus lies behind the median arcuate ligament at T12 and transmits the aorta and thoracic duct; the opening in the central tendon is the caval foramen.
+data/test/anatomy.csv,133,135,C (thoracic duct),A and B (vagus nerves; at T10),The oesophageal hiatus at T10 transmits the oesophagus and vagal trunks; the thoracic duct passes through the aortic hiatus.
+data/test/clinical_knowledge.csv,229,231,D (acute hepatitis),C (acute severe cholangitis),"Same case as items 152 (treatment keyed PTCD) and 175 (cause keyed anastomotic stricture): fever, chills, jaundice and WBC 18 after a Roux-Y biliary anastomosis is cholangitis, not acute hepatitis."
+data/test/nutrition.csv,5,7,C (coefficient calculation),D (micro-Kjeldahl),The question asks for the method that measures the food's nitrogen content; that is Kjeldahl (the conversion factor is applied afterwards).
+data/test/nutrition.csv,67,69,D (fructose),B (inulin),"Fructose is a monosaccharide, not dietary fibre; inulin is a soluble fibre."
+data/test/nutrition.csv,93,95,D,B,The statement that is wrong is B: organic arsenic is less toxic than inorganic. D (sodium dimercaptopropanesulfonate as first-line antidote) is correct.
+data/test/nutrition.csv,99,101,D (tofu),C (bean sprouts),Tofu has essentially no vitamin C; bean sprouts are the textbook soy source of it.
+data/test/nutrition.csv,129,131,B (lower),D (higher),"Lactation needs exceed pregnancy needs for energy, protein, vitamin A and most other nutrients."
+data/test/food_science.csv,53,55,B (nitrosomyoglobin),C (reduced myoglobin),"Nitrosomyoglobin is the pigment of cured meat; fresh meat holds reduced (deoxy) myoglobin, oxygenated at the surface."
+data/test/food_science.csv,101,103,D (vitamin K),C (vitamin C),Vitamin K is fat-soluble; vitamin C is the only water-soluble option.
+data/test/agronomy.csv,30,32,A (biogas/methane),C (biological heat),"Composting kills bacteria and parasite eggs through the heat it generates; methane comes from anaerobic digestion, not composting, and does not sterilise."
+data/test/elementary_information_and_technology.csv,33,35,D,C,Asks for the false statement. D (one send can go to several recipients) is true; C (you can send without knowing the address) is false.
+data/test/elementary_information_and_technology.csv,124,126,D (File > Send),A (File > Exit),Exit is the menu item that quits Word; Send mails the document.
+data/test/elementary_information_and_technology.csv,173,175,D,B,Asks for the true statement. Files in the Recycle Bin can be restored (B); they are not lost at shutdown (D).
+data/test/elementary_information_and_technology.csv,175,177,A,B,Asks for the false statement. B (the pointer shape never changes) is false; item 31 of the same file has it turn into a hand over links. A is true.
+data/test/global_facts.csv,10,12,C (early post-WWII),D (1930s),The Soviet (Stalin-model) political and economic system took shape in the 1930s.
+data/test/global_facts.csv,33,35,C (Sept 2005 UN speech),D (April 2005 Jakarta Asia-Africa summit),Hu Jintao first put forward 'harmonious world' at the Asia-Africa summit in Jakarta in April 2005; the UN speech in September expanded on it.
+data/test/sports_science.csv,124,126,D (VO2max),C (pulmonary ventilation),The volume of air breathed in or out per unit time is pulmonary (minute) ventilation; item 61 of the same file uses VO2max correctly.
+data/test/elementary_commonsense.csv,34,36,D (2),C (1),"Of Ba Jin's Family, Spring, Cold Nights and Garden of Repose, only Garden of Repose (憩园) is a novella; the other three are full-length novels."
+data/test/elementary_commonsense.csv,106,108,A (Sichuan),C (Nanjing),The Yongle Encyclopedia was compiled in Nanjing (1403-1408).
+data/test/elementary_commonsense.csv,135,137,D (Nanniwan),B (Mo Li Hua),Puccini's Turandot uses the folk tune Mo Li Hua (Jasmine Flower); Nanniwan is a 1943 song.
+data/test/elementary_commonsense.csv,136,138,D (vitamin E),A (vitamin D),"Vitamin D is the one the body makes itself (in the skin, from sunlight)."
+data/test/elementary_commonsense.csv,138,140,D (hands),B (head),In an earthquake the first thing to protect is the head; item 144 of the same file keys the head.
+data/test/elementary_commonsense.csv,193,195,B (isolation),C (smothering),Putting out a fire by cutting off its oxygen is the smothering method (窒息灭火法); isolation removes the fuel.
+data/test/professional_accounting.csv,117,119,B,C,"Under the financial-enterprise accounting rules the reverse-repo account records the cost of securities bought under repurchase agreements (C); the interest earned goes to interest income, not to this account."
+data/test/logical.csv,84,86,C (all premises false and conclusion false),D (all premises true and conclusion false),"Invalidity is shown by true premises with a false conclusion; item 85, the same question with shuffled options, keys that answer."

@@ -1,8 +1,8 @@
-# CMMLU: science and mathematics subsets
+# CMMLU: science, mathematics, medical and other objective subsets
 
 Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 questions), `data/test/conceptual_physics.csv` (147), `data/test/astronomy.csv` (165), `data/test/electrical_engineering.csv` (172) `data/test/high_school_chemistry.csv` (132) `data/test/elementary_mathematics.csv` (230) `data/test/high_school_mathematics.csv` (164) `data/test/college_medical_statistics.csv` (106) `data/test/college_actuarial_science.csv` (106) `data/test/genetics.csv` (176) `data/test/machine_learning.csv` (122) `data/test/computer_science.csv` (204) `data/test/virology.csv` (169) and `data/test/anatomy.csv` (148); four-option, Chinese. Checked 2026-12-05.
 
-Method: all 2,151 questions answered by hand (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
+Method: all 4,966 questions in the 31 files listed here answered by hand (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
 
 Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **high_school_physics: 3 wrong keys** — 17 (a student's weight keyed as 100 N, not 500 N), 98 (a moment keyed as a time interval), 109 (a bounce's impulse keyed as m(v1 − v2), not m(v1 + v2)); 1 truncated item with no correct option (56).
@@ -20,6 +20,19 @@ Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **virology: 5 wrong keys** — 10, 27, 38 (the epidemiological triangle), 146 (enveloped viruses keyed as entering by lysing the membrane), 159 (a naked virion keyed as having an envelope); 1 item with no correct option (71).
 - **anatomy: 10 wrong keys** — 2, 12, 21, 22, 47, 48, 51, 94, 97, 133. Most look like multiple-answer questions cut down to one key that is one of the wrong options (e.g. 21 keys the hypoglossal nerve as carrying taste; 97 puts the aortic hiatus in the central tendon). Several of these items have two correct options.
 
-Also answered by hand, with no wrong keys found: `college_mathematics.csv` (105), `high_school_biology.csv` (169) and `college_engineering_hydrology.csv` (106), which gives a sense of how unevenly the errors are spread.
+- **college_medicine: no wrong keys**; 4 flawed items (81 and 118 have two correct options, 150 has two false statements, 164 has no correct option: glucose-6-phosphatase is missing and the key is G6P dehydrogenase).
+- **clinical_knowledge: 1 wrong key** — 229 (a cholangitis case keyed as acute hepatitis, contradicting items 152 and 175 on the same patient); 1 doubtful (196). Long clinical vignettes were judged where the stem was complete.
+- **nutrition: 5 wrong keys** — 5 (protein is measured by Kjeldahl nitrogen, keyed 'coefficient calculation'), 67 (fructose keyed as a soluble fibre), 93, 99 (tofu keyed as a vitamin C source over bean sprouts), 129 (lactation needs keyed as lower than pregnancy); 2 flawed or doubtful (53, 122).
+- **food_science: 2 wrong keys** — 53 (fresh meat keyed as holding nitrosomyoglobin, the cured-meat pigment), 101 (vitamin K keyed as not fat-soluble).
+- **agronomy: 1 wrong key** — 30 (compost keyed as killing parasite eggs with methane rather than heat); 2 doubtful (54, 118: mules as seasonal breeders).
+- **elementary_information_and_technology: 4 wrong keys** — 33, 124 (File > Send keyed as the way to quit Word), 173, 175 (keys a true statement as the false one); 2 flawed (40, 212).
+- **global_facts: 2 wrong keys** — 10 (the Soviet system keyed as formed after WWII, not in the 1930s), 33 ('harmonious world' first proposed at the UN in Sept 2005 rather than in Jakarta in April 2005); 5 flawed or doubtful (13: two options name the same treaty; 55: the key is the only false option; 77, 84, 96).
+- **sports_science: 1 wrong key** — 124 (pulmonary ventilation keyed as VO2max).
+- **elementary_commonsense: 6 wrong keys** — 34, 106 (Yongle Encyclopedia keyed as compiled in Sichuan), 135 (Turandot keyed as quoting Nanniwan, not Mo Li Hua), 136 (vitamin E keyed as made by the body), 138 (hands keyed as the first thing to protect in an earthquake; item 144 says the head), 193; 4 flawed (39, 71, 87, 165).
+- **professional_accounting: 1 wrong key** — 117 (reverse-repo account).
+- **logical: 1 wrong key** — 84 (keys 'all premises false and conclusion false' as the mark of invalidity; item 85, the same question, keys 'all premises true and conclusion false').
+- **high_school_geography, computer_security: no wrong keys**; 1 flawed item each (geography 117, a multiple-answer item cut to one key; computer_security 5, two false statements).
 
-In the fourteen files with findings, 67 of 2,151 keys are newly found wrong (3.1%); 106 of 2,151 items (4.9%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
+Also answered by hand, with no wrong keys or flawed items found: `college_mathematics.csv` (105), `high_school_biology.csv` (169), `college_engineering_hydrology.csv` (106) and `chinese_driving_rule.csv` (131), which gives a sense of how unevenly the errors are spread.
+
+Across the 31 files, **91 of 4,966 keys are newly found wrong (1.8%)**, and 152 items (3.1%) cannot be scored as keyed once the 61 flawed or doubtful items are added. Not yet checked: the humanities and social-science files, `traditional_chinese_medicine`, `professional_medicine`, `professional_psychology`, and most of the long-vignette and interpretation-style history items. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
