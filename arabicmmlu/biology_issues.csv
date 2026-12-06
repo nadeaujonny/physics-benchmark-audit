@@ -1,0 +1,37 @@
+ID,subject,level,country,source,key,type,reason
+9600,Biology,High,,EXAMS 28a8e961,B,wrong,"the man is A or B and carries O (mother AB, father O), the wife is O: children are A, B or O but never AB (C); keyed B (O)"
+9601,Biology,High,,EXAMS 28a8e962,A,wrong,the light-dependent reactions take place in the thylakoids (B); keyed A (stroma)
+9603,Biology,High,,EXAMS 28a8e964,A,wrong,"LH, the hormone that forms the corpus luteum, triggers rupture of the Graafian follicle (D); keyed A (FSH)"
+9604,Biology,High,,EXAMS 28a8e965,A,wrong,the ~500 mL breathed in one normal breath is the tidal volume (D); keyed A
+9606,Biology,High,,EXAMS 28a8e967,A,wrong,a virus is used in gene cloning to carry the gene into the cell (C); keyed A (joining the gene to a plasmid)
+9613,Biology,High,,EXAMS 28a8e9bb,D,wrong,one allele from each parent with different alleles makes the animal heterozygous (C); keyed D (pure)
+9614,Biology,High,,EXAMS 28a8e9bf,B,wrong,Lamarck explained the giraffe's neck by use and disuse (C); natural selection is Darwin's; keyed B
+9615,Biology,High,,EXAMS 28a8e9d0,D,wrong,the waxy waterproof band in the endodermis of a dicot root is the Casparian strip (A); keyed D (lignin)
+9617,Biology,High,,EXAMS 28a8e9d2,A,wrong,sucrose is loaded from source cells into the sieve tubes (D); keyed A (sieve tube to xylem)
+9618,Biology,High,,EXAMS 28a8e9d3,A,wrong,the part of a homeostatic system that detects change is the receptor (C); keyed A (control centre)
+9619,Biology,High,,EXAMS 28a8e9d4,A,wrong,"of these, only TRH is secreted by the hypothalamus (D); keyed A (hCG, a placental hormone)"
+9621,Biology,High,,EXAMS 28a8e9d6,D,wrong,helper T cells act in both cell-mediated and antibody-mediated immunity (A); keyed D (memory cells)
+9624,Biology,High,,EXAMS 28a8e9d9,B,wrong,after a long fast glucagon is high (A); keyed B (insulin)
+9625,Biology,High,,EXAMS 28a8e9da,C,wrong,aldosterone raises Na+ reabsorption in the distal convoluted tubule (A); keyed C (proximal tubule)
+9626,Biology,High,,EXAMS 28a8e9db,C,wrong,signals arriving one after another at the postsynaptic neuron is temporal summation (B); keyed C (synaptic knobs)
+9627,Biology,High,,EXAMS 28a8e9dc,D,wrong,the A and B blood-group alleles are codominant (B); keyed D (sex-linked)
+9628,Biology,High,,EXAMS 28a8e9dd,B,wrong,fossils are evidence of evolution (C); keyed B (reproduction)
+9629,Biology,High,,EXAMS 28a8e9de,B,wrong,a camel's long eyelashes protect it from blowing sand (C); keyed B (fur); its copy 9635 is keyed the hump
+9630,Biology,High,,EXAMS 28a8e9df,A,wrong,genetically engineered pectinase is used to make fruit juice (C); keyed A (treating diabetes)
+9632,Biology,High,,EXAMS 28a8e9e1,B,wrong,ozone is the gas used for chemical treatment of sewage (C); keyed B (hydrogen)
+9633,Biology,High,,EXAMS 28a8e9e6,B,wrong,ADH is the posterior-pituitary hormone (D); PTH comes from the parathyroid; keyed B; 9623 keys ADH correctly
+9634,Biology,High,,EXAMS 28a8e9e7,C,wrong,allele A from the father and O from the mother give blood group A (B); keyed C (O)
+9635,Biology,High,,EXAMS 28a8e9e8,A,wrong,copy of 9629: long eyelashes (B); keyed A (the hump)
+9837,Biology,High,Palestine,https://drive.google.com/file/d/1wlugEKcrYCR0N92gDVcGR35IoNrFyrLK/view,D,wrong,"energy: 6 g carbohydrate 24 kcal, 3 g protein 12, 7 g lipid 63, 3 g protein + 2 g carbohydrate 20; the least is B; keyed D"
+9839,Biology,High,Palestine,https://drive.google.com/file/d/1wlugEKcrYCR0N92gDVcGR35IoNrFyrLK/view,C,wrong,the non-cyclic electron pathway makes ATP and NADPH (B); keyed C (ATP + NADH)
+9842,Biology,High,Palestine,https://drive.google.com/file/d/1wlugEKcrYCR0N92gDVcGR35IoNrFyrLK/view,D,no_correct,"3 glucose need 18 CO2; options 45, 6, 9, 8; keyed D 8"
+9843,Biology,High,Palestine,https://drive.google.com/file/d/1wlugEKcrYCR0N92gDVcGR35IoNrFyrLK/view,D,wrong,"NADPH reduces 1,3-bisphosphoglycerate (A) in the Calvin cycle; keyed D (ribulose bisphosphate)"
+9847,Biology,High,Palestine,https://drive.google.com/file/d/1wlugEKcrYCR0N92gDVcGR35IoNrFyrLK/view,C,wrong,plants absorb red and blue light most efficiently (B); green is mostly reflected; keyed C (red and green)
+9858,Biology,High,Jordan,مكثف أحياء فصل أول.pdf - Google Drive,B,wrong,"the alpha helix is held together by hydrogen bonds, so it cannot be the exception; keyed B"
+9862,Biology,High,Jordan,مكثف أحياء فصل أول.pdf - Google Drive,A,wrong,"palm oil's main component is palmitic fatty acid (C); keyed A (""palmitic amino acid"")"
+9868,Biology,High,Jordan,مكثف أحياء فصل أول.pdf - Google Drive,B,wrong,"group A- carries one antigen, A (Rh absent); keyed B (2)"
+9876,Biology,High,Jordan,مكثف أحياء فصل أول.pdf - Google Drive,A,wrong,"double-stranded RNA occurs in some viruses (B), not bacteria; keyed A"
+9907,Biology,High,Jordan,مكثف أحياء فصل أول.pdf - Google Drive,C,wrong,the cyclic light reactions take place in the thylakoid membrane (B); keyed C (thylakoid space)
+9922,Biology,High,Jordan,مكثف أحياء فصل أول.pdf - Google Drive,D,wrong,"aerobic respiration releases 6 CO2 per glucose, so 12 CO2 means 2 glucose (B); keyed D (4)"
+9996,Biology,High,Jordan,بنك أسئلة الفصل الدراسي الأول-2.pdf - Google Drive,C,no_correct,4 primary spermatocytes with 20 pairs give 16 gametes of 20 chromosomes; no option has 16; keyed C (6 gametes)
+10045,Biology,High,Jordan,بنك أسئلة الفصل الدراسي الأول-2.pdf - Google Drive,D,no_correct,"asks which is NOT a property of glucose, but all four are true (glucose has both ring and open-chain forms); keyed D"

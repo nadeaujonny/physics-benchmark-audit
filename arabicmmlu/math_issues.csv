@@ -1,0 +1,18 @@
+ID,subject,level,country,source,key,type,reason
+9213,Math,Primary,Jordan,https://www.bassmaah.com/exams/exam-attempt/262,C,wrong,"543 and 115 rounded to the nearest ten are 540 and 120, difference 420 (A); keyed C 410"
+9255,Math,Primary,Jordan,https://www.bassmaah.com/exams/exam-attempt/2196,B,no_correct,"80 x 4 = 320; options 3020, 3200, 300200; keyed B 3200"
+9267,Math,Primary,Jordan,https://www.bassmaah.com/exams/exam-attempt/2196,B,wrong,"asks for the kilograms in one box (5 bags of 6 kg = 30, C); keyed B 300, the total for 10 boxes"
+9272,Math,Primary,Jordan,https://www.bassmaah.com/exams/exam-attempt/2197,C,garbled,"the dividend is missing (""... = 4 ÷""), so the question cannot be answered"
+9293,Math,Primary,Jordan,https://www.bassmaah.com/exams/exam-attempt/2198,C,no_correct,"the one even prime is 2; options 5, 3, 1; keyed C (1, which is not prime)"
+9329,Math,Primary,Jordan,https://www.bassmaah.com/exams/exam-attempt/2643,C,wrong,"235 million and 127 is 235,000,127 (B); keyed C 235127"
+9335,Math,Primary,Jordan,https://www.bassmaah.com/exams/exam-attempt/2643,A,no_correct,"no option rounds to 70,000,000 to the nearest million; keyed A 6,912,453, which rounds to 7,000,000 (a zero too many in the question)"
+9363,Math,Primary,Palestine,https://drive.google.com/file/d/1DlDfqfzvLPDPyJ8q9CKDg8mlXtcOo7wv/view,A,wrong,a person has two eyes (B); keyed A (1); the same question 9389 is keyed 2
+9391,Math,Primary,Palestine,https://drive.google.com/file/d/1mx1JG3v4EIe2u_-UO3m3ib6WGqSSG2hg/view,C,wrong,the day between Friday and Sunday is Saturday (A); keyed C (Thursday)
+9400,Math,Primary,Palestine,https://drive.google.com/file/d/11F3ZsRRecAzwygkisYgbqdVunZIT3az0/view,A,no_correct,"the smallest two-digit number is 10; options 11, 14, 17; keyed A 11"
+9421,Math,Primary,Palestine,https://drive.google.com/file/d/1sdGEKXiiDbkc-OWMnQVu6x7lc0SynhOD/view,B,wrong,the number after 49 is 50 (A); keyed B 45
+9448,Math,Primary,Palestine,https://drive.google.com/file/d/1nvgebpfj7ypUinYZkdZUZVS6sdklnzbO/view,B,no_correct,"the number after 19 is 20; options 14, 18, 16; keyed B 18"
+9519,Math,Primary,Palestine,https://drive.google.com/file/d/1vo992Qznqn6TWJZ01B466phGV4DhL8sI/view,A,no_correct,"18 splits into equal parts 9 and 9; options (5,5), (5,4), (6,4), (8,2); keyed A (5,5)"
+9544,Math,Primary,Palestine,https://drive.google.com/file/d/1vo992Qznqn6TWJZ01B466phGV4DhL8sI/view,A,no_correct,"asks for the largest two-digit number from 4, 3, 0 without repeats (43); all options have three digits; keyed A 430"
+9545,Math,Primary,Palestine,https://drive.google.com/file/d/1vo992Qznqn6TWJZ01B466phGV4DhL8sI/view,C,no_correct,"the smallest two-digit number from 4, 3, 0 without repeats is 30; keyed C 34"
+9546,Math,Primary,Palestine,https://drive.google.com/file/d/12KeOBLRQa9DteMrwRnckQ07Qpj00aNVO/view,C,two_correct,asks which pair is NOT a split of 11: both 7+5 (C) and 9+3 (D) are not; keyed C
+9576,Math,Primary,Palestine,https://drive.google.com/file/d/1eTPBkWj4Dem00GMSEHkq9P6OiexDLyhg/view,C,two_correct,asks which number is not prime: both 0 (A) and 1 (C) are not; keyed C
