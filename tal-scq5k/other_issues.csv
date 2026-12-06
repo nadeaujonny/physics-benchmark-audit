@@ -1,0 +1,4 @@
+split,qid,queId,key,issue
+ch_single_choice_train_3K,662,d5f6a51360534d7faaa0a61715943d2c,D (5),"The well-known flawed 2005 Fujian gaokao item: an odd function with period 3 and f(2)=0 also vanishes at x = 1.5 and 4.5 (f(1.5) = f(−1.5) = −f(1.5)), so (0,6) has at least 7 zeros (1, 1.5, 2, 3, 4, 4.5, 5). None of the options (2–5) is correct."
+ch_single_choice_train_3K,1720,df781301f134484db994adfdedbc7e08,A (57),"Total printed as 24 books; the key 57 and the analysis use 240 (a duplicate item has 240). As written, the smallest starting count is 3."
+en_single_choice_train_3K,10074,ad45ededfc2341bf9fd3109431ab96ef,E (18),"'5 more' cannot work with 29 students (before + after = 28 must split into two numbers differing by 5). The analysis silently uses 6, which gives 17 before Mike and the key 18."

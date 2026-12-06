@@ -1,0 +1,9 @@
+split,qid,queId,key,corrected,reason
+en_single_choice_train_3K,867,7362928c7e7a4d16af38b42359ceeed8,B (18),C (19),"15! = 1307674368000 has 4 zeros; multiplying each factor by 10 adds 15 more, so 19. The item's own analysis gives 15 + 4 = 19."
+en_single_choice_train_3K,1863,d5ab9226afbf420d8fe2f7e3d8f38cda,D,A,"Asks which statement is NOT correct. D ('the probability of a certain event is 1') is correct; A ('indefinite events include impossible events') is the wrong one, as the analysis says."
+en_single_choice_train_3K,4112,6315694b973a497b9b51a3b6afaf714e,B (0.123),C (0.134),"P(top 20% | hours < 90) = (Φ(10/7) − 0.8)/Φ(10/7) = 0.1236/0.9236 = 0.134. The key 0.123 is the joint probability, not the conditional one; the analysis ends at 0.134."
+en_single_choice_train_3K,5121,acce38f7db4a4a35afdca0e8d4f8ddaf,D (140),C (135),"np = 7·0.36 = 2.52, round up to the 3rd value = 135 (the analysis says 135). No standard percentile definition gives 140, the 4th value."
+en_single_choice_train_3K,8792,8b363b447f464faba7b50d1941060b6a,D (39),B (30),"Chickens = ducks + 10 and ducks = chickens/2 give 10 ducks and 20 chickens, 30 in all (the analysis says 30)."
+en_single_choice_train_3K,10845,fce2f9c0b015465787ca31eeba5c79bc,E (22),D (21),"Blue = red − 4 = yellow + 5 and the total is 50: 3·blue − 1 = 50, blue = 17, red = 21 (the analysis says 21)."
+ch_single_choice_train_3K,3089,dd47d0da8b174aeca8395b1f73a93a3e,B (8),C (9),"a/7 + b/11 = (11a + 7b)/77 rounds to 1.03 only for 11a + 7b = 79, i.e. a = 4, b = 5, so a + b = 9 (the analysis says 9)."
+ch_single_choice_train_3K,3100,f45eb434a57f416fbf21dc522fee4c23,C (21),A (11),"154 → 77 → 84 → 42 → 21 → 28 → 14 → 7 → 14 …: 21 is reached, 11 never is (every value stays a multiple of 7). The question asks which result is impossible; the analysis says 11."
