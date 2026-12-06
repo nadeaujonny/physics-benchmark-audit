@@ -1,0 +1,11 @@
+subject,test_index,type,key,should_be,reason,mmlu_redux_2_status
+miscellaneous,59,wrong key,B (Plymouth),A (St Augustine),"St Augustine, Florida (1565) is the oldest continuously occupied European settlement in the US; Plymouth dates from 1620.",not in Redux sample
+miscellaneous,83,wrong key,D (Your man is where?),B (I wish I were your man),"'were' after 'wish' is the subjunctive; D is an ordinary question.",not in Redux sample
+miscellaneous,647,wrong key,B (101),A as intended (011),"The US international access code is 011; option A '11' has apparently lost its leading zero in a spreadsheet; 101 is not an international prefix.",not in Redux sample
+miscellaneous,653,wrong key,D (Helen Hunt),C (Kirstie Alley),"Kirstie Alley played the Vulcan Saavik in Star Trek II (1982).",not in Redux sample
+miscellaneous,678,wrong key,B (FEMA),D (Fannie Mae),"FEMA is the Federal Emergency Management Agency; the Federal National Mortgage Association is Fannie Mae.",not in Redux sample
+miscellaneous,483,doubtful key,C (blue whale),B (sperm whale),"Sperm whale clicks (~230 dB re 1 µPa) are usually cited as the loudest animal sound, above blue whale calls (~188 dB).",not in Redux sample
+miscellaneous,779,doubtful key,B (Venus and Earth),B or C,"Uranus and Neptune differ in diameter by about 3%, Venus and Earth by about 5%.",not in Redux sample
+miscellaneous,98,format defect,B,,"Dates converted by a spreadsheet ('21-Mar'); key unaffected.",not in Redux sample
+sociology,148,doubtful key,B (extensive paperwork),,"Weber's ideal-type bureaucracy does include administration based on written documents (files).",not in Redux sample
+sociology,151,doubtful key,C (height),A (genetics),"Genetics did not exist as a field in the 19th century, so it is the idea race theories of that time could not use.",not in Redux sample
