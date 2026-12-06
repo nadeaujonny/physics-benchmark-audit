@@ -11,3 +11,4 @@ mid,key,our_value,note
 31,0.102 eV,0.16 eV,"φ_B = 4.5 − 4.05 = 0.45 eV; E_c − E_F = kT·ln(N_c/N_D) = 0.19 eV, so qV_D = 0.26 eV at zero bias and 0.16 eV at 0.1 V forward."
 60,0.26,0.29 mm,Nodal point to retina = n·R/(n − 1) − R = 16.65 mm; image = 16.65 mm × (1° in rad) = 0.29 mm.
 176,8.6×10^2 (no unit),3.2×10^20 m ≈ 1.0×10^4 pc,Δt = (L/2c)·ω_p²·(1/ω1² − 1/ω2²) with N = 10^5 m^-3 gives L = 3.2×10^20 m. The key 860 matches no unit we tried.
+127,76.36 cmHg,≈76.5–76.7 cmHg,Capillary depression 4σ·|cos θ|/(ρgd) = 0.92 cm·|cos θ|. Mercury's θ ≈ 140° gives 0.70 cm (76.50 cmHg); full non-wetting gives 76.72. The key implies |cos θ| ≈ 0.6.

@@ -58,3 +58,7 @@ mid,key,corrected,reason
 142,31,0.032,The question asks for nuclear energy ÷ gravitational energy: 0.0072c²/(GM/R) = 6.5×10^14/2.0×10^16 = 0.032. The key 31 is the inverse ratio.
 204,150 MeV,0.30 MeV,"ΔE ≈ ħ/τ = 6.58×10^-22 MeV·s / 2.2×10^-21 s = 0.30 MeV. (150 MeV is the real ρ width, which goes with τ ≈ 4.4×10^-24 s.)"
 313,9.9×10^-13 kg,6.3×10^-2 kg,"20 days = 4 half-lives, so 1 kg/16 = 0.0625 kg remains."
+6,1.87,18.7 C,Q = ∫₁³ (t² − t/2 + 6) dt = 24.75 − 6.083 = 18.67 C. The key is ten times too small.
+8,9.2 J/K,8.8 J/K,"The water can supply 25.1 kJ, less than the 33.4 kJ needed to melt all the ice, so the final temperature is 0 °C. ΔS = 25.1 kJ/273.15 K + 418.6·ln(273.15/333.15) = 91.95 − 83.12 = 8.8 J/K."
+308,9.9×10^-16 J,6.0×10^-18 J,"An electron with λ = 0.20 nm has E = h²/(2mλ²) = 6.0×10^-18 J (38 eV). 9.9×10^-16 J is hc/λ, the energy of a photon."
+348,6.150′,0.6150′,θ_max ≈ sqrt(2δ) = sqrt(3.2×10^-8) = 1.789×10^-4 rad = 0.6150′. The key has the decimal point shifted.

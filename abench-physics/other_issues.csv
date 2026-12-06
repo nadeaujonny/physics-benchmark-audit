@@ -35,3 +35,7 @@ mid,key,issue
 315,3,"Distance printed as 1.5 µm; the key, 3 µm displacement amplitude, fits r = 1.5 m. The answer's unit is missing."
 50,2.1 cm,"The surface tension is given only as the symbol α. With water's 0.073 N/m, Δh = (2α/ρg)(1/r1 − 1/r2) = 2.0 cm; the key 2.1 implies α ≈ 0.077."
 304,3.75 cm,Says 'mirror' (镜) but asks for a lens focal length. Only a lens gives a reduced real image 16 cm from the object; the key fits a lens.
+194,1728 J,"Inconsistent data: with C = 2R + 0.02RT, the first law gives ln(V2/V1) = ½·ln 2 + 0.02·T0, so V2/V1 = √2 forces T0 = 0. The key (T0 = 69.3 K) needs V2/V1 = 4√2."
+49,1.1×10^-9 eV,With ω = 10^5 rad/s the energy radiated per cycle is about 10^-39 eV. The key needs ω = 10^15 rad/s.
+339,1.05,"The relative permeability of the core is not given, so the field B′ of the magnetization current cannot be found (the unit field is garbled)."
+58 / 153 / 365 / 380,8.57 / 8.53 / 2.81 / 8.53,The same lamp-and-rheostat problem four times (153 and 380 are identical); 58's key differs.
