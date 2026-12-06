@@ -6,3 +6,5 @@ data/test/conceptual_physics.csv,76,78,A,"Asks for the incorrect analogy, but al
 data/test/astronomy.csv,30,32,C (Yinxu),"Probably wrong: the Taosi site (B, Linfen) is the one usually cited as the oldest confirmed observatory (about 4,100 years); no astronomical observatory has been identified at Yinxu."
 data/test/astronomy.csv,64,66,D,"Asks for the incorrect statement. D is incorrect, but so is B as printed, which puts the Sun about 250,000 light-years from the Galactic centre (it is about 26,000)."
 data/test/astronomy.csv,102,104,A (18),"m = M + 5 log10(d/10 pc) = −8 + 25 = 17 for 1000 kpc, which is not an option."
+data/test/electrical_engineering.csv,98,100,B (S = UI cosφ),"No option is correct: apparent power is S = UI (√3UI for three-phase line quantities). B is the formula for active power."
+data/test/electrical_engineering.csv,104,106,D (2210 MW),"No option is correct: a 110 kV line's natural (surge-impedance) power is about U²/Zc ≈ 110²/400 ≈ 30 MW; the options (885–9940 MW) are of the order of 500–1000 kV lines."
