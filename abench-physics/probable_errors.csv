@@ -14,3 +14,5 @@ mid,key,our_value,note
 127,76.36 cmHg,≈76.5–76.7 cmHg,Capillary depression 4σ·|cos θ|/(ρgd) = 0.92 cm·|cos θ|. Mercury's θ ≈ 140° gives 0.70 cm (76.50 cmHg); full non-wetting gives 76.72. The key implies |cos θ| ≈ 0.6.
 9,0.76,0.82 V,"N_D = 1/(eρμ) = 6.2×10^15 cm^-3, N_A = 2.1×10^18 cm^-3, so V_bi = kT·ln(N_A·N_D/n_i²) = 0.82 V (n_i = 1.5×10^10). We could not reproduce 0.76."
 170,2.09×10^-2 (%),1.04×10^-2 %,"At threshold the moving atom has v = 6.26×10^4 m/s; after the collision the excited atom moves with the CM speed v/2, so Δν/ν0 = v/(2c) = 1.04×10^-4. The key uses v/c."
+19,12.5 cm,11.2 cm,"The ball (midpoint, light rod) leaves the wall at cos φ = 2/3 and then falls freely, since a light rod on a frictionless floor can exert no force on it. Landing point: 0.745R + 0.379R = 1.125R = 11.2 cm."
+23,40,44 g,Δρ_air = 0.02×(0.0012 − 0.00075) = 9×10^-6 g/cm³; Δm = m·Δρ(1/2.7 − 1/8.5) = 2.27×10^-6 m ≥ 0.1 mg gives m ≥ 44 g (2 s.f. requested; no unit stated).
