@@ -1,0 +1,54 @@
+id,language,subject,key,issue
+28a8e826-7722-11ea-9116-54bef70b159e,Arabic,Islamic Studies,D,keyed option appears twice: الصوم
+28a8e984-7722-11ea-9116-54bef70b159e,Arabic,Science,D,duplicate options: الاستوائي الأول
+35dd6b65-7e71-11ea-9eb1-54bef70b159e,Bulgarian,Biology,C,keyed option appears twice: aabb x aabb
+558b7e08-8d4a-11ea-ae7d-54bef70b159e,Croatian,Biology,A,keyed option appears twice: x r x r × x r y
+65065dcd-8d4a-11ea-ae7d-54bef70b159e,Croatian,Biology,B,keyed option appears twice: eeffgg
+43aefac8-8d4a-11ea-ae7d-54bef70b159e,Italian,Chemistry,D,"duplicate options: 0,00 mol"
+44e0ab2e-8d4a-11ea-ae7d-54bef70b159e,Italian,History,D,keyed option appears twice: circa il 2 %
+676b73e6-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,D,keyed option appears twice: eeffgg
+6afb4408-8d4a-11ea-ae7d-54bef70b159e,Italian,History,B,duplicate options: le virtù del guerriero
+473e7c5d-8d4a-11ea-ae7d-54bef70b159e,Serbian,Chemistry,D,keyed option appears twice: no
+57eafe59-8d4a-11ea-ae7d-54bef70b159e,Serbian,Biology,D,keyed option appears twice: x r x r × x r y
+676b73bf-8d4a-11ea-ae7d-54bef70b159e,Serbian,Biology,A,keyed option appears twice: eeffgg
+722f893a-88c6-11ea-9825-59f16e832e86,French,Physics,C,duplicate options: exactement 2 ⋅ t de temps.
+787734f0-88c6-11ea-9825-59f16e832e86,German,Physics,B,keyed option appears twice: sie sinkt auf den teil der ursprünglichen kraft.
+7898e618-88c6-11ea-9825-59f16e832e86,German,Physics,@,key not among option labels ABC
+78abdfc0-88c6-11ea-b7b7-c16a18ebefaa,German,Physics,@,key not among option labels ABC
+79abd448-88c6-11ea-9825-59f16e832e86,Hungarian,Physics,C,keyed option appears twice: 2 r
+797da230-88c6-11ea-9580-e90b5d216c49,Hungarian,Physics,B,keyed option appears twice: részére csökken.
+79256e76-88c6-11ea-9948-f539ccb75afc,Serbian,Physics,@,key not among option labels ABC
+b5ac9ce6-8d07-11ea-ae7d-54bef70b159e,Albanian,Biology,C,keyed option appears twice: nga një molekulë të adn-së kromozomike.
+c9f72de5-8d07-11ea-ae7d-54bef70b159e,Albanian,Physics,C,keyed option appears twice: njëtrajtësisht të nxituar me nxitim
+c08209ab-8d07-11ea-ae7d-54bef70b159e,Macedonian,Chemistry,B,keyed option appears twice: cocl 2 .
+bf33bee3-8d07-11ea-ae7d-54bef70b159e,Macedonian,Biology,A,keyed option appears twice: aabb
+c3f34561-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,B,duplicate options: 0 о с
+c9f72dcd-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,C,keyed option appears twice: рамномерно забрзано со забрзување .
+c2c36b1e-8d07-11ea-ae7d-54bef70b159e,Turkish,Chemistry,B,keyed option appears twice: cocl 2 .
+c0820944-8d07-11ea-ae7d-54bef70b159e,Turkish,Biology,D,keyed option appears twice: aabb
+c3f345b0-8d07-11ea-ae7d-54bef70b159e,Turkish,Physics,A,duplicate options: 0 о с
+c9f72edb-8d07-11ea-ae7d-54bef70b159e,Turkish,Chemistry,B,keyed option appears twice: 17 proton ve 18 neutron
+cc665fdd-8d07-11ea-ae7d-54bef70b159e,Turkish,Physics,D,keyed option appears twice: sabit
+cc665fe2-8d07-11ea-ae7d-54bef70b159e,Turkish,Physics,D,keyed option appears twice: sabit
+5ffb45a3-7726-11ea-9116-54bef70b159e,Polish,Professional,D,duplicate options: taka sama jak wartość największego przewidzianego ciśnienia 
+21ec281c-8571-11ea-a5d8-54bef70b159e,Turkish,Philosophy,E,"keyed option appears twice: ,"
+e7e40808-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,A,duplicate options: mωa 2.
+e7e40814-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,A,duplicate options: 2π.
+e7e40812-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,A,duplicate options: 2π.
+e7e40a54-7731-11ea-9116-54bef70b159e,Vietnamese,Biology,A,keyed option appears twice: aabb × aabb.
+e7ed2a20-7731-11ea-9116-54bef70b159e,Vietnamese,Biology,A,"keyed option appears twice: xay, xaxa, xaxa, xay, xaxa, xay."
+e7da0c8f-7731-11ea-9116-54bef70b159e,Vietnamese,Biology,B,keyed option appears twice: bbbbdddd.
+e7da0c8e-7731-11ea-9116-54bef70b159e,Vietnamese,Biology,C,keyed option appears twice: aaaabbbb.
+e7ed28a8-7731-11ea-9116-54bef70b159e,Vietnamese,Biology,B,keyed option appears twice: ddee.
+e7e4083e-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,D,keyed option appears twice: b = 2π.10 −.
+e7ed29af-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,D,keyed option appears twice: ωl.
+e7da0cb0-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,C,keyed option appears twice: 7 điểm.
+e7e40818-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,C,keyed option appears twice: n/m.
+e7ed2a0f-7731-11ea-9116-54bef70b159e,Vietnamese,Biology,B,keyed option appears twice: aa × aa.
+e7da0bb5-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,C,keyed option appears twice: u1u2=n1n2.
+e7da0bb4-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,B,duplicate options: li2.
+e7ed29a4-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,C,keyed option appears twice: u0ωc.
+e7da0cd9-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,C,keyed option appears twice: 40 cm/s2.
+e7e40865-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,C,duplicate options: tăng điện áp mà không thay đổi tần số của dòng điện xoay chi
+e7e408a6-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,C,keyed option appears twice: v=λf.
+e7ed288d-7731-11ea-9116-54bef70b159e,Vietnamese,Physics,D,duplicate options: 12πlc√.

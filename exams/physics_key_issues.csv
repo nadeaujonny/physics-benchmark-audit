@@ -1,0 +1,11 @@
+id,language,key,correct,type,reason
+77ac7b84-88c6-11ea-9948-f539ccb75afc,French,B (la particule α),C (la particule γ),wrong key,Smallest acceleration in a uniform electric field: the uncharged γ. The German (78c847be) and Spanish (79206156) versions of the same question are keyed γ.
+78e6f056-88c6-11ea-b03c-fd2767892dea,Spanish,C (same KE as before),A (less than before),wrong key as translated,"Steel ball dropped from 10 m rebounds to 5 m. The Spanish options lost 'half' (German/French: less than half / more than half / exactly half), so as printed the KE after the collision is less than before (A); the key C says it is the same."
+7898e618-88c6-11ea-9825-59f16e832e86,German,@,B (h/2),invalid key,answerKey is '@'. KE halves at h/2 (French 7797105a and Spanish 78e7ee66 are keyed h/2).
+78abdfc0-88c6-11ea-b7b7-c16a18ebefaa,German,@,A (2·R),invalid key,answerKey is '@'. Displacement after T/2 on a circle is 2R (French 77a31c38 keyed 2R).
+79256e76-88c6-11ea-9948-f539ccb75afc,Serbian,@,3 m/s²,invalid key,"answerKey is '@' (German 786f4b3c, French, Croatian keyed 3 m/s²)."
+789264be-88c6-11ea-9580-e90b5d216c49,German,B,-,missing stem,Stem is just 'U' (a circuit figure and its question were lost); the French version 77972e32 has the same empty stem.
+78cbe036-88c6-11ea-b03c-fd2767892dea,German,A,-,missing data,'Das Isotop wandelt sich gemäß einem - Zerfall um': the isotope and the decay type were lost in extraction.
+787734f0-88c6-11ea-9825-59f16e832e86,German,B,-,identical options,Options A and B both read 'Sie sinkt auf den Teil der ursprünglichen Kraft' (the fractions 1/16 and 1/4 were lost).
+786f67a2-88c6-11ea-9580-e90b5d216c49,German (and fr/hr/es/sr),A,-,option refers to shuffled letters,"Option text 'Es ändert sich nicht in dem Verhältnis, wie bei A oder B gegeben war' (French: 'que les deux premières réponses') points to other options by position, but after shuffling it is itself option A."
+722f893a-88c6-11ea-9825-59f16e832e86,French,C,-,identical options,Options A and B both read 'Exactement 2·t de temps' (a root sign was lost).
