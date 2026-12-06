@@ -79,3 +79,6 @@ data/test/business_ethics.csv,116,118,C,"The stem itself contains '（B）' in t
 data/test/public_relations.csv,4,6,C (Ford),"Contradicts item 133, which asks the same question and is keyed C (AT&T)."
 data/test/marxist_theory.csv,51,53,C,Key C ('scientific progress is the purpose of practice') does not follow from Engels's line; none of the options says practice drives cognition.
 data/test/marxist_theory.csv,55,57,D,Option C repeats the question stem word for word.
+data/test/legal_and_moral_basis.csv,70,72,A,"The stem describes the law's evaluative function, but the four options are statutes (Arbitration Law, Criminal Procedure Law…); stem and options do not belong together."
+data/test/college_law.csv,44,46,D,"Dates are inconsistent: the bar opened in May 2022 and ran up the debt in Dec 2022, but the partner is said to have withdrawn in Feb 2022, before either."
+data/test/college_law.csv,0,2,B,Two options require cumulative punishment: B (forged-cigarette factory plus mob violence against inspectors) and C (rape committed to force a minor into prostitution: since Criminal Law Amendment IX (2015) art. 358 punishes this cumulatively; professional_law item 210 keys the parallel case that way).
