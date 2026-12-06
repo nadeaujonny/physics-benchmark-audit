@@ -93,3 +93,13 @@ All 498 Sejarah (senior-high and university-entrance history) questions read. Fo
 - 397: the reason says Apollo 13 landed on the Moon, and it is keyed true.
 
 See [sejarah_issues.csv](sejarah_issues.csv).
+
+
+## Sosiologi (2026-12-06)
+
+All 496 Sosiologi (senior-high and university-entrance sociology) questions read. Found 21 wrong keys and 12 items that cannot be scored as written (7%), plus 11 doubtful. Examples:
+- 9167: data collected over time keyed as cross-section data.
+- 9304: the method that manipulates variables keyed as historical research.
+- 9290: assimilation keyed as helped by "mutual suspicion".
+
+See [sosiologi_issues.csv](sosiologi_issues.csv).

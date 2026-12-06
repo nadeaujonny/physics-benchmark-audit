@@ -1,0 +1,45 @@
+id,level,kelas,key,type,reason
+9029,SMA,11,B,wrong,"Victims report the MLM fraud to the police, so the dispute goes to court: adjudication (A); arbitration (keyed B) is a third party the parties choose."
+9083,SMA,10,A,wrong,"""The science of institutions"" is Durkheim's definition of sociology (C); Selo Soemardjan's (keyed A) is ""social structure and social processes"" (id 9076)."
+9130,SMA,11,C,wrong,In Fisher's conflict stages the conflict becomes open at confrontation (D); pre-conflict (keyed C) is the hidden stage.
+9167,SMA,12,C,wrong,Data collected over time to show a trend are time-series data (D); cross-section data (keyed C) are taken at one point in time.
+9169,SMA,12,D,wrong,Going to the field and holding a dialogue with informants is interviewing (B); keyed D observation.
+9173,SMA,12,E,wrong,A new culture element made by combining or rearranging existing ones is invention/discovery (A/B); assimilation (keyed E) is a process between groups.
+9217,SMA,12,C,wrong,"A list of the factors to be observed, prepared before observing, is a checklist (A); keyed C ""sample list""."
+9227,SMA,12,B,wrong,Tabulation means scoring and coding items and entering them in tables (E); checking clarity of answers (keyed B) is editing.
+9230,SMA,10,E,wrong,"Wanting to know the real state of social life = empirical (B); ""comparative"" (keyed E) is not one of sociology's four standard traits."
+9253,SMA,10,A,wrong,"Koentjaraningrat's conditions for assimilation are (2) groups with different cultures, (3) mutual adjustment, (5) long, intense direct contact = D; keyed A includes (1) belief that one culture is superior, a barrier."
+9277,SMA,12,C,wrong,"The rector imposing online attendance is coercion (""Paksaan"", A); keyed C ""Pemiliham"" is not a word."
+9283,SMA,12,E,wrong,"Coming home late and being gossiped about violates folkways/custom, not law (keyed E ""Hukum"")."
+9290,Seleksi PTN,12,C,wrong,"Assimilation is helped by mutual respect between cultures (D); keyed C ""mutual suspicion"" is a barrier."
+9303,Seleksi PTN,12,B,wrong,"""By its nature"" (sifatnya) deviance is positive or negative; theft is negative (E). Primary/secondary (keyed B) is a different classification."
+9304,Seleksi PTN,12,C,wrong,The method in which the researcher manipulates variables is the experiment (B); keyed C historical.
+9311,Seleksi PTN,12,D,wrong,"Rehabilitation after the offence is repressive/curative control (B); keyed D ""pervasi"" (repeated instilling of norms) is not."
+9350,Seleksi PTN,12,D,wrong,"Deliberately putting mercury in cosmetics to cut costs is corporate crime (C); the victims are consumers, not the environment (keyed D)."
+9351,Seleksi PTN,12,C,wrong,Academic degrees place people by the education dimension (B); keyed C politics.
+9354,Seleksi PTN,12,E,wrong,"Both clauses are true (surveys use standardised questionnaires; the reason is the one keyed true in id 9355) and unrelated = B; keyed E ""both false""."
+9355,Seleksi PTN,12,B,wrong,"Colour discrimination occurs in heterogeneous, not homogeneous, societies, so the statement is false and the reason true = D; keyed B."
+9459,Seleksi PTN,12,A,wrong,Berger's externalisation is people producing their culture/social world (4 only = D); items 1–3 describe outside influence; keyed A.
+9214,SMA,12,D,no correct option,"Data obtained directly from the object of study are primary data; none of the options (oral, written, personal, subjective, objective) says that; keyed D ""subjective""."
+9288,Seleksi PTN,12,A,no correct option,"Empirical = based on observation, not speculation; A (keyed) ""does not predict future events"" is not that, B is non-ethical, C cumulative, D theoretical, E garbled."
+9293,Seleksi PTN,12,C,no correct option,"Standard functions of social values are guide, motivator and control (1, 2, 4), which is not an option; sanctions (3) belong to norms; keyed C (2, 4) drops ""guide""."
+9021,SMA,11,A,two correct options,"Malayan Mongoloid, Veddoid, Melanesian (A, keyed) and Malayan Mongoloid, Asiatic Mongoloid, Melanesian (C) are both races found in Indonesia per the textbook list."
+9114,SMA,10,E,two correct options,"Options C and E are both ""Stewart""; E keyed."
+9216,SMA,12,E,two correct options,"Options C and E are both ""Metode penelitian""; E keyed."
+9286,SMA,12,C,two correct options,"Options B and C are both ""Tatanan sosial""; C keyed."
+9352,Seleksi PTN,12,B,two correct options,A promotion is both vertical (D) and intragenerational (B) mobility; B keyed.
+9365,Seleksi PTN,12,D,two correct options,"""Intergenerasi"" (C) and ""antargenerasi"" (D, keyed) are the same concept (intergenerational mobility)."
+9284,SMA,12,A,flawed,"Machine-translated options (""Memesan"" = to order a meal, from English ""order""); keyed A."
+9285,SMA,12,D,flawed,"Garbled stem and options (""Untuk menciptakan tatanan sosial adalah…"", ""Keteguhan""); keyed D."
+9071;9081,SMA,10,B/C,inconsistent duplicate,"Same ""sociology as policy consultant"" question: 9071 keys the Ciliwung reclamation impact (B); 9081 lists the reclamation (B) but keys C ""collecting poverty data""."
+9034,SMA,12,D,doubtful,The Horton–Hunt socialisation example keyed D (medical team on a humanitarian mission); new students learning school norms (A) fits the definition.
+9132,SMA,11,A,doubtful,Social problems are usually traced to a gap between social values and reality (B); keyed A customary law.
+9137,SMA,11,D,doubtful,"""Solid unity with intensive cooperation"" describes cohesion/harmony, not compromise (keyed D); compare 9142, keyed cohesion."
+9182,SMA,12,C,doubtful,Koentjaraningrat: a discovery becomes an invention once society recognises and applies it (B); keyed C innovation.
+9207,SMA,12,C,doubtful,"In ""education level of parents"", the variable is education level (A); keyed C ""parents"" is the population."
+9228,SMA,12,D,doubtful,Collecting data in libraries and museums is documentation/library study (C); keyed D observation.
+9325,Seleksi PTN,12,D,doubtful,Punk dress and values are not ethnicity (keyed D); stereotype (C) is the nearest option.
+9363,Seleksi PTN,12,E,doubtful,Holding domestic and public roles at once is role conflict (D); role strain (keyed E) is tension within one role.
+9369,Seleksi PTN,12,B,doubtful,"""Education level is a variable because a variable has two or more values"" is a direct explanation (A); keyed B (unrelated)."
+9412,Seleksi PTN,12,C,doubtful,"The son's rise over his mother is intergenerational upward mobility; ""intragenerational"" (4) in keyed C is wrong, and no option is 2 alone."
+9446,Seleksi PTN,12,A,doubtful,Being unable to resist one's friends' influence is peer-group pressure (D); keyed A in-group.
