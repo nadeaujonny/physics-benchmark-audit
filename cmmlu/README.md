@@ -1,8 +1,8 @@
 # CMMLU: science and mathematics subsets
 
-Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 questions), `data/test/conceptual_physics.csv` (147), `data/test/astronomy.csv` (165), `data/test/electrical_engineering.csv` (172) `data/test/high_school_chemistry.csv` (132) `data/test/elementary_mathematics.csv` (230) `data/test/high_school_mathematics.csv` (164) `data/test/college_medical_statistics.csv` (106) and `data/test/college_actuarial_science.csv` (106); four-option, Chinese. Checked 2026-12-05.
+Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 questions), `data/test/conceptual_physics.csv` (147), `data/test/astronomy.csv` (165), `data/test/electrical_engineering.csv` (172) `data/test/high_school_chemistry.csv` (132) `data/test/elementary_mathematics.csv` (230) `data/test/high_school_mathematics.csv` (164) `data/test/college_medical_statistics.csv` (106) `data/test/college_actuarial_science.csv` (106) and `data/test/genetics.csv` (176); four-option, Chinese. Checked 2026-12-05.
 
-Method: all 1,332 questions answered by hand (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
+Method: all 1,508 questions answered by hand (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
 
 Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **high_school_physics: 3 wrong keys** — 17 (a student's weight keyed as 100 N, not 500 N), 98 (a moment keyed as a time interval), 109 (a bounce's impulse keyed as m(v1 − v2), not m(v1 + v2)); 1 truncated item with no correct option (56).
@@ -14,7 +14,8 @@ Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **high_school_mathematics: 3 new wrong keys** — 7 (stratified sample keyed as 120, not 40), 76 (sufficient vs necessary swapped), 110; id 128 (proper subsets) is also wrong but was already reported in #94/#95. 10 items with typos that leave no or two correct options (0, 17, 38, 43, 92, 96, 100, 119, 157) or a doubtful key (153).
 - **college_medical_statistics: 7 wrong keys** — 23 (keys a non-significant regression as useful; item 90 says the opposite), 30 and 97 (χ² keyed for four-fold tables with n < 40), 37 (the two regression lines keyed as parallel), 39 (t′ keyed for extremely skewed data; item 56 keys the rank-sum test), 68 (a residual keyed as a calculation error), 103 (r ≈ 0 keyed as a curved relation); 1 doubtful (28).
 - **college_actuarial_science: 1 wrong key** — 99 (keys P(N = 0) = 0.8 for P(N ≥ 1)); 1 item with no correct option (102).
+- **genetics: 7 wrong keys** — 10, 54 (ms/ms × Ms/ms keyed 3:1), 110 and 115 (keys a true statement as the false one), 120 (keys 50AA:50aa as Hardy–Weinberg), 143 (natural selection as the cause of variation), 170 (chromatid formation as meiosis-only); 2 doubtful (1, 72). Duplicate options in item 36 are already in #94.
 
 Also answered by hand, with no wrong keys found: `college_mathematics.csv` (105) and `high_school_biology.csv` (169), which gives a sense of how unevenly the errors are spread.
 
-In the nine files with findings, 39 of 1,332 keys are newly found wrong (2.9%); 71 of 1,332 items (5.3%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
+In the ten files with findings, 46 of 1,508 keys are newly found wrong (3.1%); 80 of 1,508 items (5.3%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).

@@ -31,3 +31,5 @@ data/test/high_school_mathematics.csv,153,155,C,"Probably wrong, as elementary_m
 data/test/high_school_mathematics.csv,157,159,B (√10),"No such triangle: ½·1·√2·sin B = 1 needs sin B = √2. Item 47 of the same file has AB = 2, which gives √10."
 data/test/college_medical_statistics.csv,28,30,B,"Garbled stem. B says sampling error is measured by the standard deviation (it is the standard error); D (sampling error also exists between sample statistics from the same population) is the true statement."
 data/test/college_actuarial_science.csv,102,104,D (0.9876),"The extra force falls linearly from 0.03 to 0 over the year, so its integral is 0.015 and p = 0.995·e^−0.015 = 0.9802, not an option. The key 0.9876 = 0.995·e^−0.0075 fits an integral half as large."
+data/test/genetics.csv,1,3,D (mitochondria),"Two correct options: in higher plants plastids (B) carry cytoplasmic genes as well as mitochondria (D)."
+data/test/genetics.csv,72,74,B (8),"Probably wrong: Drosophila gametes (生殖细胞) carry 4 chromosomes; 8 is the somatic number."
