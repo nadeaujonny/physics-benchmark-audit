@@ -6,7 +6,7 @@ mid,key,corrected,reason
 185,1.3 mm,1.4 mm,"Photon 2.48 eV − W 2 eV = 0.48 eV. Maximum lateral drift 2l·sqrt(K/eV) = 2·30 mm·sqrt(0.48/4000) = 0.657 mm on each side, plus the 0.1 mm spot: D = 0.1 + 1.314 = 1.41 mm. The key leaves out the spot diameter."
 189,0.10 atm,0.083 atm,"After heating, total pressure (same volumes and T) is 1.00·380/300 = 1.267 atm; flow stops when p1 − p2 = 1.10, so p2 = (1.267 − 1.10)/2 = 0.083 atm (Irodov 2.17: 0.08 atm)."
 199,31 (J),1.6×10^-14 J,"λ' = 1.2λ gives E' = E/1.2, so the recoil electron gets E(1 − 1/1.2) = 0.10 MeV = 1.6×10^-14 J."
-289,7.2×10^5 kg,7.1×10^6 kg,"W = qU = 30 C × 10×10^10 V = 3×10^12 J; m = W/(cΔT) = 3×10^12/(4.2×10^3 · 100) = 7.1×10^6 kg. The key fits 1×10^10 V."
+289,7.2×10^5 kg,7.2×10^6 kg,"W = qU = 30 C × 10×10^10 V = 3×10^12 J; m = W/(cΔT) = 3×10^12/(4186 · 100) = 7.2×10^6 kg, exactly ten times the key, which fits 1×10^10 V."
 309,0.5 (atm),≈2 atm,"The question asks for 5.0 km BELOW the surface: isothermal p = p0·exp(+Mgh/RT) = exp(0.59–0.63) ≈ 1.8–1.9 atm, i.e. 2 to 1 s.f. The key 0.5 is the value 5 km above."
 337,0.04,0.2,"P(exactly two ones in six dice) = C(6,2)(1/6)²(5/6)^4 = 0.201."
 372,2.82×10^-2 T,2.62×10^-2 T,"B = mv/(qr) = 6.7×10^-27 · 5×10^4 / (3.20×10^-19 · 0.04) = 0.0262 T."
