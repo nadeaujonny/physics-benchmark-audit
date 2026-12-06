@@ -45,4 +45,8 @@ Also: 2 more items wrong as printed (a lost √2; a charge with no correct optio
 
 `vietnamese_chemistry_issues.csv`: **11 wrong keys** (3.6%), several of them on one-line recall items, e.g. sodium dichromate keyed Na2SO4, H2NCH2COOH keyed alanine, a Gly3Ala tetrapeptide keyed 4 peptide bonds, "which salt gives a gas with HCl" keyed K2SO4 instead of Na2CO3. Two more items have no correct option as printed, one has two correct options.
 
+## 6. Identical questions keyed differently (all languages)
+
+Grouping test (plus train/dev) questions by identical stem and option set finds 13 groups whose copies are keyed to different answers. Two are only letter-case artefacts; of the rest, **9 test keys are clearly wrong** (Bulgarian: NaCl solution carriers, a 0.44 eV photoelectron energy keyed 4.18 eV, iodine's lattice, pulsars keyed white dwarfs, Ca(OH)2's use; Italian: 0 °C keyed the ecological optimum; Arabic: Hudaybiyyah keyed Hajj, two camel items) plus one dev key; 3 conflicts need the missing map or a ruling to settle (`duplicate_key_conflicts.csv`).
+
 Reported as https://github.com/mhardalov/exams-qa/issues/4.

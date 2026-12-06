@@ -1,0 +1,13 @@
+id,language,subject,key,correct,type,reason
+4adb3a2b-7729-11ea-9116-54bef70b159e,Bulgarian,Physics,D (electrons and ions),A (positive and negative ions),wrong key,charge carriers in aqueous NaCl are ions; the identical 4adb39e0 is keyed correctly
+4adb3a3d-7729-11ea-9116-54bef70b159e,Bulgarian,Physics,A (4.18 eV),B (0.44 eV),wrong key,Kmax = 4.18 − 3.74 = 0.44 eV; the identical 4adb39ef is keyed 0.44 eV
+499d71e1-7729-11ea-9116-54bef70b159e,Bulgarian,Chemistry,D (atomic),B (molecular),wrong key,iodine forms a molecular lattice; the identical 499d7215 is keyed molecular
+4adb3a98-7729-11ea-9116-54bef70b159e,Bulgarian,Physics,C (white dwarfs),D (neutron stars),wrong key,pulsars are neutron stars; the identical 4adb39f8 is keyed neutron stars
+47a68420-7729-11ea-9116-54bef70b159e,Bulgarian,Chemistry,A (used to make limestone),C (used in construction),wrong key,"the identical dev item 47a6843a is keyed ""contained in caustic soda"" (NaOH), also wrong; slaked lime is used in construction"
+4c16f920-8d4a-11ea-ae7d-54bef70b159e,Italian,Biology,B (ecological optimum),D (ecological minimum),wrong key,0 °C is the lower limit of the 0–15 °C range; the identical 488023f0 is keyed minimum
+28a8e890-7722-11ea-9116-54bef70b159e,Arabic,Islamic Studies,D (Hajj),C (Umrah),wrong key,year 6 AH (Hudaybiyyah): the Prophet came to perform Umrah; the identical 28a8e896 is keyed Umrah
+28a8e9de-7722-11ea-9116-54bef70b159e,Arabic,Biology,B (fur),C (long eyelashes),wrong key,"protection from desert sand: long eyelashes; the identical 28a8e9e8 is keyed differently (hump), also wrong"
+28a8e9e8-7722-11ea-9116-54bef70b159e,Arabic,Biology,A (hump),B (long eyelashes),wrong key,see 28a8e9de
+44e0ab89-8d4a-11ea-ae7d-54bef70b159e,Croatian,Biology,D (tundra),?,conflicting keys,map question; the identical 48802410 is keyed taiga (map not in the data)
+473e7c1d-8d4a-11ea-ae7d-54bef70b159e,Serbian,Biology,tundra,?,conflicting keys,same map question as Croatian; the identical 4ac9e1ec is keyed taiga
+28a8e88f-7722-11ea-9116-54bef70b159e,Arabic,Islamic Studies,A (permissible),?,conflicting keys,ruling on shortening prayer; the identical 28a8e894 is keyed sunnah mu'akkadah
