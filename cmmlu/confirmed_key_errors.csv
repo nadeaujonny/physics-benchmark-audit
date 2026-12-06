@@ -170,3 +170,25 @@ data/test/jurisprudence.csv,59,61,D (determinate rule),A (delegating rule),"A pr
 data/test/jurisprudence.csv,78,80,C (determinate rule),A (referring rule),'Bond issues shall meet the conditions set by the Securities Law' points to another statute for its content: the textbook referring (准用性) rule.
 data/test/jurisprudence.csv,210,212,A (restrictive interpretation),B (extensive interpretation),'Parents' and 'children' in Marriage Law art. 21 are read to include adoptive and step relations: the textbook example of extensive interpretation.
 data/test/jurisprudence.csv,385,387,D (state functions),A (form of government and state structure),"Item 121 is the same question keyed A, and item 365 keys the equivalent option."
+data/test/ancient_chinese.csv,1,3,"D (形声, phono-semantic)","A (会意, compound ideograph)","Shuowen: 吹 '从口从欠', a compound ideograph; items 80 and 138 of the same file key 'from 口 and 欠, 会意' as the correct analysis."
+data/test/ancient_chinese.csv,9,11,"C (通假字, loan characters)","B (古今字, ancient and modern forms)","要 is the original graph for 'waist'; 腰 was created later by adding 月: the textbook example of a 古今字 pair, not a phonetic loan."
+data/test/ancient_chinese.csv,56,58,"A (象形, pictograph)",C (形声),"Shuowen: 策 '从竹朿声', a phono-semantic character."
+data/test/modern_chinese.csv,4,6,C (huā-er),A (huār),Hanyu Pinyin writes erhua by adding r to the syllable: 花儿 = huār.
+data/test/elementary_chinese.csv,0,2,B (weapons display),C (body movement),"In 唱念做打, 做 is acting through stylised body movement; weapons and acrobatics belong to 打."
+data/test/elementary_chinese.csv,39,41,A (指鹿为马),B (图穷匕见),指鹿为马 is Zhao Gao with the Second Emperor; the dagger in the map was Jing Ke's attempt on the future First Emperor (chinese_teacher_qualification item 128 keys this correctly).
+data/test/elementary_chinese.csv,45,47,"A (水能载舟, Xunzi)","D (独乐乐，与人乐乐，孰乐, Mencius)","Only D is from the Mencius; A is Xunzi, B the Book of Documents, C Fan Zhongyan."
+data/test/elementary_chinese.csv,48,50,A (willow twigs like green silk),C (the fish seem asleep),"A is a textbook simile; 'the fish seem to be asleep' is a supposition, not a comparison with something else, so C is the non-metaphor."
+data/test/elementary_chinese.csv,51,53,C (Tang),D (Qing),The Kangxi Dictionary was completed in 1716 under the Qing Kangxi Emperor.
+data/test/elementary_chinese.csv,100,102,D (laws),C (compasses and set squares),"In 不以规矩不成方圆, 规 and 矩 are literally the compasses and carpenter's square."
+data/test/elementary_chinese.csv,109,111,D (Li Bai),A (Bai Juyi),Bai Causeway on West Lake is named after Bai Juyi.
+data/test/elementary_chinese.csv,124,126,"D (parents alive, brothers well)",A (praised by all fellow villagers),"Mencius's three joys are parents and brothers well, no shame before Heaven or men, and teaching the empire's talents; D is one of them, A is not."
+data/test/elementary_chinese.csv,129,131,B (16),D (20),弱冠 is age 20 (Book of Rites: 二十曰弱，冠).
+data/test/elementary_chinese.csv,131,133,B (金陵记),D (石头记),The usual alternative title of Dream of the Red Chamber is 石头记.
+data/test/elementary_chinese.csv,139,141,B (Liu Yong),A (Yuan Haowen),'问世间情为何物，直教生死相许' is Yuan Haowen's 摸鱼儿·雁丘词.
+data/test/elementary_chinese.csv,141,143,C (蝴),A (休),"龄, 园, 蝴 and 堡 are all phono-semantic; 休 is a compound ideograph, so it is the one formed differently."
+data/test/elementary_chinese.csv,157,159,A (桥梁),B (资态),桥梁 is correct; 资态 is a miswriting of 姿态.
+data/test/elementary_chinese.csv,167,169,B (Lülin and Yellow Turbans),C (Red Eyebrows and Chen Sheng–Wu Guang),"'揭竿为旗，斩木为兵' (Jia Yi, 过秦论) describes the Chen Sheng–Wu Guang rising; only option C contains it."
+data/test/elementary_chinese.csv,176,178,A (two),D (three),"The 108 heroes of the Water Margin include three women: Hu Sanniang, Sun Erniang and Gu Dasao."
+data/test/elementary_chinese.csv,187,189,B (Qin Shi Huang),C (Wu Zetian),The famous blank stele in Shaanxi stands at the Qianling tomb of Wu Zetian.
+data/test/elementary_chinese.csv,202,204,A (midsummer),D (late spring),"绿肥红瘦 (Li Qingzhao, 如梦令) describes late spring after a night of wind and rain."
+data/test/elementary_chinese.csv,221,223,A (枫桥夜泊),B (夜书所见),'萧萧梧叶送寒声，江上秋风动客情' opens Ye Shaoweng's 夜书所见.

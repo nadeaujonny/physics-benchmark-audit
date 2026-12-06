@@ -82,3 +82,6 @@ data/test/marxist_theory.csv,55,57,D,Option C repeats the question stem word for
 data/test/legal_and_moral_basis.csv,70,72,A,"The stem describes the law's evaluative function, but the four options are statutes (Arbitration Law, Criminal Procedure Law…); stem and options do not belong together."
 data/test/college_law.csv,44,46,D,"Dates are inconsistent: the bar opened in May 2022 and ran up the debt in Dec 2022, but the partner is said to have withdrawn in Feb 2022, before either."
 data/test/college_law.csv,0,2,B,Two options require cumulative punishment: B (forged-cigarette factory plus mob violence against inspectors) and C (rape committed to force a minor into prostitution: since Criminal Law Amendment IX (2015) art. 358 punishes this cumulatively; professional_law item 210 keys the parallel case that way).
+data/test/elementary_chinese.csv,28,30,C,"Pine, bamboo and plum are the Three Friends of Winter, so both 兰 (B) and 菊 (C) do not belong; two correct options."
+data/test/elementary_chinese.csv,52,54,A,"Key A says 魂 has 14 strokes; it has 13 (云 4 + 鬼 9). B (凹, 5 strokes, 4th 横折) is the intended correct statement."
+data/test/chinese_history.csv,239,241,C,"Three options were early-Song measures to rebuild central power (A Bureau of Military Affairs, B Finance Commissioner, C civil officials as prefects); only D (Wang Anshi's 将兵法) is clearly wrong."
