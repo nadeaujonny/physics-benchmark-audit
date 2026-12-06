@@ -1,0 +1,53 @@
+id,level,kelas,key,type,reason
+2690,SMA,10,D,wrong,"the true distinction is B (dicot flower parts in multiples of 2, 4 or 5); D is false: the coleoptile sheaths the shoot, not the root tip (that is the coleorhiza); keyed D"
+2693,SMA,10,A,wrong,"in ferns meiosis happens when spores form in the sporangium (E); keyed A (egg and sperm formation, which is by mitosis in the gametophyte)"
+2709,SMA,10,B,wrong,the echinoderms without an anus are the brittle stars (D); sea cucumbers have one; keyed B
+2801,SMA,11,A,wrong,the animal without organ systems is the sponge (B); keyed A earthworm
+2824,SMA,11,A,wrong,the urge to breathe after holding one's breath is driven by CO2 building up in the blood (B); keyed A lack of oxygen in the brain
+2827,SMA,11,B,wrong,release of one egg from the ovary each month is ovulation (E); keyed B menstruation
+2829,SMA,11,E,wrong,the liver's own waste product among the options is bilirubin (D); it converts ammonia to urea rather than excreting it; keyed E ammonia
+2850,SMA,11,B,wrong,"before the placenta forms, progesterone and estrogen come from the corpus luteum (A); keyed B endometrium"
+2878,SMA,12,B,wrong,"carrier mother x normal father: each son has a 50% chance of haemophilia (C); keyed B 25%, which is the chance that a child is an affected son"
+2892,SMA,12,D,wrong,"homologous pairs are 1 (human leg / horse hind leg) and 2 (bat wing / bird wing, both forelimbs), option A; keyed D includes 4 (butterfly wing / human arm), which are not homologous"
+2924,SMA,11,D,no_correct,"dermis parts are hair root (2), oil gland (3), sweat gland (5) and blood vessels (6); no option is {2,3,5,6}; keyed D includes the subcutaneous fat layer (8), which is the hypodermis"
+2983,SMA,11,C,wrong,"in contraction ATP splits into ADP + phosphate + energy (D); keyed C ""ADP + oxygen + energy"""
+2986,SMA,11,D,wrong,"irregular, anucleate fragments made in red marrow are platelets (C); red cells have a regular biconcave shape; keyed D red blood cells"
+2993,SMA,11,A,wrong,"the pulmonary (small) circulation is heart - pulmonary artery - lungs - pulmonary vein - heart (E); keyed A, the systemic circuit through the aorta"
+3007,SMA,10,D,wrong,"the archaebacteria among the options are the methanogens (A); keyed D Escherichia coli, a eubacterium"
+3019,SMA,10,E,wrong,a single cell that swims fast with whip-like flagella is a flagellate (B); keyed E ciliate
+3024,SMA,10,A,wrong,"the gel-sol change in Amoeba cytoplasm is what forms pseudopodia (E); keyed A ""to obtain oxygen"""
+3089,SMA,12,E,wrong,"salivary ptyalin breaks starch into maltose (A); keyed E (peptone to amino acids, which is erepsin)"
+3093,SMA,12,A,wrong,"a reflex arc runs receptor - sensory neuron - connector neuron - motor neuron - effector (D); keyed A, which routes through the brain (a conscious movement)"
+3105,SMA,12,C,wrong,"internal radiation hazard is prevented by keeping the source out of the body (E); keyed C (distance), which only limits external exposure"
+3115,Seleksi PTN,20,B,wrong,"muscle contraction takes its energy from splitting ATP (C); keyed B glycogen, a store that must first be turned into ATP"
+3117,Seleksi PTN,20,B,wrong,"agonist (synergist) muscles work together, e.g. pronator teres and pronator quadratus (A); keyed B biceps and triceps, which are antagonists"
+3128,Seleksi PTN,20,A,wrong,both parts are true but the reason (cardiac muscle is branched) does not explain the role of myofibrils (B); keyed A (causal)
+3130,Seleksi PTN,20,A,wrong,"contraction energy does not come only from anaerobic metabolism, so the statement is false; the reason is true (D); keyed A"
+3143,Seleksi PTN,20,D,no_correct,"every option happens in interphase (DNA replication, organelle formation, chromatid duplication, metabolism, protein synthesis); keyed D cell metabolism, the most clearly interphase activity of all"
+3150,Seleksi PTN,20,A,wrong,"gametes do vary, but crossing over happens in prophase I, not metaphase, so the reason is false (C); keyed A"
+3171,Seleksi PTN,20,A,wrong,"the statement is true but the reason is false: red cells carry respiratory gases, not food (plasma carries nutrients) (C); keyed A"
+3184,Seleksi PTN,20,D,wrong,abnormal widening of veins causes both varicose veins (4) and haemorrhoids (2) (C); keyed D (4 only)
+3214,Seleksi PTN,20,C,wrong,"the supporter of spontaneous generation who used broth was John Needham (D); keyed C Louis Pasteur, who refuted it (3215 keys Pasteur as the refuter)"
+3246,Seleksi PTN,20,A,wrong,the first event of photosynthesis is activation of chlorophyll by light (B); photolysis of water follows it; keyed A
+3255,Seleksi PTN,20,A,wrong,"photosynthesis cannot run at night (the light reactions need light), so the statement is false; the reason is true (D); keyed A"
+3268,Seleksi PTN,20,C,wrong,"the internal factors of the dark reaction are NADPH, ATP and RuDP (1, 2, 3) (A); keyed C includes CO2, which comes from outside, and leaves out NADPH"
+3289,Seleksi PTN,12,C,wrong,complete aerobic respiration of two moles of glucose gives about 72 ATP (A); keyed C 34
+3290,Seleksi PTN,12,D,wrong,"textbooks name Dryopithecus as the common ancestor of apes and humans (C); keyed D Australopithecus, an early hominin"
+3291,Seleksi PTN,12,C,wrong,tamarind (Tamarindus indica) belongs to Caesalpiniaceae (D); keyed C Mimosaceae
+3293,Seleksi PTN,12,A,wrong,Bt toxin genes are useful because the toxin is specific to certain pests (C); keyed A
+3294,Seleksi PTN,12,B,wrong,beriberi is caused by thiamine (vitamin B1) deficiency (A); keyed B riboflavin
+3298,Seleksi PTN,12,D,wrong,palisade and spongy tissue are chlorenchyma and chlorenchyma photosynthesises: both parts true (A); keyed D (statement false)
+3301,Seleksi PTN,12,D,wrong,"""not all 64 codons code for amino acids"" is true (three are stop codons), and so is the reason; keyed D (statement false)"
+3304,Seleksi PTN,12,A,wrong,"haploid stages of moss are the protonema (1) and spores (3) (B); keyed A includes the spore capsule (2), which is part of the diploid sporophyte"
+3305,Seleksi PTN,12,D,wrong,"rumen bacteria make vitamins and amino acids, produce methane and digest cellulose: all four (E); keyed D (4 only)"
+3312,Seleksi PTN,12,B,no_correct,"NADH comes from the Krebs cycle (1), oxidative decarboxylation (3) and glycolysis (4); no option is {1,3,4}; keyed B leaves out glycolysis"
+3332,Seleksi PTN,12,C,wrong,a compact asexual mass of fungal hyphae resembling a fruiting body is a sclerotium (E); keyed C mycelium
+3357,Seleksi PTN,12,E,wrong,"hormones are proteins, steroids or peptides (1, 2, 3) (A); keyed E includes nucleic acids"
+3365,Seleksi PTN,12,C,wrong,parapodia on every segment are a Polychaeta feature; what sets Oligochaeta apart among the options is the reduced head (B); keyed C
+3438,Seleksi PTN,12,D,wrong,"""not a feature of collenchyma"": it has no secondary wall (A); keyed D (cellulose thickening of the walls), which is its defining feature"
+3448,Seleksi PTN,12,B,wrong,"frogs, earthworms and fish all have closed circulation (1, 2, 3) (A); keyed B leaves out the earthworm"
+3473,Seleksi PTN,12,E,wrong,"eubacteria have no membrane-bound organelles, so (4) is false; (1)(2)(3) are true (A); keyed E (all)"
+3477,Seleksi PTN,12,D,wrong,"the nitrogen-fixing symbiont of legumes is Rhizobium (E); keyed D Nitrosomonas, a free-living nitrifier"
+3479,Seleksi PTN,12,B,wrong,"a virus is not a living cell, so the statement is false; the reason (protein and nucleic acid) is true (D); keyed B"
+3483,Seleksi PTN,12,B,wrong,same question as 3305: rumen bacteria do all four (E); keyed B here and D in 3305
+3490,Seleksi PTN,12,D,wrong,"convergent evolution makes distantly related species look closely related (A); keyed D (same anatomy, different function), which describes divergence from homologous organs"

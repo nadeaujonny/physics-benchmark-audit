@@ -37,6 +37,16 @@ The primary- and junior-high science questions (`ipa_issues.csv`): **45 wrong ke
 
 A dataset-wide check for keys that are not among the listed options found only two: 4223 (IPA) and 14150 (Bahasa Indonesia, key D with options A–C).
 
+## Biologi (all 845 read)
+
+`biologi_issues.csv`: **49 wrong keys and 3 questions with no correct option** (6%); 32 of the 52 are in the university-entrance (Seleksi PTN) set. Examples:
+
+- 3294: beriberi keyed as riboflavin deficiency (it is thiamine).
+- 3089: salivary ptyalin keyed as breaking peptone into amino acids.
+- 3214: Louis Pasteur keyed as the supporter of spontaneous generation who used broth (it was Needham; 3215 keys Pasteur as the refuter).
+- 3477: Nitrosomonas keyed as the nitrogen-fixing symbiont of legumes.
+- 3305 and 3483 are the same question with different keys (D and B); neither is right.
+
 ## Identical questions keyed differently
 
 17 groups of questions with the same text and options carry different keys; most are in the regional-language subjects. Clear cases are in `duplicate_conflicts.csv`.
