@@ -14,4 +14,4 @@ Problems where the models agree with the key were not re-solved.
 - **15 other issues** (`other_issues.csv`): garbled statements where carets or symbols were lost in conversion (2, 28, 34, 56, 72, 88, 89, 122), a key whose x₀ leaves the line missing the hyperbola entirely (59), a missing graph (197), multiple-choice items with no correct option as printed (208, 245), an ambiguous region (284) and two minor typos.
 - In the garbled items the key is right for the intended problem, but a model that solves the problem as written cannot match it: for example Problem_34 as written has answer 0, not 1991, and Problem_28 as written has no solutions.
 
-Not yet reported upstream as of this commit.
+Reported as [odyssey-math #6](https://github.com/protagolabs/odyssey-math/issues/6) on 2026-12-05.
