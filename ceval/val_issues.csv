@@ -9,3 +9,5 @@ college_programming,14,C,wrong as printed,"the array is {'1','2','3','0','0','4'
 college_programming,35,D,wrong key,"building a max-heap from (12,14,3,16,8,7,10,17,5,11,9,6,13,15,4) with the standard bottom-up method gives (17,16,15,14,11,13,10,12,5,8,9,6,7,3,4), option C; keyed D"
 electrical_engineer,5,A,wrong key,"with the same pre-fault conditions and fault duration, a three-phase short circuit (C) is the most severe for transient stability; keyed A (single-phase-to-ground)"
 physician,28,D,wrong key,"the lung cancer type that metastasises early to hilar and mediastinal lymph nodes is small-cell carcinoma (C); keyed D (adenocarcinoma)"
+college_economics,54,C,wrong key,"same question as college_economics 5 (moving along a budget line: both prices and income stay fixed, D), which is keyed D; 54 is keyed C (both prices change)"
+college_economics,36,B,no correct option,"when a major trading partner inflates under fixed exchange rates, the home currency comes under pressure to appreciate (trade surplus, rising money supply); option B says the government devalues; probably 升值 (revalue) was intended"
