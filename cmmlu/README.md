@@ -68,6 +68,8 @@ Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **chinese_history and world_history** were skimmed: most items are interpretation questions from official exams; 1 chinese_history item has three correct options (239).
 - **security_study: 2 wrong keys** — 25 (US armed forces keyed as including 'in-army work', not the National Guard), 80 (misquotes the Counter-Terrorism Law's 'shall truthfully provide').
 
+**Dev split (the five few-shot examples per subject, 335 items, all read):** 1 wrong key (public_relations 2: 'cross-cultural publics' keyed as celebrities, not international publics) and 6 flawed exemplars (anatomy 1 and 3 and virology 0 have several correct options; astronomy 1 is tied to an unstated year; actuarial 3 and elementary_mathematics 0 are garbled); see `dev_issues.csv`. Because these are the in-context examples in CMMLU's standard 5-shot prompts, each one is shown alongside every test question of its subject.
+
 Also answered by hand, with no wrong keys or flawed items found: `college_mathematics.csv` (105), `high_school_biology.csv` (169), `college_engineering_hydrology.csv` (106) and `chinese_driving_rule.csv` (131), which gives a sense of how unevenly the errors are spread.
 
 Across the 65 files, **193 of 11,098 keys are newly found wrong (1.7%)**, and 279 items (2.5%) cannot be scored as keyed once the 86 flawed or doubtful items are added. Not fully judged: chinese_history and world_history (skimmed). Every other CMMLU test file has now been read. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
