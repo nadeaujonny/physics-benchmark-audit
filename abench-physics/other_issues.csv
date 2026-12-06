@@ -8,3 +8,7 @@ mid,key,issue
 58 / 380,8.57 / 8.53,"The same problem appears twice with different keys. The divider calculation gives 8.53 Ω; problem 58 also says the rheostat is in series, which would make the 0.6 efficiency requirement automatic."
 188 / 379,19.5,"The same problem appears twice (same key). Both say 'square well' but give sides a and b."
 167,3.84×10^5 V,"Exponent garbled: with a = 0.50×10^20 (Ω·m³)^-1 the potential difference is V = E(R)·(π/2)·sqrt(γ0/a) ≈ 4×10^-10 V. The key 3.84×10^5 V corresponds to a = 0.50×10^-10."
+161,45 s,"Tracer concentration printed as 2×10^3 kg/m³; the key needs 2×10^-3 kg/m³ (2 mg/L, as in problem 36). With g = 10 the key 45 s follows."
+329,0.39 A,"Needs the B–H curve of silicon steel at 0.9 T, which is not given. The question also never says what to find (the current)."
+322,93.3 min,Inconsistent data: the stated 114-min period does not fit a 238–439 km orbit (≈ 92 min). Kepler's third law from the given 114 min gives 116.6 min; the key 93.3 uses GM instead.
+267 / 376,2.91×10^-4,The same problem appears twice. In both copies the distance is missing (the key implies 10 km).

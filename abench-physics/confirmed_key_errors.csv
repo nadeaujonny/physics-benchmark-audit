@@ -11,3 +11,10 @@ mid,key,corrected,reason
 337,0.04,0.2,"P(exactly two ones in six dice) = C(6,2)(1/6)²(5/6)^4 = 0.201."
 372,2.82×10^-2 T,2.62×10^-2 T,"B = mv/(qr) = 6.7×10^-27 · 5×10^4 / (3.20×10^-19 · 0.04) = 0.0262 T."
 28,4×10^-2,≈5×10^1 Ω·cm (as written),"The question says the germanium is intrinsic: ρ = 1/(n_i e (μn + μp)) = 1/(2.5×10^13 · 1.6×10^-19 · 5300) = 47 Ω·cm. The key 4×10^-2 Ω·cm is the value for a 1-ppm donor doping (N = 4.4×10^16 cm^-3) that the rewrite dropped; the unit field reads 'n'."
+62,46 ℃,37 ℃,"Flory chain-end depression 1/Tm − 1/Tm0 = 2R/(ΔHu·Xn): 1/449.15 + 2·8.314/(8360·10) gives Tm = 412.3 K, a drop of 36.8 ℃. Problem 215 is keyed with exactly this formula (52.9 ℃ for PVC, which checks out)."
+177,1.4×10^6 N,1.2×10^6 N,"Area ×4 gives side 18 cm, so the centre-to-vertex distance is 18/√3 = 10.39 cm and r = sqrt(15² + 10.39²) = 18.25 cm. F = 3kq·q0·h/r³ = 1.20×10^6 N. The key fits a centre-to-vertex distance of 9 cm (half the side)."
+229,18 J/K,20 J/K,Final temperature 7.1 °C. ΔS = 33.4 kJ/273.15 K + 418.6·ln(280.25/273.15) + 418.6·ln(280.25/367.15) = 122.3 + 10.7 − 113.1 = 20.0 J/K.
+238,2216.7 J,2738.8 J,W = RT·ln 3 = 8.31 · 300 · 1.0986 = 2738.8 J (2740.2 with 300.15 K).
+355,54.5 s,5.45 s,"T² − (T − 1)² = T²/3 gives T² − 6T + 3 = 0, so T = 3 + √6 = 5.449 s. The key is ten times too large."
+377,3.21×10^-14 cm^-3,3.22×10^14 cm^-3,n = p/kT = 1.333 Pa/(1.381×10^-23 · 300 K) = 3.22×10^20 m^-3 = 3.22×10^14 cm^-3. The key has the exponent's sign flipped.
+390,774 N,1.12×10^3 N,"μ = 4 g/m. At 528 Hz the wave speed is 2Lf = 528 m/s, so T = μv² = 1115 N. 774 N is the tension at 440 Hz."
