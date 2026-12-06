@@ -1,0 +1,42 @@
+id,level,kelas,key,type,reason
+14306,SD,5,C,wrong,"The constitutive elements of a state are people, territory and a sovereign government (D); keyed C (people, citizens, government) leaves out territory."
+14308,SD,5,B,wrong,"The statement of independence (""menyatakan dengan ini kemerdekaannya"") is in paragraph III of the Preamble (C); keyed B."
+14314,SD,5,A,wrong,Judicial review of laws against the Constitution is done by the Constitutional Court (C); the Supreme Court (keyed A) reviews regulations below statutes.
+14372,SD,6,D,wrong,Since the 2001–02 amendments the directly elected President is no longer the MPR's mandatary; they are co-equal institutions (A); keyed D describes the pre-amendment system.
+14378,SD,6,D,wrong,"Voter requirement: ""not mentally disturbed"" (C); ""physically and mentally healthy"" (keyed D) is a candidate requirement."
+14409,SMP,7,D,wrong,"""Negara Indonesia adalah negara hukum"" is Article 1(3) (C); keyed D, Article 2(1), is on the MPR."
+14462,SMP,8,D,wrong,"Pancasila as the basis for organising the state = dasar negara (A); keyed D ""philosophy of life""."
+14463,SMP,8,A,wrong,"The trait that distinguishes Indonesia from other nations is Pancasila as national personality (D); the same question (14573) is keyed ""kepribadian bangsa""; keyed A here."
+14481,SMP,8,D,wrong,"""Meanings of the Preamble except"": ""the only source of law"" (B) is false; ""source of motivation of the national struggle"" (keyed D) is a standard meaning."
+14483,SMP,8,D,wrong,"After amendment the UUD has 21 chapters, 73 articles, 3 transitional articles (A); keyed D (16 chapters, 37 articles) is the pre-amendment count and mixes both."
+14487,SMP,8,D,wrong,"The amended UUD ""consists of the Preamble and the articles"" (Additional Provisions art. II) = A; keyed D (body and elucidation) is wrong under any version."
+14489,SMP,8,C,wrong,"Values upheld by nations worldwide, including human rights, are the Preamble's universal values (B); keyed C normative."
+14491,SMP,8,D,wrong,"""Colonialism must be abolished as contrary to humanity"" is the objective premise (dalil objektif) of paragraph I (A); keyed D ""state goal""."
+14522,SMP,8,A,wrong,"The highest power in a state is sovereignty (kedaulatan, D); keyed A democracy."
+14523,SMP,8,D,wrong,"""Sovereignty cannot be divided"" is the trait ""bulat"" (B); keyed D ""unlimited""."
+14526,SMP,8,A,wrong,The DPR's right to propose bills is the right of initiative (D); keyed A amendment.
+14531,SMP,8,A,wrong,"The DPR forms laws together with the President (C); keyed A ""APBD"" (regional budget) is the DPRD's."
+14637,SMP,9,C,wrong,"The New Order slogan was implementing Pancasila and the UUD ""secara murni dan konsekuen"" (B); keyed C ""benar dan konsekuen""."
+14644,SMP,9,D,wrong,"Demos = people, kratein = to rule: ""rakyat dan pemerintahan"" (C); keyed D reverses them."
+14671,SMP,9,C,wrong,"""How Indonesia sees itself and its environment as one ideological, economic, political, social and defence unity"" is Wawasan Nusantara (B); keyed C nationalism."
+14705,SMA,10,D,wrong,"Supreme power over internal affairs is internal sovereignty (A, kedaulatan ke dalam); keyed D ""Negara"". The same question (14961) is keyed ""ke dalam""."
+14714,SMA,10,B,wrong,"""Which statement is NOT true"": ministers are not on a par with the DPR (3, C); ""ministers are appointed and dismissed by the President"" (keyed B) is Article 17(2)."
+14740,SMA,10,C,wrong,Power to audit state finances is examinative (B); keyed C monetary. Same question keyed eksaminatif in 14709 and 14964.
+14744,SMA,10,C,wrong,As head of state the President commands the armed forces (1) and grants clemency (3) = B; proposing bills (4) is a head-of-government power; keyed C.
+14768,SMA,10,D,wrong,"""All ideals, basic values and beliefs upheld as a normative guide"" is Magnis-Suseno's definition of ideology (B); keyed D ""view of life""."
+14772,SMA,10,D,wrong,"Constitutions do contain human-rights guarantees (D, keyed as the exception); ""sanctions"" (E) is the item not normally included."
+14778,SMA,10,A,wrong,The country without a written constitution is the United Kingdom (B); keyed A Thailand.
+14928,SMA,12,B,wrong,"""Threats to national integration except"": a fight with a friend (A) is not one; aggression (keyed B) is a military threat."
+14381,SMP,7,A,no correct option,BPUPKI was formed on 29 April 1945 (announced 1 March); 29 May (keyed A) is its first session; none of the options is 29 April.
+14422,SMP,7,A,no correct option,"""People need others because humans are … beings"" = social beings; options (sendiri, sendiri-sendiri, oleh masyarakat, ekonomi) do not include it; keyed A ""sendiri""."
+14592,SMP,9,C,no correct option,Under the RIS (1949–50) the Konstitusi RIS applied; none of the options; keyed C UUDS 1950 came after the RIS was dissolved.
+14631,SMP,9,D,no correct option,"Syafruddin Prawiranegara and Ventje Sumual led PRRI/Permesta; no option names it; keyed D is a garbled ""Revolutionary Government of South Maluku""."
+14302,SD,5,D,no correct option,"Indonesia has had 38 provinces since 2022; the question says ""now"" and keys 34."
+14599,SMP,9,D,false premise,"Golkar, PDI and PPP are New Order parties (PDI and PPP were formed in 1973), not Guided Democracy (1959–66) parties."
+14936,SMA,12,C,false premise,"Checks and balances are not ""only known in"" one country; keyed C Indonesia."
+14832,SMA,11,E,two correct options,"The constitutional basis of foreign policy is Articles 11 and 13; both D (11) and E (13, keyed) are listed separately."
+14967,SMA,12,B,two correct options,"""Not a value of sila 2"": both permusyawaratan (B, keyed, sila 4) and persatuan (E, sila 3)."
+14969,SMA,12,E,flawed,"Refers to ""the passage above"", which is not included."
+14335,SD,3,B,doubtful,"The first youth organisation is usually given as Tri Koro Dharmo (1915, A); Budi Utomo (keyed B) is the first modern organisation."
+14486,SMP,8,B,doubtful,"""Except"": ""the Preamble is the only source of legal order"" (D) is the false statement; keyed B (the Preamble is permanent and unchangeable) is true."
+14767,SMA,10,E,doubtful,"Convictions about the world as a whole and man's place in it describe a world-view / view of life (C); keyed E state ideology (see 14768, where the two seem swapped)."

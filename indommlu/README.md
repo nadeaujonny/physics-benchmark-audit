@@ -103,3 +103,13 @@ All 496 Sosiologi (senior-high and university-entrance sociology) questions read
 - 9290: assimilation keyed as helped by "mutual suspicion".
 
 See [sosiologi_issues.csv](sosiologi_issues.csv).
+
+
+## PPKN (2026-12-06)
+
+All 699 PPKN (civics, primary to senior-high) questions read. Found 28 wrong keys and 10 unscorable (5%), plus 3 doubtful. Many wrong keys are textbook constitutional facts. Examples:
+- 14409: "Indonesia is a state based on law" keyed to Article 2(1) instead of 1(3).
+- 14314: judicial review of laws keyed to the Supreme Court instead of the Constitutional Court.
+- 14778: Thailand keyed as the country with no written constitution.
+
+See [ppkn_issues.csv](ppkn_issues.csv).
