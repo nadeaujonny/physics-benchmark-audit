@@ -25,3 +25,5 @@ Reported as [AGIEval #31](https://github.com/ruixiangcui/AGIEval/issues/31) on 2
 - GAOKAO-Bench `2010-2022_Math_I_Fill-in-the-Blank.json`, 2018 index 16 (min of 2 sin x + sin 2x): key `3√3/2` drops the minus sign; its own analysis says the minimum is −3√3/2 (AGIEval's copy has it right).
 
 SAT-Math (220 items): a seeded random sample of 25 (seed 20261205; indices 3, 4, 5, 6, 19, 27, 36, 47, 66, 100, 102, 104, 113, 134, 141, 142, 145, 159, 160, 162, 167, 174, 175, 185, 210) re-solved by hand: all 25 keys correct.
+
+**Identical items keyed differently (added 2026-12-06):** `sat-en.jsonl` lines 101 and 102 (1-based; same in `sat-en-without-passage.jsonl`) share passage, question and options but are keyed B and A; B is correct. Posted as comment 3 on AGIEval #31.
