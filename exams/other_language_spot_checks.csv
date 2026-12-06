@@ -16,3 +16,7 @@ bf33bf2d-8d07-11ea-ae7d-54bef70b159e,Macedonian,Chemistry,B,flawed,"""Chemical p
 c0820954-8d07-11ea-ae7d-54bef70b159e,Albanian,Chemistry,A,flawed,Albanian copy of bf33bf2d (sulfur and fluorine).
 cb1c23ca-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,C,flawed,"Options are fragments of a formula legend (""h is Planck constant"", ""A is work function""); Albanian cb1c2474 has the same defect."
 c2c36bd6-8d07-11ea-ae7d-54bef70b159e,Albanian,Physics,A,flawed,"Hooke's law question whose options are legend fragments (""t - time A - work"", ""F - force"") instead of formulas."
+bf33bf36-8d07-11ea-ae7d-54bef70b159e,Macedonian,Chemistry,A,flawed,"Sodium pyrophosphate is Na4P2O7; the keyed option A is ""Na P O"" with the subscripts lost, and no other option is correct."
+c082095d-8d07-11ea-ae7d-54bef70b159e,Albanian,Chemistry,A,flawed,"Albanian copy of bf33bf36 (sodium pyrophosphate): keyed ""Na P O"", subscripts lost."
+c9f72dcd-8d07-11ea-ae7d-54bef70b159e,Macedonian,Physics,C,flawed,"m = 6 kg, F = 3 N: the acceleration values were stripped from the options, so the two ""uniformly accelerated with acceleration"" options are identical."
+c9f72de5-8d07-11ea-ae7d-54bef70b159e,Albanian,Physics,C,flawed,"Albanian copy of c9f72dcd: acceleration values stripped, options B and C identical."

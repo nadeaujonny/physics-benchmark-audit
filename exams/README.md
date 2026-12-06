@@ -68,4 +68,4 @@ Random samples of 15 from Hungarian physics and chemistry, Albanian, Macedonian,
 
 ## Macedonian and Albanian physics/chemistry (2026-12-06)
 
-All 260 Macedonian (102 physics, 158 chemistry) and 182 Albanian (46 physics, 136 chemistry) test questions read. Albanian items are translations of the Macedonian ones. Found 6 wrong keys (4 distinct questions, 2 of them repeated in both languages) and 4 flawed items. Rows added to [other_language_spot_checks.csv](other_language_spot_checks.csv).
+All 260 Macedonian (102 physics, 158 chemistry) and 182 Albanian (46 physics, 136 chemistry) test questions read. Albanian items are translations of the Macedonian ones. Found 6 wrong keys (4 distinct questions, 2 of them repeated in both languages) and 8 flawed items (options garbled or stripped in extraction). Rows added to [other_language_spot_checks.csv](other_language_spot_checks.csv).
