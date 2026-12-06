@@ -17,6 +17,8 @@ Corrections for five public physics benchmarks used to evaluate language models:
 
 **AGIEval AQuA-RAT (added 2026-12-05):** the 254 math word problems in [AGIEval](https://github.com/ruixiangcui/AGIEval) (taken from DeepMind's AQuA-RAT test set) have **16 wrong labels** (≈6%; 4 of 30 in a random sample). In 12 of them the correct value is not among the five options. See [`agieval/`](agieval/); reported as [AGIEval #31](https://github.com/ruixiangcui/AGIEval/issues/31).
 
+**MathOdyssey (added 2026-12-05):** [MathOdyssey](https://github.com/protagolabs/odyssey-math) (Fang et al. 2024), 387 competition, high-school and college problems. Every problem where the shipped model answers disagree with the key (228) was read by hand and recomputed where needed: **12 wrong keys** (≈3%) and 15 other issues, mostly statements garbled in conversion (lost carets, e.g. 1991^{1992} printed as 19911992) so that the problem as written has a different answer or none. See [`odyssey/`](odyssey/).
+
 OlympiadBench math, text-only (674 English competition and 1,240 Chinese gaokao problems), passed the same screens almost cleanly. Every numeric key matches its own official solution, and 19 of 20 sampled keys re-solved correctly. The sample's 20th problem (2862) refers to a part (a) that the dataset doesn't include. Overall: 1 key wrong as written (zh 4659, `2^n +1 - 2` for 2^{n+1}−2), 2 questions that depend on a missing part (a) (1645, 2862), and 4 malformed keys. See `olympiadbench/math_findings.csv`.
 
 UGPhysics' Chinese split uses the same `index` values. All 57 wrong English keys appear identically in the Chinese files, and so do the reused-solution groups, so every correction applies to both languages (checked 2026-12-05).
@@ -47,7 +49,8 @@ prism/      confirmed_key_errors.csv  other_issues.csv  cross_benchmark_pairs.cs
 olympiadbench/ confirmed_key_errors.csv  other_issues.csv  checked_problems.csv  math_findings.csv  math_random_sample_20.csv
 physreason/ confirmed_key_errors.csv  translation_artifacts.csv  untranslated_answers.csv  other_issues.csv  explanation_slips.csv  malformed_answers.csv  random_sample_30.csv
 ugmathbench/ README.md  missing_blanks.csv  code_only.csv  dropped_mc_answer.csv  mc_key_not_option.csv  random_sample_20.csv
-code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  ug_dimcheck.py  ug_units_question_check.py  prism_crosscheck.py  prism_dimcheck.py  ug_equation_dimcheck.py  ug_physics_crosscheck.py  physreason_check.py  olympiadbench_check.py  olympiadbench_math_check.py  ugmathbench_check.py
+odyssey/    README.md  confirmed_key_errors.csv  other_issues.csv
+code/       ugcheck.py  screen_ugphysics.py  dimcheck.py  ug_dimcheck.py  ug_units_question_check.py  prism_crosscheck.py  prism_dimcheck.py  ug_equation_dimcheck.py  ug_physics_crosscheck.py  physreason_check.py  olympiadbench_check.py  olympiadbench_math_check.py  ugmathbench_check.py  odyssey_check.py
 ```
 
 Ids: UGPhysics `index` field of the English `.jsonl` files; PHYSICS `id` in `data/test.jsonl`; PRISM-Physics `file:id` (e.g. `05_cleaned_dag:1125`); PhysReason the problem folder name in `PhysReason-full.zip` (e.g. `cal_problem_00535`). The benchmark data themselves are not redistributed here; download them from the links above. Running the code needs Python 3 with sympy (and antlr4-python3-runtime 4.11), numpy and scikit-learn.

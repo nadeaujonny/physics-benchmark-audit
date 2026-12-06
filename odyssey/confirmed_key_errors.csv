@@ -1,0 +1,13 @@
+id,level,key,corrected,reason
+Problem_48,high school competition,48,4,"p+q+r=1000 forces one prime to be 2, so the product is 4q²r² with q,r odd primes >3 (q=3 gives r=995, not prime); q²r²≡1 mod 12 gives remainder 4. The dataset's own reasoning ends with '≡ 4 (mod 48)'; 48 is the modulus, not the remainder."
+Problem_108,high school competition,32,30,"AB=5, AD=10, AC=9, BD=13 are distinct integers, satisfy the parallelogram law 9²+13²=2(5²+10²)=250, and give non-degenerate triangles, so perimeter 30 is reachable. A brute-force search confirms 30 is the minimum; the reasoning skips the case giving 30."
+Problem_183,high school math,5 Robins,15,"'Three times as many robins as cardinals' means r=3c; with r+c=20, r=15 and c=5. The reasoning sets cardinals = 3 × robins (reversed) and reports 5 robins."
+Problem_287,college math,y = ce^{-1/x}+1,y = 1 + Ce^{-1/(2x²)},"dy/(y−1) = dx/x³ integrates to ln|y−1| = −1/(2x²) + c. The reasoning integrates 1/x² instead of 1/x³ (the question's equation). Differentiating the key gives y' = (y−1)/x², not (y−1)/x³."
+Problem_361,college math,0.70,≈0.42,"P(a brick breaks at force 190) = Φ(−5/4) = 0.1056, so the number breaking is Bin(300, 0.1056) and P(at most 30) = 0.4205 exactly (normal approximation ≈0.41). The reasoning writes the right sum but applies the continuity correction at 265.5 instead of 269.5, which gives 0.70."
+Problem_364,college math,1.69,ln 2 ≈ 0.69,"E|X − ln 2| for X ~ Exp(1) is ln 2 ≈ 0.693 (checked by numerical integration). The reasoning adds an extra 1 and reports 1 + ln 2 ≈ 1.69."
+Problem_212,high school math,"a. 3, b. 4","a. −3, b. 4","log₄(1/64) = −3 because 4^(−3) = 1/64. The key drops the sign. (The dataset's own Problem_233 asks the same thing and keys x = −3.)"
+Problem_213,high school math,$9681.72,≈$10253.04,"Continuous compounding gives 2658·e^(0.09·15) = 2658·e^1.35 ≈ 10253.04. The key 9681.72 is 2658·1.09^15, i.e. annual compounding, which the question does not ask for."
+Problem_214,high school math,13.45 years,13.0 years,"Continuous compounding: t = ln(21337.85/8589)/0.07 = 0.9100/0.07 = 13.00 years. The key 13.45 is ln(ratio)/ln(1.07), the annual-compounding answer."
+Problem_225,high school math,A (Rectangle),C (Kite),"Two pairs of congruent adjacent sides and no congruent opposite sides is the definition of a kite (option C). A rectangle has congruent opposite sides."
+Problem_249,high school math,A (π/6),C (π/3),"cos(π/3) = 1/2, so cos⁻¹(1/2) = π/3, option C. cos(π/6) = √3/2."
+Problem_250,high school math,"B (π/6, 11π/6)","π/3 and 2π/3 (no option lists this; D 'π/3, 11π/3' looks like a typo for it)","2 sin x = √3 gives sin x = √3/2, so x = π/3 or 2π/3 on [0, 2π). Option B is the solution set of cos x = √3/2, not sin x = √3/2."
