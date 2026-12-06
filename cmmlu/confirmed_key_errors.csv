@@ -27,3 +27,6 @@ data/test/elementary_mathematics.csv,186,188,A (80000万),B (8000万),"0.8亿 = 
 data/test/elementary_mathematics.csv,188,190,A (8 times),C (4 times),"Doubling a cube's edge multiplies its surface area by 4 (8 is the volume factor)."
 data/test/elementary_mathematics.csv,196,198,C (24),D (12),"24/36 = 2/3; with numerator 24 − 16 = 8 the denominator must become 12 (24 is the amount it decreases by)."
 data/test/elementary_mathematics.csv,201,203,C (equilateral),A (isosceles),"An equilateral triangle has three axes of symmetry; a (non-equilateral) isosceles triangle has exactly one."
+data/test/high_school_mathematics.csv,7,9,A (120),C (40),"Stratified sampling: major C has 1200 − 380 − 420 = 400 students, so it gets 120 × 400/1200 = 40."
+data/test/high_school_mathematics.csv,76,78,B (necessary, not sufficient),D (sufficient, not necessary),"a·b = x² − 6, so a ⊥ b iff x = ±√6: x = √6 implies perpendicularity but is not implied by it."
+data/test/high_school_mathematics.csv,110,112,C,B,"f(x) = log2(1 + x) − log2(1 − x) is odd and increasing on its domain (−1, 1), so max + min = f(a) + f(b) = 0 needs a + b = 0 and [a, b] inside the domain: −1 < a < b < 1 (option B). C drops the domain condition."
