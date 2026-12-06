@@ -83,3 +83,4 @@ mid,key,corrected,reason
 230,4.0×10^5 C,4.5×10^5 C,Q = 4πε0 R² E = (6.37×10^6 m)²(100 V/m)/(9×10^9) = 4.5×10^5 C (negative). The key needs R ≈ 6.0×10^6 m.
 286,623 J,−624 J,Adiabatic heating means the gas is compressed: W_by gas = −ΔU = −(5 mol)(3/2)(8.314)(10 K) = −624 J. The key has the wrong sign.
 310,117.0 GHz,−87.60 GHz (shift of the singlet),"H_hf = (α⁴mc²/3)(S1·S2)/ħ² with |ψ(0)|² = 1/(8πa0³), so the triplet moves up by α⁴mc²/12 and the singlet down by α⁴mc²/4 = 87.60 GHz. The question asks for the lowest level; the key is the singlet–triplet splitting (α⁴mc²/3h = 116.8 GHz)."
+394,6.3°,6.4°,"Landing: ω = 4v sin45°/(9L). Constant ω with gravity's torque needs ẋ = g cos ωt/(2ω); matching ẋ(0) = v cos45° gives ω² = 2g/(9L), and the bee reaches the end when sin θ = Lω²/(2g) = 1/9, so θ = arcsin(1/9) = 6.38° = 6.4° (2 s.f.). 6.3 is 1.3% off, outside the 1% tolerance."
