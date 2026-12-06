@@ -35,3 +35,8 @@ mid,key,corrected,reason
 295,30 cm,5.0×10^-6 cm,Mean free path = v̄·τ = 500 m/s · 10^-10 s = 5×10^-8 m = 5×10^-6 cm (the 60 km/h wind is negligible and doesn't change this).
 396,2×10^-2 m,4×10^-10 m,a³ = 4μ/(ρN_A) gives a = 5.59×10^-10 m; the nearest Na–Na distance is a/√2 = 3.95×10^-10 m (Na–Cl = 2.8×10^-10). The key 2×10^-2 m is off by eight orders of magnitude.
 358,2.25×10^-7 s,3.50×10^-7 s,Δt' = γ(t − vx/c²) = 1.25·(3.0×10^-7 − 0.6·10/(3×10^8)) = 1.25·2.8×10^-7 = 3.5×10^-7 s.
+126,8.29×10^-15 m³/s,8.29×10^-12 m³/s,Q = πr²·v̄ = π·(2×10^-6)²·0.66 = 8.29×10^-12 m³/s. The key's exponent is off by 3.
+211,110,112 (112.5),"Optical interval Δ = 22.1 − 1.6 − 2.5 = 18 cm; M = (Δ/f_o)(25/f_e) = 11.25 × 10 = 112.5. The key is 2.2% low, outside the 1% tolerance."
+328,4.6×10^13 Hz,4.6×10^17 Hz,"Reduced mass 186 m_e, so the 2→1 energy is 10.2 eV × 186 = 1.90 keV and f = 4.59×10^17 Hz. The key's exponent is off by 4."
+330,559 m/s,395 m/s,v_p = sqrt(2RT/M) = sqrt(2·8.314·300/0.032) = 394.8 m/s. 559 m/s corresponds to M = 16 g/mol (atomic oxygen).
+361,1.18×10^6,2.38×10^6,Resolving power = m·π√R/(1 − R) with m = 2h/λ = 8×10^4: 8×10^4 × 29.8 = 2.38×10^6. The key uses m = h/λ (half).

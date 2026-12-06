@@ -23,3 +23,6 @@ mid,key,issue
 109,31.7,"Two problems spliced together (a light-pulse setup in S and S′, then an H_β Doppler shift for 20 kV protons). The key, 31.7 Å, answers the second."
 290,0,"[A_α, J_β] = ε_αβγ·A_γ, which is not 0 for α ≠ β. A single number (with '1 significant figure') does not fit the question."
 36 / 87 / 161,100 / 100 / 45,The same jumping-heart problem three times; 87 and 161 also print the tracer concentration as 2×10^3 kg/m³. The keys use g = 10.
+57,5.6×10^11,"Star distance printed as 1.75×10^4 R0; the key 5.6×10^11 M_sun needs 1.75×10^9 R0 (as written, M ≈ 6×10^-4 M_sun)."
+168,10.4,"The initial phase (or position at t = 0) is not given, so x(0.5 s) is undetermined. The key 12·cos(π/6) assumes one."
+56 / 193,12.5,Duplicate problems (consistent keys).
