@@ -1,7 +1,7 @@
 # Physics benchmark answer-key audit
 
-Corrections for five public physics benchmarks used to evaluate language models:
-**120 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
+Corrections for eight public physics and science benchmarks used to evaluate language models:
+**132 wrong answer keys**, **175 problems whose worked solution belongs to a different problem**, and a list of unusable items. Every item was recomputed by hand from the problem statement; nothing was accepted on the basis of an automated flag alone.
 
 | benchmark | wrong keys | other findings | estimated key-error rate (random sample) |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Corrections for five public physics benchmarks used to evaluate language models:
 | [OlympiadBench](https://github.com/OpenBMB/OlympiadBench) (He et al. 2024), English open-ended physics, 236 text-only + 456 with images | 2 | 1 wrong unit field; the 14 answers not found in their own solutions were recomputed and the rest agree | not sampled |
 | [SciBench](https://github.com/mandyyyyii/scibench) (Wang et al., ICML 2024), 580 college physics, chemistry and math problems | 13 | 4 keys the eval can never match (thousands commas, Unicode minus); 1 unit field wrong (km keyed as m); 3 of the 13 wrong keys have a correct `answer_latex` but a wrong `answer_number`, the scored field | 1 of 13 physics/chemistry; all 580 checked: 13 (≈2%) |
 | [TheoremQA](https://github.com/wenhuchen/TheoremQA) (Chen et al., EMNLP 2023), 131 physics, 81 finance and 424 math questions (all without a figure) checked, 67 text solutions matched | 22 (5 physics, 2 finance, 15 math) | 7 questions unanswerable as written or not reproducible; 4 of the 22 contradict the dataset's own solution and in 3 more the own solution makes the same slip | 5 of 131 physics (≈4%); 15 of 424 math (≈3.5%); random 40-math sample: 1 |
+| [ABench-Physics](https://github.com/inclusionAI/ABench/tree/main/Physics) (inclusionAI 2025), 400 hard problems rewritten by DeepSeek-R1; 70 sampled | 12 | 8 ill-posed; 6 probable; many errors from the rewrite changing the problem but not the answer | 12 of 58 judged (21%, 95% CI 11–33%) |
 
 **ABench-Physics (added 2026-12-05):** [ABench-Physics](https://github.com/inclusionAI/ABench/tree/main/Physics), 400 hard physics problems rewritten by DeepSeek-R1, best model 43%. In a seeded random sample of 70 (58 judged), **12 keys are wrong** (21%, 95% CI ≈ 11–33%), 8 more items are ill-posed and 6 probably wrong. Many of the errors come from the rewrite changing the problem but not the answer. See [`abench-physics/`](abench-physics/); reported as [ABench #2](https://github.com/inclusionAI/ABench/issues/2).
 
