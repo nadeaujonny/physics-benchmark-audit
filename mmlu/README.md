@@ -38,3 +38,11 @@ Also read in full: medical_genetics (100), computer_security (100) and formal_lo
 - computer_security 95: duplicate correct options.
 - medical_genetics 18: HLA item flawed as worded.
 - One Redux label looks wrong: computer_security 69 (one-time pad key = m xor c).
+
+Follow-up 5 (2026-12-06):
+- Read all of econometrics (114).
+- For anatomy, virology and college_medicine, read every item that Redux 2.0 did not sample: 34, 66 and 71 items. This matters because Redux annotated only 100 per subject, so these items have never been checked.
+- Virology: 13 clear wrong keys among its 66 unsampled items (20%), in line with Redux's own high error rate for that subject. Examples: acyclovir vs AZT for herpes, rabies keyed 'pleomorphic' instead of bullet-shaped, rotavirus keyed 'RNA virus with RT'.
+- Also wrong: econometrics 6 (parsimonious keyed 'too many variables') and 58 (DW near 0 keyed rho near -1), anatomy 55 (foot abduction keyed downward), and college_medicine 88 and 97.
+- No correct option: econometrics 19 and college_medicine 26.
+- Rows are in [other_issues.csv](other_issues.csv).

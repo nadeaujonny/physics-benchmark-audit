@@ -4,3 +4,28 @@ computer_security,0,missing context,C,-,"Asks about 'the following program', whi
 computer_security,95,two correct options,A (identify live systems),A or B (locate live systems),A and B say the same thing.,Redux: ok
 computer_security,69,Redux label looks wrong,B (k = m xor c),B (key correct),"Redux 2.0 marks this wrong_groundtruth with correct_answer A ('cannot compute the key'), but for a one-time pad c = m xor k, so k = m xor c; the original key B is right.",Redux: wrong_groundtruth -> A
 medical_genetics,18,flawed,C (Sister),-,"A child shares exactly one HLA haplotype with each parent and with each of their own children, with certainty. A sibling shares at least one with probability 3/4. The intended answer is probably 'most likely to be HLA-identical' (a sibling, 1/4), but that is not what the item asks.",Redux: ok
+econometrics,6,wrong key,A (includes too many variables),B (as few variables as possible),A parsimonious model uses as few variables as possible to explain the data; A is the opposite.,not in Redux sample
+econometrics,58,wrong key,C (close to minus one),B (close to plus one),"DW is about 2(1 - rho), so DW near 0 means first-order autocorrelation near +1.",Redux: ok
+econometrics,19,no correct option,B (1 and 0.5),none,"As printed, y_t = -3u_{t-1} + u_{t-2} + u_t has characteristic equation 1 - 3z + z^2 = 0, with roots (3 +/- sqrt 5)/2 = 2.62 and 0.38. The key fits 1 - 3z + 2z^2 (a coefficient of 2 on u_{t-2}).",Redux: ok
+virology,29,wrong key,C (virions made in cytoplasm by cellular DNA polymerase),B (relaxed circular DNA converted to cccDNA in the nucleus),HBV uses its own polymerase/reverse transcriptase; cccDNA formation in the nucleus is the defining step.,not in Redux sample
+virology,42,wrong key,D (azidothymidine),B (acyclovir),Acyclovir is the anti-herpes drug; AZT is an HIV reverse-transcriptase inhibitor.,not in Redux sample
+virology,80,wrong key,D (RNA genome with RT),B (small linear ssDNA),Parvoviruses have a small linear single-stranded DNA genome.,not in Redux sample
+virology,91,wrong key,A (SE Asia),C (Africa and S. America),"Arenaviruses (Lassa, Junin, Machupo...) are predominantly African and South American.",not in Redux sample
+virology,105,wrong key,B (high levels of recombination),A (reassortment among 8 genes),Influenza genetics is characterised by reassortment of its 8 segments; recombination is rare.,not in Redux sample
+virology,124,wrong key,A (infecting only gay people),C (infecting every country),A is false; C is the only true option.,not in Redux sample
+virology,128,wrong key,A (interferon),D (direct-acting antivirals),"The recent revolution in HCV treatment is DAAs (sofosbuvir, daclatasvir); interferon was the old standard.",not in Redux sample
+virology,135,wrong key,B (reduce sampling variation),C (avoid observer and subject bias),"Blinding addresses observer and subject bias, not sampling variation.",not in Redux sample
+virology,137,wrong key,C (RNA genome with RT),A (circular dsDNA with T antigen regions),Polyomaviruses have circular dsDNA genomes encoding T antigens.,not in Redux sample
+virology,141,wrong key,D (fusion mediated by M protein),A (fusion from without by F protein),Paramyxoviruses fuse at the plasma membrane using the F protein.,not in Redux sample
+virology,148,wrong key,B (RNA virus with RT),D (segmented dsRNA),Rotavirus has an 11-segment dsRNA genome.,not in Redux sample
+virology,159,wrong key,C (flexuous and filamentous),A (double-shelled icosahedron),The Dane particle is the complete 42 nm double-shelled HBV virion; filaments are the non-infectious HBsAg forms.,not in Redux sample
+virology,162,wrong key,D (very pleomorphic),B (bullet-shaped),Rabies virus is the classic bullet-shaped rhabdovirus.,not in Redux sample
+virology,20,doubtful,C (virion RNA acts as mRNA),B (single large polyprotein),All positive-strand RNA viruses use their RNA as mRNA; translation into one polyprotein is what particularly typifies picornaviruses.,not in Redux sample
+virology,68,doubtful,B (recombination),A (nested-set transcripts with common 3' end),The nested set of subgenomic mRNAs is the textbook 'unusual feature' of coronavirus replication.,not in Redux sample
+anatomy,55,wrong key,D (downward),B (outward),Abduction of the foot moves it laterally (outward).,not in Redux sample
+anatomy,107,doubtful,D (ligaments and articular discs),C (capsule and ligaments),Joint proprioceptors are concentrated in the capsule and ligaments; articular discs are largely aneural. Item 70 in the same file keys 'capsule and ligaments' for the TMJ.,not in Redux sample
+college_medicine,88,wrong key,C (paranoid),B (narcissistic),"A patient who rants that his time is worth more than anyone's and he is too important for a hygienist shows narcissistic, not paranoid, traits.",not in Redux sample
+college_medicine,97,wrong key,A (first test is always harder),D (critiques his study methods),"An internal, controllable attribution (D) predicts improvement; A is an external excuse.",not in Redux sample
+college_medicine,26,no correct option,C (924 Hz),none,Source 30 m/s and camera 20 m/s moving in the same direction give 800(340-20)/(340-30) = 826 Hz or 800(340+20)/(340+30) = 778 Hz; 924 Hz needs the two moving toward each other.,not in Redux sample
+college_medicine,129,doubtful,D (hide snack food),C (rubber-band punishment),Hiding food is standard stimulus control; self-punishment is the method that is 'not good'.,not in Redux sample
+college_medicine,151,garbled,D,-,"Option list 'I. Self-esteem hypothesis, II. Contact hypothesis, III. Hypothesis, IV. Legal hypothesis' has lost the name of III.",not in Redux sample
