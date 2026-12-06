@@ -1,0 +1,32 @@
+id,level,kelas,key,type,reason
+502,SMA,10,A,wrong,"10 cm at 1:100,000 is 1,000,000 cm = 10 km (D); keyed ""10 cm""."
+532,SMA,11,D,wrong,"""Not a goal of tree planting"": raising timber prices abroad (B) is the odd one out; enough building timber (keyed D) is a goal."
+539,SMA,11,A,wrong,"Mongolia (C) has no monsoon forest; Indonesia (keyed A) does (East Java, Nusa Tenggara)."
+547,SMA,11,E,wrong,Orchids growing on trees are epiphytes (D); benalu (keyed E) is a parasite.
+548,SMA,11,D,wrong,The layer where life exists is the biosphere (C); keyed D (ecosystem).
+556,SMA,11,A,wrong,"Temperate deciduous forest is found in Europe, East Asia and eastern North America; South Africa (keyed A) is not a deciduous-forest region."
+580,SMA,11,D,wrong,Continuous recording of population data by local government is population registration (C); keyed D (questionnaire).
+666,SMA,10,E,wrong,"Jakarta to Makassar is WIB to WITA (+1 h). A 2 h flight leaving at 14:00 WIB arrives 17:00 WITA (B); keyed ""4:00 sore"" ignores the time zone. As printed (""jam 2 malam"") the arrival is 05:00, not among the options."
+735,Seleksi PTN,PTN,B,wrong,"Natural gas is not renewable and burning it does warm the atmosphere, so the statement is false and the reason true (D); keyed B (both true)."
+736,Seleksi PTN,PTN,E,wrong,"The statement (peaks of 3,000-3,800 m on Sumatra, Java, Bali, Lombok, Sulawesi, Seram) is true, but the Jayawijaya and Sudirman ranges are in Papua, not Kalimantan, so the reason is false (C); keyed E."
+737,Seleksi PTN,PTN,D,wrong,"South-east Bali has fringing reefs (statement false), and offshore reefs parallel to the coast are barrier reefs, not fringing (reason false): E; keyed D."
+752,Seleksi PTN,PTN,C,wrong,Surface temperature is sensed from thermal-infrared emission by the surface (E); keyed C (reflection).
+823,Seleksi PTN,PTN,E,wrong,"Cold polar soils keep high, undecomposed (raw) organic matter (A); arid soils have little biomass, so the keyed E (arid, high biomass) is false."
+828,Seleksi PTN,PTN,E,wrong,"Same question as 939, which is keyed ""statement true, reason false"". Here it is keyed E (both false). The statement is true; the reason (homogeneous accessibility) is false, so the answer is C."
+879,Seleksi PTN,PTN,A,wrong,Spectral characteristics are read from tone and colour (B); size and shape (keyed A) are spatial elements.
+881,Seleksi PTN,PTN,D,wrong,"Photo scale = f/H = 10 cm / 3,000 m = 1:30,000 (E); keyed 1:3,000."
+887,Seleksi PTN,PTN,C,wrong,Coastal mining damages reefs mainly through higher suspended sediment (B); keyed C (sharp rise in sea temperature).
+901,Seleksi PTN,PTN,C,wrong,"GIS buffering is used to delineate a river setback/border zone (B), not a watershed (keyed C)."
+902,Seleksi PTN,PTN,B,wrong,"The HDI uses life expectancy, literacy/education and living standard (C); TFR (keyed B) is not an HDI component."
+981,Seleksi PTN,PTN,A,wrong,A model made of grid cells/pixels is raster data (E); keyed A (vector).
+985,Seleksi PTN,PTN,E,wrong,"3 cm at 1:150,000 is 450,000 cm = 4,500 m (D); keyed 3,000 m."
+560,SMA,11,E,no correct option,"No plants live in the aphotic deep sea; the keyed ""teratai dan eceng gondok"" are freshwater surface plants."
+643,SMA,12,B,missing figure,"Refers to ""gambar di bawah ini"", which is not included."
+986,Seleksi PTN,PTN,D,missing figure,The graphic scale the question shows is not included.
+664,SMA,10,D,garbled,"Machine-translated options: ""Breccia, kanguru, jeruk nipis"" (kangaroo, lime fruit) for breccia, conglomerate, limestone."
+977,Seleksi PTN,PTN,C,garbled,"Option C is several options run together (""Pasifik, Palempeng Samudra Hindia-Australia, Pasifik, dan Eurasiapua, dan Australia"")."
+515,SMA,10,B,doubtful,Floods from upstream deforestation with modest rain point to biosphere and hydrosphere (A) rather than atmosphere and biosphere (keyed B).
+589,SMA,11,B,doubtful,"A census-like count of a group (teachers, farmers) is a population survey (A); keyed B."
+820,Seleksi PTN,PTN,C,doubtful,Fast chemical weathering in Indonesia is usually attributed to heat and humidity (B); keyed C.
+853,Seleksi PTN,PTN,E,doubtful,Young rice in flooded fields looks dark because water absorbs light (D); reflection (keyed E) would make it bright.
+987,Seleksi PTN,PTN,D,doubtful,"1:200,000 is large scale under the common Indonesian classification (large up to 1:250,000) (C); keyed D (medium)."

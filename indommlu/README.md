@@ -61,3 +61,15 @@ All 488 Ekonomi questions read. Found 24 wrong keys and 5 questions with no corr
 - 9785: shares with voting rights are keyed as preferred shares.
 - 9774: NNI is keyed to the NNP figure.
 - 9575 and 9594 are the same question with different keys.
+
+
+## Geografi (2026-12-06)
+
+All 490 Geografi questions read, 294 of them Seleksi PTN (SBMPTN-style). Found:
+- 21 wrong keys
+- 1 question with no correct option
+- 2 missing figures
+- 2 garbled by machine translation
+- 5 doubtful
+
+Two cases are typical. In 985, 3 cm at 1:150,000 is keyed 3,000 m. Items 828 and 939 are the same assertion-reason item with different verdicts. See [geografi_issues.csv](geografi_issues.csv).
