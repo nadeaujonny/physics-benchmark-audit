@@ -1,8 +1,8 @@
 # CMMLU: science and mathematics subsets
 
-Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 questions), `data/test/conceptual_physics.csv` (147), `data/test/astronomy.csv` (165), `data/test/electrical_engineering.csv` (172) `data/test/high_school_chemistry.csv` (132) `data/test/elementary_mathematics.csv` (230) `data/test/high_school_mathematics.csv` (164) `data/test/college_medical_statistics.csv` (106) `data/test/college_actuarial_science.csv` (106) `data/test/genetics.csv` (176) `data/test/machine_learning.csv` (122) `data/test/computer_science.csv` (204) and `data/test/virology.csv` (169); four-option, Chinese. Checked 2026-12-05.
+Source: github.com/haonan-li/CMMLU, `data/test/high_school_physics.csv` (110 questions), `data/test/conceptual_physics.csv` (147), `data/test/astronomy.csv` (165), `data/test/electrical_engineering.csv` (172) `data/test/high_school_chemistry.csv` (132) `data/test/elementary_mathematics.csv` (230) `data/test/high_school_mathematics.csv` (164) `data/test/college_medical_statistics.csv` (106) `data/test/college_actuarial_science.csv` (106) `data/test/genetics.csv` (176) `data/test/machine_learning.csv` (122) `data/test/computer_science.csv` (204) `data/test/virology.csv` (169) and `data/test/anatomy.csv` (148); four-option, Chinese. Checked 2026-12-05.
 
-Method: all 2,003 questions answered by hand (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
+Method: all 2,151 questions answered by hand (actuarial items that hinge on garbled formulas skipped) and compared with the key. `id` is the first (unnamed) column; `csv_line` counts the header as line 1. Astronomy items tied to an unstated "today" or "this year" were not judged.
 
 Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **high_school_physics: 3 wrong keys** — 17 (a student's weight keyed as 100 N, not 500 N), 98 (a moment keyed as a time interval), 109 (a bounce's impulse keyed as m(v1 − v2), not m(v1 + v2)); 1 truncated item with no correct option (56).
@@ -18,7 +18,8 @@ Results (`confirmed_key_errors.csv`, `other_issues.csv`):
 - **machine_learning: 3 wrong keys** — 22 (maximum entropy keyed as rule-based), 74 (ALBERT), 108 (LDA's word-distribution prior keyed as multinomial, not Dirichlet); 1 item with several incorrect statements (63).
 - **computer_science: 3 wrong keys** — 22 (Cisco ISL keyed for a multi-vendor trunk), 127, 203 (keys a spreadsheet-mangled '2.00708E+13'); 3 flawed or doubtful (87, 141, 194).
 - **virology: 5 wrong keys** — 10, 27, 38 (the epidemiological triangle), 146 (enveloped viruses keyed as entering by lysing the membrane), 159 (a naked virion keyed as having an envelope); 1 item with no correct option (71).
+- **anatomy: 10 wrong keys** — 2, 12, 21, 22, 47, 48, 51, 94, 97, 133. Most look like multiple-answer questions cut down to one key that is one of the wrong options (e.g. 21 keys the hypoglossal nerve as carrying taste; 97 puts the aortic hiatus in the central tendon). Several of these items have two correct options.
 
 Also answered by hand, with no wrong keys found: `college_mathematics.csv` (105), `high_school_biology.csv` (169) and `college_engineering_hydrology.csv` (106), which gives a sense of how unevenly the errors are spread.
 
-In the thirteen files with findings, 57 of 2,003 keys are newly found wrong (2.8%); 96 of 2,003 items (4.8%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
+In the fourteen files with findings, 67 of 2,151 keys are newly found wrong (3.1%); 106 of 2,151 items (4.9%) cannot be scored as keyed. Existing CMMLU issues (#90, #94) cover duplicates and missing figures, not these items. Reported as https://github.com/haonan-li/CMMLU/issues/97 (2026-12-05).
