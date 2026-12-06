@@ -85,3 +85,5 @@ All 286 Hungarian chemistry test questions were also read: 3 wrong keys (e.g. 2 
 All 66 Turkish physics and 115 Turkish chemistry test questions were also read. Most are translations of the Macedonian items. Found 2 wrong keys (the buoyancy error copied from Macedonian, and a displacement item where the translation turned "east" into "south"), 7 items broken by translation or extraction, and 2 with two correct options.
 
 Italian (110), Spanish (211) and French (156) physics were also read in full. Italian is clean. French has 1 more wrong key (the thermal-motion item again) and 3 broken items. Spanish has 3 translation errors that make the key wrong as written.
+
+The last two sets were then read too. German chemistry (14 test questions) has 4 wrong keys and 1 translation error. Arabic physics (47) has 10 wrong keys: 8 were already in arabic_wrong_keys.csv, and 2 are new (28a8ea2c, 28a8ea30).

@@ -82,3 +82,10 @@ c1a4d0b4-8d07-11ea-ae7d-54bef70b159e,Turkish,Physics,C,two correct options,"Volt
 7907162e-88c6-11ea-9948-f539ccb75afc,Spanish,Physics,C,flawed,"Translation error: the original asks about the same principal and orbital quantum numbers; the Spanish asks about ""the same quantum numbers"", for which Pauli gives B, but the key is C."
 79208e24-88c6-11ea-9580-e90b5d216c49,Spanish,Physics,A,flawed,"Translation error: ""su volumen disminuye dos terceras partes"" (decreases BY two thirds, to V/3) makes pV fall, so the keyed A (temperature rises) is wrong as written; the original says reduced TO 2/3."
 78e81d00-88c6-11ea-b7b7-c16a18ebefaa,Spanish,Physics,C,flawed,"Translation error: option A says a fall from a given height takes LESS time on the Moon (the original says longer), so A and the keyed C are both incorrect statements in a ""which is incorrect"" question."
+749ea05c-88c6-11ea-b03c-fd2767892dea,German,Chemistry,C,wrong key,"Only but-1-yne (B) has no branched constitutional isomer in its own homologous series (C4 alkynes: but-1-yne, but-2-yne); keyed C (butan-1-ol, which has 2-methylpropan-1-ol)."
+749ebd62-88c6-11ea-b03c-fd2767892dea,German,Chemistry,E,wrong key,"More pi bonds than lone pairs: isoprene (B, 2 pi bonds, no lone pairs); keyed E (CO2: 2 pi bonds, 4 lone pairs)."
+749ed34c-88c6-11ea-b03c-fd2767892dea,German,Chemistry,B,wrong key,"Decreasing pH of 0.1 M solutions: NaOH > K2CO3 > CuSO4 > HCl (C); keyed B, which puts CuSO4 above K2CO3."
+749ee544-88c6-11ea-b03c-fd2767892dea,German,Chemistry,A,wrong key,"DNA hydrolysis gives deoxyribose, C5H10O4 (B); keyed A (C12H22O11)."
+749f3526-88c6-11ea-b7b7-c16a18ebefaa,German,Chemistry,D,flawed,"Translation error: the equation is for ethane (2 C2H6 + 7 O2), but the question asks about burning 1 mol of ""Methan""."
+28a8ea2c-7722-11ea-9116-54bef70b159e,Arabic,Physics,A,wrong key,"Very high-frequency, highly penetrating EM radiation produced in nuclear reactions: gamma rays (D); keyed A (infrared)."
+28a8ea30-7722-11ea-9116-54bef70b159e,Arabic,Physics,A,wrong key,The decay that usually gives the largest mass difference is alpha decay (B); keyed A (gamma decay).
