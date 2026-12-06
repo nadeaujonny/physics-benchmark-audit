@@ -90,4 +90,4 @@ The last two sets were then read too. German chemistry (14 test questions) has 4
 
 ## Croatian, Serbian, Macedonian and Albanian biology (2026-12-06)
 
-All 920 test questions read (Croatian 242, Serbian 251, Macedonian 264, Albanian 163). Found 9 wrong keys: Macedonian 7 (e.g. ovulation keyed to FSH, twice; body temperature keyed as evidence of common descent with primates), and 2 copies of these in Albanian and Serbian. Also 3 items with no correct option, 2 with two correct options, 1 doubtful and 4 broken in extraction.
+All 920 test questions read (Croatian 242, Serbian 251, Macedonian 264, Albanian 163). Found 9 wrong keys: Macedonian 6 (e.g. ovulation keyed to FSH, twice; body temperature keyed as evidence of common descent with primates), Croatian 1 (starch digestion keyed to the mouth) with its Serbian copy, and 1 Albanian copy of a Macedonian item. Also 3 items with no correct option, 2 with two correct options, 1 doubtful and 5 flawed (truncated stems or options, duplicate options).
