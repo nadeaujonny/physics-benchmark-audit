@@ -16,10 +16,10 @@ Biology (254 SocraticQA items): a seeded random sample of 30 (seed 20261205). 1 
 
 890 generated items: 89 question templates × 10 numeric variants. 27 templates whose answer follows from one standard formula (270 items) were checked first with `dynamic_physics_check.py` (a key counts as right when it equals the computed value up to a power-of-ten unit factor) plus the heat-pump template by hand:
 
-- **3 templates are keyed with a wrong formula, so all 30 of their items are wrong** (`dynamic_physics_template_errors.csv`): the field at the center of a square loop (keys are exactly half), of a rectangular loop (keys about half), and of a multi-turn circular coil (keys are 1/π of μ0NI/2R). In 29 of the 30 the correct value is not among the options.
+- **5 templates are keyed with a wrong formula, so all 50 of their items are wrong** (`dynamic_physics_template_errors.csv`): the field at the center of a square loop (keys are exactly half), of a rectangular loop (keys about half), and of a multi-turn circular coil (keys are 1/π of μ0NI/2R); light deflection "according to General Relativity" keyed at the Newtonian half, 2GM/(c²b); and the CMB temperature from a peak frequency computed with Wien's wavelength law (and the question asks for a wavelength while the options are temperatures). In 47 of the 50 the correct value is not among the options.
 - **1 template is physically impossible** (10 items): the heat pump exhausts less heat to the hot reservoir than it takes from the cold one.
 - The other 23 templates (230 items) are consistent; 3 items of the specific-heat template differ only by option rounding to two decimals.
-- A second batch of 11 templates (helix and finite wires, adiabatic work, Clausius–Clapeyron, Schwarzschild radius, thruster specific impulse, thrust and power) is consistent. The argon-plasma density template (490–499) plugs the frequency in MHz straight into ω_p, without 2π, so its keys are (2π)² ≈ 39.5 times too small if "2.8 MHz" means an ordinary frequency (doubtful, not counted).
+- A second batch of 15 templates (two of them the deflection and CMB templates above) (helix and finite wires, adiabatic work, Clausius–Clapeyron, Schwarzschild radius, thruster specific impulse, thrust and power) is consistent. The argon-plasma density template (490–499) plugs the frequency in MHz straight into ω_p, without 2π, so its keys are (2π)² ≈ 39.5 times too small if "2.8 MHz" means an ordinary frequency (doubtful, not counted).
 
 ## Dynamic chemistry subset (`dynamic_chem.json`) and its scorer
 
