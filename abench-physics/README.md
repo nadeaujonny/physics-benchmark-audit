@@ -8,7 +8,7 @@ Source: github.com/inclusionAI/ABench, `Physics/data/Phy_A_fixed_400.csv` (400 h
 
 ## Results on the sample
 - **35 wrong keys out of 137 judged (26%; 95% CI 19–34%)** (`confirmed_key_errors.csv`). Several come from the R1 rewrite changing the problem but not the answer: 141 tilts the gauge instead of slanting the rain, 309 says "below" instead of "above", 289 reads 10×10^10 V for 1×10^10 V, 28 drops the doping, 80 keeps the answer to the other sub-question, and 390 keeps the 440 Hz tension for a 528 Hz question.
-- **19 ill-posed items** (`other_issues.csv`): missing or garbled data (376 distance, 135 γ, 386 undefined Q, 131 'van der Waals' dropped, 167 exponent), a negative distance, no unit, and two duplicated problems, one pair with different keys.
+- **17 ill-posed items**, plus 4 duplicate pairs with consistent keys (`other_issues.csv`): missing or garbled data (376 distance, 135 γ, 386 undefined Q, 131 'van der Waals' dropped, 167 exponent), a negative distance, no unit, and two duplicated problems, one pair with different keys.
 - **6 probable errors** (`probable_errors.csv`): estimation-style or convention-dependent problems where the key does not follow from the stated data.
 - Taken together, about a third of the sampled problems cannot be answered as keyed. Some of the gap between models (best 43%) and full marks is in the key, not the models.
 
