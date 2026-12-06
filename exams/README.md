@@ -75,3 +75,7 @@ All 260 Macedonian (102 physics, 158 chemistry) and 182 Albanian (46 physics, 13
 All 199 Croatian chemistry, 147 Serbian physics and 203 Serbian chemistry test questions read. Most Serbian chemistry items are translations of the Croatian state-matura items and carry the same keys. Found 17 wrong keys: 8 in Croatian chemistry, the same 8 in their Serbian copies, and 1 Serbian-only. Also 11 flawed items: 3 Serbian translation errors that make the key wrong as written, 4 garbled items, 2 that need a missing figure, 1 key stored as "@", and 1 stem with "2015λ". Serbian physics had no wrong keys. Rows are in [other_language_spot_checks.csv](other_language_spot_checks.csv).
 
 All 305 Croatian physics test questions were also read: 1 wrong key and 1 garbled item. The wrong key (thermal motion keyed to the sea breeze rather than perfume diffusion) is a translation of a Hungarian item with the same error.
+
+## Hungarian physics (2026-12-06)
+
+All 537 Hungarian physics test questions were read. They are much cleaner than the Bulgarian set: 2 wrong keys (thermal motion keyed to the sea breeze; lever work keyed "closer to the load") and 6 items broken in extraction (two stems reduced to one letter, lost fractions, options that are now identical). Many Croatian physics items are translations of these questions.
