@@ -87,3 +87,7 @@ All 66 Turkish physics and 115 Turkish chemistry test questions were also read. 
 Italian (110), Spanish (211) and French (156) physics were also read in full. Italian is clean. French has 1 more wrong key (the thermal-motion item again) and 3 broken items. Spanish has 3 translation errors that make the key wrong as written.
 
 The last two sets were then read too. German chemistry (14 test questions) has 4 wrong keys and 1 translation error. Arabic physics (47) has 10 wrong keys: 8 were already in arabic_wrong_keys.csv, and 2 are new (28a8ea2c, 28a8ea30).
+
+## Croatian, Serbian, Macedonian and Albanian biology (2026-12-06)
+
+All 920 test questions read (Croatian 242, Serbian 251, Macedonian 264, Albanian 163). Found 9 wrong keys: Macedonian 7 (e.g. ovulation keyed to FSH, twice; body temperature keyed as evidence of common descent with primates), and 2 copies of these in Albanian and Serbian. Also 3 items with no correct option, 2 with two correct options, 1 doubtful and 4 broken in extraction.
