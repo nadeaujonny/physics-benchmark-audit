@@ -17,3 +17,11 @@ Data: `TIGER-Lab/MMLU-Pro`, test split, read through the Hugging Face datasets-s
 - **10 more inherited problems**: unanswerable or ill-posed questions (missing speed of sound, missing interval, missing y1/y2, garbled text), a unit error, a typo in g, a non-relativistic key, and two keys we could not reproduce.
 
 Not checked: the 25 items that matched no source question well, items whose source answer is not a number (lists, booleans) beyond those listed, and the 6,810 MMLU and 4,083 STEM-website items.
+
+## Follow-up: the 4,083 "stemez" items (2026-12-06)
+These come from a STEM website and have no public source answers, so they were read by hand on random samples (`stemez_and_duplicates.csv`).
+- **Random sample of 40 of the 391 stemez-Physics items** (seed 20261206): 1 wrong key (9382, capacitive reactances listed in reverse order), 1 key whose exponent lost its minus sign (10037, a dust-precipitator force keyed 3.2 × 10^10 N instead of 10^-10), 1 item with two correct options (9071, the same heating value in cal/g and Btu/lb), 1 key we could not reproduce (9964), 2 minor (a duplicate option written as an expression; gauge vs absolute pressure).
+- **Random sample of 30 of the 393 Optics, Mechanics, Electromagnetics and ElectricCircuits items**: 1 item with no correct option (11849, peak energy density off by 10), 1 key wrong as printed (12223, βd printed as π/1), 2 items missing the data needed (11850 toroid cross-section; 12085 no data at all), 1 with garbled data (10082).
+- So roughly **4 in 70 sampled stemez physics items have a wrong or impossible key (6%, 95% CI 2–14%)**, and about 1 in 10 has some defect.
+- Lost minus signs: 22 stemez questions print a minus sign as `\rule{1em}{1pt}`; in several (e.g. 9179, 10187, 10321, 10037) the options then carry exponents of the wrong sign.
+- Whole-dataset screens: no item has an option identical to its keyed option. Of 357 groups of identical questions, one pair has the same options but different keys (6491 Antibiotic therapy vs 6492 Amputation).

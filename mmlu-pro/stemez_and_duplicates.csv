@@ -1,0 +1,14 @@
+question_id,src,type,mmlu_pro_key,should_be,reason
+9382,stemez-Physics,wrong key,"C: 1000, 100, 10,000 Ω","J: 10,000, 1000, 100 Ω","X_C = 1/(ωC) for C = 1 µF at ω = 100, 1000, 10,000 rad/s."
+11849,stemez-Electromagnetics,no correct option,"B: 2354 W/m², 3.1e-4","2354 W/m², 3.14e-5 J/m³","η = 188.5 Ω, S_av = ½ηH0² = 2354 W/m² (right); peak energy density εE0² = μ0H0² = 3.14e-5 J/m³, not 3.1e-4 (and the unit is J/m³, not J/m²). No option has both."
+12223,stemez-Electromagnetics,wrong key as printed,E: −j50 Ω,J: j50 Ω,"As printed βd = π/1: a half-wave line repeats the load, so Z_in = +j50 Ω. The key (−j50) is the value for βd = π/2, which the source presumably had."
+10037,stemez-Physics,garbled key,I: 3.2 × 10^10 N,3.2 × 10^-10 N,"E = 10^4 V / 10^-3 m, q = 200e: F = 3.2e-10 N. The minus signs of the exponents were lost (question prints 10^\rule{1em}{1pt}3); all options have positive exponents."
+9071,stemez-Physics,two correct options,"D: 13,520 Btu/lb",C and D,"2511 g × 4.331 °C / 1.4447 g = 7527 cal/g (option C, 7525) = 13,550 Btu/lb (option D, 13,520). Both are the same answer in different units."
+11850,stemez-Electromagnetics,missing data,D: 141.37 mH,—,"Toroid inductance needs the cross-sectional area, which is not given. The key implies 0.0314 m² (a circle of radius 10 cm, equal to the mean radius)."
+12085,stemez-Electromagnetics,missing data,F: 0.82,—,"""Calculate the change in the stored energy … as a result of inserting a dielectric slab"" with no capacitor, slab or voltage data at all."
+10082,stemez-Optics,garbled data,F,—,Energy density printed as 6.4 × 10^4 J/m³; the option values imply about 4.3e-5. Likely a lost minus sign plus another change; not answerable as printed.
+9964,stemez-Physics,key not reproducible,B: 186 ft³,—,"""Air at pressure 1.47 lb/in²"" (typo for 14.7?). Readings give 156, 164, 194 or 202 ft³; none gives 186."
+9786,stemez-Physics,duplicate option (minor),A: 8.62 × 10^2 s,A,"Option H ""1.34 × 6.42 × 102s"" is the same value written as an expression with the exponent lost."
+9065,stemez-Physics,ambiguous (minor),B: 347 K,B or H,Key treats the tire pressure 24.5 lb/in² as absolute; read as gauge pressure (usual for tires) it gives 397 K ≈ option H (400 K).
+2838,stemez-Genetics,answer in the question,A,A,"The question text ends with the worked solution (the P1 × P1 cross with genotypes and F1 ratios), which gives the answer away."
+6491,ori_mmlu-professional_medicine,duplicate keyed differently,G: Antibiotic therapy,—,"Identical question and options as 6492, which is keyed F (Amputation). At most one of the two keys can be right."
