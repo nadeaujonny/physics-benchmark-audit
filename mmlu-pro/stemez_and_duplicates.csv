@@ -14,3 +14,13 @@ question_id,src,type,mmlu_pro_key,should_be,reason
 6491,ori_mmlu-professional_medicine,duplicate keyed differently,G: Antibiotic therapy,—,"Identical question and options as 6492, which is keyed F (Amputation). At most one of the two keys can be right."
 3792,stemez-PhysicalChemistry,wrong key (likely),I: 1.571e-3,H: 3.142e-3,"Statistical-mechanics K_p for I2 ⇌ 2I at 1000 K from the given data (ν = 214.4 cm⁻¹, r = 0.2667 nm, D0 = 1.542 eV, I ground term 2P3/2 with g = 4) gives 3.16e-3. The key is exactly half of option H, as if the symmetry number σ = 2 of I2 were dropped."
 3463,stemez-Genetics,answer in the question,C,C,The question text contains the worked Punnett square (P: CCBB × ccbb … F1 × F1 gametes …).
+469,stemez-Business,wrong key,H: $950,"B: $1,000 (NNP)","Asks for the profit and NNP. Profit = 1000 − 750 − 125 − 75 = $50 (not offered); NNP by both loops is $1,000. $950 is total costs."
+411,stemez-Business,missing data,B: 1.84%,—,"Question is cut off at ""The tax rates applied to rental and sales income"", so the tax rates the answer depends on are missing."
+594,stemez-Business,ambiguous (minor),E: 10%,E or D,"Markup from $2.25 to $2.50 is 10% of the selling price or 11.1% of the original price; ""percent of the markup"" over the original price reads as 11%."
+7003,stemez-Economics,garbled key,"A: $153,846 billion",$153.846 billion,"5 weeks of $1,600 billion a year is $153.8 billion; every option is printed 1000× too large (decimal point turned into a thousands comma)."
+10402,stemez-ComputerScience,four correct options,I,"B, C, D, I","Asks for a FORTRAN subroutine that sorts ascending. Run on 3,000 random lists, options B, C (selection sort), D (bubble sort) and I all sort ascending; only A does not."
+10703,stemez-ComputerScience,two correct options,E,"E, G","First differences DX(I) = X(I+1) − X(I): option G (DO 50 I = 2, 50; DX(I−1) = X(I) − X(I−1)) computes the same 49 values as the keyed E."
+10541,stemez-ComputerScience,no consistent answer,"A: 56, 65",—,"printf(""%d%d"", x++, x) is undefined behaviour in C. The key mixes evaluation orders: left-to-right gives 56, 66 (option J), right-to-left gives 55, 65 (not offered)."
+10709,stemez-ComputerScience,no correct option,J,—,"J is right except for 10000: its 9's complement is 89999 and 10's complement 90000, which J gives in reverse order. No option has all five right."
+10581,stemez-ComputerScience,no correct option,"H: 114510_8, 100.0001_2, 57031D_16",57031E_16,"5AB_16 × F5A_16 = 1451 × 3930 = 5,702,430 = 57031E_16; the key ends in D. The other two parts of H are right."
+10440,stemez-ComputerScience,asks for two answers (minor),F,E and F,Asks for both the 15's and 16's complements; E lists the 15's complements and F (keyed) the 16's.
