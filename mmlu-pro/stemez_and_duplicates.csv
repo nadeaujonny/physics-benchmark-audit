@@ -12,3 +12,5 @@ question_id,src,type,mmlu_pro_key,should_be,reason
 9065,stemez-Physics,ambiguous (minor),B: 347 K,B or H,Key treats the tire pressure 24.5 lb/in² as absolute; read as gauge pressure (usual for tires) it gives 397 K ≈ option H (400 K).
 2838,stemez-Genetics,answer in the question,A,A,"The question text ends with the worked solution (the P1 × P1 cross with genotypes and F1 ratios), which gives the answer away."
 6491,ori_mmlu-professional_medicine,duplicate keyed differently,G: Antibiotic therapy,—,"Identical question and options as 6492, which is keyed F (Amputation). At most one of the two keys can be right."
+3792,stemez-PhysicalChemistry,wrong key (likely),I: 1.571e-3,H: 3.142e-3,"Statistical-mechanics K_p for I2 ⇌ 2I at 1000 K from the given data (ν = 214.4 cm⁻¹, r = 0.2667 nm, D0 = 1.542 eV, I ground term 2P3/2 with g = 4) gives 3.16e-3. The key is exactly half of option H, as if the symmetry number σ = 2 of I2 were dropped."
+3463,stemez-Genetics,answer in the question,C,C,The question text contains the worked Punnett square (P: CCBB × ccbb … F1 × F1 gametes …).
