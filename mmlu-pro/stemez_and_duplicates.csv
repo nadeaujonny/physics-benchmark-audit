@@ -24,3 +24,7 @@ question_id,src,type,mmlu_pro_key,should_be,reason
 10709,stemez-ComputerScience,no correct option,J,—,"J is right except for 10000: its 9's complement is 89999 and 10's complement 90000, which J gives in reverse order. No option has all five right."
 10581,stemez-ComputerScience,no correct option,"H: 114510_8, 100.0001_2, 57031D_16",57031E_16,"5AB_16 × F5A_16 = 1451 × 3930 = 5,702,430 = 57031E_16; the key ends in D. The other two parts of H are right."
 10440,stemez-ComputerScience,asks for two answers (minor),F,E and F,Asks for both the 15's and 16's complements; E lists the 15's complements and F (keyed) the 16's.
+11958,stemez-ElectronicCommunications,no correct option,B: .000037,.0000037,P(4 aces as first 4 cards) = 24/(52·51·50·49) = 3.69e-6; the key is 10× too large and no option has 0.0000037.
+12157,stemez-ElectricalMachines,key not reproducible,J: 92.0%,92.8% (not offered),"Long-shunt compound generator: output 184 kW; losses: armature 812²·0.007 = 4,615 W, series field 812²·0.002 = 1,319 W, shunt field 230·12 = 2,760 W, stray 5,500 W → η = 92.8%."
+11353,stemez-ElectronicCommunications,order swapped (minor),"A: 20 kHz, 40 kHz","40 kHz, 20 kHz","Asks for the carrier swing, then the deviation: swing 40 kHz, deviation 20 kHz (80% of 25 kHz). The keyed option lists them the other way round."
+11527,stemez-ElectricalMachines,missing data (minor),C,—,"Harmonic emf ratios depend on the winding pitch and distribution factors, which the question does not give."

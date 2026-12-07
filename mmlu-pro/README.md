@@ -27,6 +27,7 @@ These come from a STEM website and have no public source answers, so they were r
 - **Random sample of 40 of the 498 Biology and Genetics items**: no wrong keys. One more question (3463) contains its own worked solution.
 - **Random sample of 40 of the 560 Business items**: 1 wrong key (469, keyed total costs as NNP), 1 question cut off before its data (411), 1 ambiguous percent base (594).
 - **Random sample of 40 of the 400 Economics items**: 1 key printed 1000× too large (7003; all options share the slip).
+- **Random sample of 30 of the 217 ElectricalMachines and ElectronicCommunications items**: 1 key 10× too large with no correct option (11958, four aces), 1 key we could not reproduce (12157, generator efficiency 92.8% vs keyed 92.0%), 2 minor.
 - **Random sample of 30 of the 60 ComputerScience items**: the worst subject. 3 keys with no correct option (10709 swaps two values; 10581 has the last hex digit wrong; 10541 is undefined behaviour and the key matches no evaluation order), 1 item with four correct options (10402: four of the FORTRAN sort routines sort correctly, checked by running them), 1 with two correct (10703), 1 that asks for two answers given in separate options (10440).
 
 | Sample | Items read | Wrong or impossible key | Two or more correct options |
@@ -38,6 +39,7 @@ These come from a STEM website and have no public source answers, so they were r
 | Business | 40 | 1 | 0 |
 | Economics | 40 | 1 | 0 |
 | ComputerScience | 30 | 3 | 2 |
-| **Total** | **260** | **10 (3.8%)** | **3** |
+| ElectricalMachines, ElectronicCommunications | 30 | 1 | 0 |
+| **Total** | **290** | **11 (3.8%)** | **3** |
 - Lost minus signs: 22 stemez questions print a minus sign as `\rule{1em}{1pt}`; in several (e.g. 9179, 10187, 10321, 10037) the options then carry exponents of the wrong sign.
 - Whole-dataset screens: no item has an option identical to its keyed option. Of 357 groups of identical questions, one pair has the same options but different keys (6491 Antibiotic therapy vs 6492 Amputation).
