@@ -15,3 +15,5 @@ We looked up the 141 MMLU test problems in `../mmlu/all_issues_by_subject.csv` (
 So each translation multiplies the known MMLU errors by its number of languages. Fixing the English key once and propagating the index would fix them everywhere. Reasons and correct answers are in `../mmlu/` (reported at aryopg/mmlu-redux#9).
 
 `carried_over.csv`: one row per problem with the key in each copy, the Global-MMLU annotation flag and Lite membership.
+
+Reported for MMMLU at [openai/simple-evals#143](https://github.com/openai/simple-evals/issues/143). Global-MMLU has no public GitHub repository, and its Hugging Face discussions need a CAPTCHA, so it is not reported separately.
