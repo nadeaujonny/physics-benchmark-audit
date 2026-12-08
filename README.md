@@ -22,7 +22,7 @@ Corrections for eight public physics and science benchmarks used to evaluate lan
 
 **Jais 3 "verified" benchmarks (added 2026-12-08):** the LLM-judge audit behind IFM's verified Arabic benchmarks removed 181 of our 205 ArabicMMLU errors (88%) but only 2 of our 87 MMLU-ProX errors. See [jais3-verified/](jais3-verified/); reported as [gen-eval-arabic#2](https://github.com/ifm-ai/gen-eval-arabic/issues/2).
 
-**All findings in one table (added 2026-12-08):** [errata/benchmark_errata.csv](errata/benchmark_errata.csv), 2,864 problems in 24 benchmarks, 1,998 of which change scoring, with a common schema.
+**All findings in one table (added 2026-12-08):** [errata/benchmark_errata.csv](errata/benchmark_errata.csv), 2,928 problems in 24 benchmarks, 2,061 of which change scoring, with a common schema.
 
 **Multilingual MMLU (added 2026-12-08):** all 141 MMLU problems we found are still in OpenAI's MMMLU (14 languages) and Cohere's Global-MMLU (42 languages) with the same keys; 5 are in Global-MMLU-Lite. See [mmlu-multilingual/](mmlu-multilingual/); reported as [simple-evals#143](https://github.com/openai/simple-evals/issues/143).
 

@@ -1,15 +1,15 @@
 benchmark,doubtful,multiple_correct,no_correct_option,other_defect,unanswerable_or_flawed,wrong_key,total,affects_scoring
 EXAMS,6,14,9,67,54,579,729,602
 IndoMMLU,33,15,61,2,24,351,486,427
+CMMLU,1,23,14,53,1,196,288,233
 UGPhysics,0,0,0,197,34,57,288,57
-CMMLU,1,23,14,53,1,133,225,170
 ABench-Physics,23,4,0,58,3,132,220,136
 ArabicMMLU,0,2,18,1,0,186,207,206
 MMLU,19,12,15,16,21,58,141,85
 MMLU-Pro,8,5,37,13,10,15,88,57
 UGMathBench,0,5,55,2,24,0,86,60
 PHYSICS,0,1,0,37,3,16,57,17
-PhysReason,0,0,0,52,0,3,55,3
+PhysReason,0,0,0,53,0,3,56,3
 AGIEval,0,2,12,26,0,10,50,24
 SciEval,1,0,8,3,23,13,48,21
 BIG-bench,1,18,0,0,0,19,38,37
