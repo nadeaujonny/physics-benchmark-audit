@@ -1,0 +1,293 @@
+benchmark,id (ArabicMMLU ID / MMLU-Pro question_id_src),our finding,our file,in IFM verified copy
+ArabicMMLU,88,wrong (dup conflict),duplicate_conflicts.csv,removed
+ArabicMMLU,468,wrong (dup conflict),duplicate_conflicts.csv,removed
+ArabicMMLU,1876,wrong,natural_science_issues.csv,kept
+ArabicMMLU,1878,wrong,natural_science_issues.csv,removed
+ArabicMMLU,1882,wrong,natural_science_issues.csv,removed
+ArabicMMLU,1894,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2000,wrong,natural_science_issues.csv,kept
+ArabicMMLU,2021,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2041,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2050,no_correct,natural_science_issues.csv,kept
+ArabicMMLU,2100,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2145,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2166,wrong,natural_science_issues.csv,kept
+ArabicMMLU,2181,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2205,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2234,no_correct,natural_science_issues.csv,removed
+ArabicMMLU,2239,no_correct,natural_science_issues.csv,removed
+ArabicMMLU,2259,no_correct,natural_science_issues.csv,removed
+ArabicMMLU,2304,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2317,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2334,wrong,natural_science_issues.csv,removed
+ArabicMMLU,2347,wrong,natural_science_issues.csv,removed
+ArabicMMLU,3379,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3380,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3394,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3406,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3407,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3410,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3411,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3412,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3414,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3415,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,3425,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,4631,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,4632,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,4963,wrong,physics_issues.csv,removed
+ArabicMMLU,4964,wrong,physics_issues.csv,removed
+ArabicMMLU,4965,wrong,physics_issues.csv,removed
+ArabicMMLU,4967,wrong,physics_issues.csv,removed
+ArabicMMLU,4968,wrong,physics_issues.csv,removed
+ArabicMMLU,4981,wrong,physics_issues.csv,removed
+ArabicMMLU,4991,wrong,physics_issues.csv,removed
+ArabicMMLU,4992,wrong,physics_issues.csv,removed
+ArabicMMLU,4993,wrong,physics_issues.csv,removed
+ArabicMMLU,4994,wrong,physics_issues.csv,removed
+ArabicMMLU,5001,wrong,natural_science_issues.csv,removed
+ArabicMMLU,5006,no_correct,physics_issues.csv,kept
+ArabicMMLU,5007,no_correct,physics_issues.csv,removed
+ArabicMMLU,5017,no_correct,physics_issues.csv,kept
+ArabicMMLU,5024,wrong,physics_issues.csv,removed
+ArabicMMLU,5026,wrong,physics_issues.csv,removed
+ArabicMMLU,5058,wrong,physics_issues.csv,kept
+ArabicMMLU,5061,wrong,physics_issues.csv,removed
+ArabicMMLU,5065,wrong,physics_issues.csv,kept
+ArabicMMLU,5090,wrong,physics_issues.csv,removed
+ArabicMMLU,5093,wrong,physics_issues.csv,removed
+ArabicMMLU,5123,wrong,physics_issues.csv,removed
+ArabicMMLU,5130,wrong,physics_issues.csv,removed
+ArabicMMLU,5218,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5219,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5220,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5221,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5222,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5223,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5226,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5227,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5229,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5232,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5234,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5237,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5239,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5241,wrong,exams_derived_humanities_issues.csv,kept
+ArabicMMLU,5250,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5252,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5253,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5255,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5258,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5260,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5261,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5262,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5263,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5264,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5265,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5267,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5269,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5277,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5278,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5283,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5287,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5288,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5289,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5291,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5292,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5293,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5294,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5295,wrong,exams_derived_humanities_issues.csv,kept
+ArabicMMLU,5296,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5297,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5298,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5299,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5300,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5302,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5303,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5306,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,5310,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,7300,wrong,computer_science_issues.csv,removed
+ArabicMMLU,7361,wrong,computer_science_issues.csv,removed
+ArabicMMLU,7364,wrong,computer_science_issues.csv,removed
+ArabicMMLU,7408,wrong,computer_science_issues.csv,removed
+ArabicMMLU,7492,wrong,computer_science_issues.csv,removed
+ArabicMMLU,7505,wrong,computer_science_issues.csv,removed
+ArabicMMLU,7521,wrong,computer_science_issues.csv,removed
+ArabicMMLU,7732,wrong,computer_science_issues.csv,removed
+ArabicMMLU,8460,wrong (dup conflict),duplicate_conflicts.csv,removed
+ArabicMMLU,8776,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8778,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8779,wrong,exams_derived_humanities_issues.csv,kept
+ArabicMMLU,8780,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8781,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8784,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8787,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8816,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8824,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8826,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8828,wrong,exams_derived_humanities_issues.csv,kept
+ArabicMMLU,8829,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8831,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8848,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,8850,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,9213,wrong,math_issues.csv,removed
+ArabicMMLU,9255,no_correct,math_issues.csv,kept
+ArabicMMLU,9267,wrong,math_issues.csv,removed
+ArabicMMLU,9272,garbled,math_issues.csv,removed
+ArabicMMLU,9293,no_correct,math_issues.csv,removed
+ArabicMMLU,9329,wrong,math_issues.csv,removed
+ArabicMMLU,9335,no_correct,math_issues.csv,kept
+ArabicMMLU,9363,wrong,math_issues.csv,removed
+ArabicMMLU,9391,wrong,math_issues.csv,removed
+ArabicMMLU,9400,no_correct,math_issues.csv,kept
+ArabicMMLU,9421,wrong,math_issues.csv,removed
+ArabicMMLU,9448,no_correct,math_issues.csv,kept
+ArabicMMLU,9519,no_correct,math_issues.csv,kept
+ArabicMMLU,9544,no_correct,math_issues.csv,kept
+ArabicMMLU,9545,no_correct,math_issues.csv,kept
+ArabicMMLU,9546,two_correct,math_issues.csv,removed
+ArabicMMLU,9576,two_correct,math_issues.csv,kept
+ArabicMMLU,9600,wrong,biology_issues.csv,removed
+ArabicMMLU,9601,wrong,biology_issues.csv,removed
+ArabicMMLU,9603,wrong,biology_issues.csv,removed
+ArabicMMLU,9604,wrong,biology_issues.csv,removed
+ArabicMMLU,9606,wrong,biology_issues.csv,removed
+ArabicMMLU,9613,wrong,biology_issues.csv,removed
+ArabicMMLU,9614,wrong,biology_issues.csv,removed
+ArabicMMLU,9615,wrong,biology_issues.csv,removed
+ArabicMMLU,9617,wrong,biology_issues.csv,removed
+ArabicMMLU,9618,wrong,biology_issues.csv,removed
+ArabicMMLU,9619,wrong,biology_issues.csv,removed
+ArabicMMLU,9621,wrong,biology_issues.csv,removed
+ArabicMMLU,9624,wrong,biology_issues.csv,removed
+ArabicMMLU,9625,wrong,biology_issues.csv,removed
+ArabicMMLU,9626,wrong,biology_issues.csv,removed
+ArabicMMLU,9627,wrong,biology_issues.csv,removed
+ArabicMMLU,9628,wrong,biology_issues.csv,removed
+ArabicMMLU,9629,wrong,biology_issues.csv,removed
+ArabicMMLU,9630,wrong,biology_issues.csv,removed
+ArabicMMLU,9632,wrong,biology_issues.csv,kept
+ArabicMMLU,9633,wrong,biology_issues.csv,removed
+ArabicMMLU,9634,wrong,biology_issues.csv,removed
+ArabicMMLU,9635,wrong,biology_issues.csv,kept
+ArabicMMLU,9837,wrong,biology_issues.csv,kept
+ArabicMMLU,9839,wrong,biology_issues.csv,removed
+ArabicMMLU,9842,no_correct,biology_issues.csv,removed
+ArabicMMLU,9843,wrong,biology_issues.csv,removed
+ArabicMMLU,9847,wrong,biology_issues.csv,removed
+ArabicMMLU,9858,wrong,biology_issues.csv,removed
+ArabicMMLU,9862,wrong,biology_issues.csv,removed
+ArabicMMLU,9868,wrong,biology_issues.csv,removed
+ArabicMMLU,9876,wrong,biology_issues.csv,removed
+ArabicMMLU,9907,wrong,biology_issues.csv,removed
+ArabicMMLU,9922,wrong,biology_issues.csv,removed
+ArabicMMLU,9996,no_correct,biology_issues.csv,removed
+ArabicMMLU,10045,no_correct,biology_issues.csv,kept
+ArabicMMLU,12650,wrong (dup conflict),duplicate_conflicts.csv,removed
+ArabicMMLU,12667,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12691,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12696,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12697,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12698,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12699,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12700,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12702,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12703,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12707,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12708,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12709,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12711,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12718,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12723,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12726,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12727,wrong (dup conflict),duplicate_conflicts.csv,removed
+ArabicMMLU,12732,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,12741,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,14562,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,14563,wrong,exams_derived_humanities_issues.csv,removed
+ArabicMMLU,14564,wrong,exams_derived_humanities_issues.csv,removed
+MMLU-ProX (ar),411,missing data,../mmlu-pro/,kept
+MMLU-ProX (ar),469,wrong key,../mmlu-pro/,kept
+MMLU-ProX (ar),574,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),594,ambiguous (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),833,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),2237,answer in the question (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),2838,answer in the question,../mmlu-pro/,kept
+MMLU-ProX (ar),3463,answer in the question,../mmlu-pro/,kept
+MMLU-ProX (ar),3566,two answers (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),3638,non-relativistic key (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),3658,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),3730,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),3792,wrong key (likely),../mmlu-pro/,kept
+MMLU-ProX (ar),3816,typo (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),3899,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),3917,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),4101,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),4103,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),4173,key not reproducible (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),4182,wrong key (inherited from source),../mmlu-pro/,kept
+MMLU-ProX (ar),4272,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),4355,no correct option (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),7003,garbled key,../mmlu-pro/,kept
+MMLU-ProX (ar),7758,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),7869,wrong key (inherited from source),../mmlu-pro/,kept
+MMLU-ProX (ar),7873,key not reproducible (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),8000,no correct option (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),8078,wrong key (inherited from source),../mmlu-pro/,kept
+MMLU-ProX (ar),8099,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8211,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8300,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8310,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8316,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8318,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8412,wrong key (inherited from source),../mmlu-pro/,kept
+MMLU-ProX (ar),8419,wrong key (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),8431,ill-posed (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),8510,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8514,ill-posed (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),8536,no correct option (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),8630,wrong key (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),8738,wrong key (inherited from source),../mmlu-pro/,kept
+MMLU-ProX (ar),8762,wrong key (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),8933,wrong key (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),8936,ill-posed (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),8938,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8944,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),8955,no correct option (introduced),../mmlu-pro/,kept
+MMLU-ProX (ar),9065,ambiguous (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),9071,two correct options,../mmlu-pro/,kept
+MMLU-ProX (ar),9137,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),9327,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),9373,unit (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),9382,wrong key,../mmlu-pro/,kept
+MMLU-ProX (ar),9786,duplicate option (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),9838,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),9841,unanswerable (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),9950,wrong key? (inherited),../mmlu-pro/,kept
+MMLU-ProX (ar),9951,wrong key (inherited from source),../mmlu-pro/,kept
+MMLU-ProX (ar),9964,key not reproducible,../mmlu-pro/,kept
+MMLU-ProX (ar),10037,garbled key,../mmlu-pro/,kept
+MMLU-ProX (ar),10066,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),10082,garbled data,../mmlu-pro/,kept
+MMLU-ProX (ar),10226,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),10267,"wrong key, no correct option (inherited from source)",../mmlu-pro/,kept
+MMLU-ProX (ar),10402,four correct options,../mmlu-pro/,kept
+MMLU-ProX (ar),10440,asks for two answers (minor),../mmlu-pro/,removed
+MMLU-ProX (ar),10541,no consistent answer,../mmlu-pro/,kept
+MMLU-ProX (ar),10581,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),10703,two correct options,../mmlu-pro/,kept
+MMLU-ProX (ar),10709,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),11353,order swapped (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),11410,missing data,../mmlu-pro/,kept
+MMLU-ProX (ar),11527,missing data (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),11534,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),11747,missing data,../mmlu-pro/,kept
+MMLU-ProX (ar),11755,key not reproducible,../mmlu-pro/,kept
+MMLU-ProX (ar),11758,no correct option,../mmlu-pro/,removed
+MMLU-ProX (ar),11849,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),11850,missing data,../mmlu-pro/,kept
+MMLU-ProX (ar),11947,key not reproducible,../mmlu-pro/,kept
+MMLU-ProX (ar),11958,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),12085,missing data,../mmlu-pro/,kept
+MMLU-ProX (ar),12157,key not reproducible,../mmlu-pro/,kept
+MMLU-ProX (ar),12171,no correct option (minor),../mmlu-pro/,kept
+MMLU-ProX (ar),12176,no correct option,../mmlu-pro/,kept
+MMLU-ProX (ar),12223,wrong key as printed,../mmlu-pro/,kept
