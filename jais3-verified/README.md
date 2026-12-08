@@ -14,3 +14,5 @@ Their audit was released (2026-11-11) before ours of the same benchmarks were po
 - Our lists are not complete, so these numbers measure recall on known errors, not the audit's precision. Whether their other ~580 ArabicMMLU removals are real defects was not checked.
 
 Sources of our findings: `../arabicmmlu/` (mbzuai-nlp/ArabicMMLU#3) and `../mmlu-prox/` (weihao1115/MMLU-ProX#5).
+
+Reported as [ifm-ai/gen-eval-arabic#2](https://github.com/ifm-ai/gen-eval-arabic/issues/2) (the Jais 3 evaluation framework).
