@@ -12,3 +12,5 @@ Checked 2026-12-08 against the English test split (via the Hugging Face datasets
 - **MMLU-ProX-Lite** (658 questions per language) contains 4 of them: 9382 (wrong key), 11958 (no correct option), 10703 (two correct options), 3463 (answer in the question).
 
 Reasons and correct values for each item are in `../mmlu-pro/issues.csv` and `../mmlu-pro/stemez_and_duplicates.csv`.
+
+Reported as [weihao1115/MMLU-ProX#5](https://github.com/weihao1115/MMLU-ProX/issues/5).
