@@ -28,7 +28,7 @@ configs:
 
 **2,864 problems in 24 public LLM evaluation benchmarks, each found and checked by hand**: wrong answer keys, questions with no correct option or more than one, and questions that cannot be answered as written. **1,998 of them change how a model is scored** (1,653 wrong keys, 239 with no correct option, 106 with two or more correct options).
 
-Every row says what the benchmark keys, what the answer should be where there is one, and why (a worked calculation or the fact that settles it). Each finding was reported to the benchmark's maintainers; the `reported_at` column links the issue.
+Every row says what the benchmark keys, what the answer should be where there is one, and why (a worked calculation or the fact that settles it). The findings for 23 of the 24 benchmarks were reported to their maintainers; the `reported_at` column links the issue.
 
 ## How the items were found
 Questions were read and answered by hand. Calculation questions were recomputed in code. Automated screens (arithmetic re-checks, unit checks, duplicate-question comparisons, cross-benchmark answer matching) only produced candidates, and every candidate was then checked by hand. Random samples were drawn for subjects too large to read in full. The audit notes, samples and scripts are at https://github.com/nadeaujonny/physics-benchmark-audit.
