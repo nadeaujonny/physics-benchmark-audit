@@ -26,7 +26,7 @@ configs:
 
 # Benchmark Errata
 
-**2,928 problems in 24 public LLM evaluation benchmarks, each found and checked by hand**: wrong answer keys, questions with no correct option or more than one, and questions that cannot be answered as written. **2,061 of them change how a model is scored** (1,716 wrong keys, 239 with no correct option, 106 with two or more correct options).
+**2,928 problems in 24 public LLM evaluation benchmarks, each found and checked by hand**: wrong answer keys, questions with no correct option or more than one, and questions that cannot be answered as written. **2,058 of them change how a model is scored** (1,714 wrong keys, 238 with no correct option, 106 with two or more correct options).
 
 Every row says what the benchmark keys, what the answer should be where there is one, and why (a worked calculation or the fact that settles it). The findings for 23 of the 24 benchmarks were reported to their maintainers; the `reported_at` column links the issue.
 
@@ -51,7 +51,7 @@ Questions were read and answered by hand. Calculation questions were recomputed 
 | UGPhysics | 288 | 57 | 57 | 0 | 0 | 34 | 0 | 197 |
 | ABench-Physics | 220 | 136 | 132 | 0 | 4 | 3 | 23 | 58 |
 | ArabicMMLU | 207 | 206 | 186 | 18 | 2 | 0 | 0 | 1 |
-| MMLU | 141 | 85 | 58 | 15 | 12 | 21 | 19 | 16 |
+| MMLU | 141 | 82 | 56 | 14 | 12 | 21 | 22 | 16 |
 | MMLU-Pro | 88 | 57 | 15 | 37 | 5 | 10 | 8 | 13 |
 | UGMathBench | 86 | 60 | 0 | 55 | 5 | 24 | 0 | 2 |
 | PHYSICS | 57 | 17 | 16 | 0 | 1 | 3 | 0 | 37 |
