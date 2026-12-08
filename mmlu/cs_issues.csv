@@ -1,6 +1,6 @@
 subject,test_index,type,key,should_be,reason,mmlu_redux_2_status
 high_school_computer_science,66,wrong key,D,C,Algorithm II (start from the first value) always works; Algorithm I (start from -1) fails only when every value is below -1. D (neither works with mixed signs) is false.,Redux: ok
-high_school_computer_science,9,wrong key as written,B (abcd),C (Error),"'print tuple[0]' is Python 2 syntax; in Python 3, as the stem specifies, it is a SyntaxError.",Redux: ok
-high_school_computer_science,41,wrong key as written,"C ([786, 2.23])",D (None of the above),"'print list[1:3]' is Python 2 syntax; Python 3 raises SyntaxError, which is not among A-C.",Redux: ok
+high_school_computer_science,9,doubtful (re-checked 2026-12-08),B (abcd),C (Error),"flawed wording (Python 2 print under ""Python 3""); keyed answer is the intended one. 'print tuple[0]' is Python 2 syntax; in Python 3, as the stem specifies, it is a SyntaxError.",Redux: ok
+high_school_computer_science,41,doubtful (re-checked 2026-12-08),"C ([786, 2.23])",D (None of the above),"flawed wording (Python 2 print under ""Python 3""); keyed answer is the intended one. 'print list[1:3]' is Python 2 syntax; Python 3 raises SyntaxError, which is not among A-C.",Redux: ok
 high_school_computer_science,10,missing context,B,-,"Refers to 'the upgraded system', which is never described (the AP CSP scenario text is missing).",Redux: ok
 high_school_computer_science,64,missing context,A,-,Same missing 'upgraded system' scenario as item 10.,Redux: ok
