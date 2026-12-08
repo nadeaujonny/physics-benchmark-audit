@@ -1,0 +1,90 @@
+mmlu_pro_id,mmlu_prox_id,src,problem_in_mmlu_pro,state_in_mmlu_prox_en,status
+411,408,stemez-Business,missing data,identical to MMLU-Pro,still present
+469,465,stemez-Business,wrong key,identical to MMLU-Pro,still present
+574,569,theoremQA-Finance,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+594,589,stemez-Business,ambiguous (minor),identical to MMLU-Pro,still present
+833,826,theoremQA-Finance,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+2237,2065,stemez-Psychology,answer in the question (minor),whitespace/spacing cleaned only,still present
+2838,2648,stemez-Genetics,answer in the question,whitespace/spacing cleaned only,still present
+3463,3270,stemez-Genetics,answer in the question,whitespace/spacing cleaned only,still present
+3566,3373,stemez-OrganicChemistry,two answers (minor),identical to MMLU-Pro,still present
+3638,3445,scibench-matter,non-relativistic key (inherited),identical to MMLU-Pro,still present
+3658,3465,stemez-OrganicChemistry,no correct option,whitespace/spacing cleaned only,still present
+3730,3535,scibench-matter,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+3792,3597,stemez-PhysicalChemistry,wrong key (likely),identical to MMLU-Pro,still present
+3816,3621,scibench-matter,typo (inherited),identical to MMLU-Pro,still present
+3899,3704,scibench-matter,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+3917,3722,stemez-OrganicChemistry,no correct option,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+4101,3903,scibench-atkins,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+4103,3905,scibench-atkins,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+4173,3975,scibench-matter,key not reproducible (inherited),identical to MMLU-Pro,still present
+4182,3984,scibench-atkins,wrong key (inherited from source),identical to MMLU-Pro,still present
+4272,4073,scibench-atkins,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+4355,4156,scibench-chemmc,no correct option (introduced),identical to MMLU-Pro,still present
+6491,6192,ori_mmlu-professional_medicine,duplicate keyed differently,"identical; key changed G→F (Amputation), matching the original MMLU key",resolved
+6492,—,ori_mmlu-professional_medicine,duplicate keyed differently,"dropped; kept 6491 re-keyed to F (Amputation), the original MMLU key",resolved
+7003,6632,stemez-Economics,garbled key,whitespace/spacing cleaned only,still present
+7758,7372,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+7869,7483,theoremQA-Math,wrong key (inherited from source),identical to MMLU-Pro,still present
+7873,7487,theoremQA-Math,key not reproducible (inherited),identical to MMLU-Pro,still present
+8000,7614,scibench-stat,no correct option (introduced),identical to MMLU-Pro,still present
+8078,7691,theoremQA-Math,wrong key (inherited from source),identical to MMLU-Pro,still present
+8099,7712,scibench-stat,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8211,7823,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8300,7911,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8310,7921,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8316,7927,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8318,7929,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8412,8022,theoremQA-Math,wrong key (inherited from source),identical to MMLU-Pro,still present
+8419,8029,theoremQA-Math,wrong key (introduced),identical to MMLU-Pro,still present
+8431,8041,scibench-stat,ill-posed (inherited),identical to MMLU-Pro,still present
+8510,8120,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8514,8124,theoremQA-Math,ill-posed (inherited),identical to MMLU-Pro,still present
+8536,8146,scibench-stat,no correct option (introduced),identical to MMLU-Pro,still present
+8630,8240,scibench-calculus,wrong key (introduced),identical to MMLU-Pro,still present
+8738,8347,theoremQA-Math,wrong key (inherited from source),identical to MMLU-Pro,still present
+8762,8371,scibench-calculus,wrong key (introduced),identical to MMLU-Pro,still present
+8933,8541,theoremQA-Math,wrong key (introduced),identical to MMLU-Pro,still present
+8936,8544,theoremQA-Math,ill-posed (inherited),identical to MMLU-Pro,still present
+8938,8546,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8944,8552,theoremQA-Math,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+8955,8563,theoremQA-Math,no correct option (introduced),identical to MMLU-Pro,still present
+9065,8673,stemez-Physics,ambiguous (minor),identical to MMLU-Pro,still present
+9071,8679,stemez-Physics,two correct options,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+9137,8745,scibench-class,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+9327,8935,theoremQA-Physics,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+9373,8981,scibench-fund,unit (inherited),identical to MMLU-Pro,still present
+9382,8990,stemez-Physics,wrong key,identical to MMLU-Pro,still present
+9786,9393,stemez-Physics,duplicate option (minor),identical to MMLU-Pro,still present
+9838,9444,theoremQA-Physics,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+9841,9447,theoremQA-Physics,unanswerable (inherited),identical to MMLU-Pro,still present
+9950,9554,theoremQA-Physics,wrong key? (inherited),identical to MMLU-Pro,still present
+9951,9555,theoremQA-Physics,wrong key (inherited from source),identical to MMLU-Pro,still present
+9964,9567,stemez-Physics,key not reproducible,identical to MMLU-Pro,still present
+10037,9640,stemez-Physics,garbled key,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+10066,9668,theoremQA-Physics,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+10082,9684,stemez-Optics,garbled data,identical to MMLU-Pro,still present
+10226,9823,scibench-thermo,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+10267,9863,theoremQA-Physics,"wrong key, no correct option (inherited from source)",identical to MMLU-Pro,still present
+10402,9995,stemez-ComputerScience,four correct options,identical to MMLU-Pro,still present
+10440,10032,stemez-ComputerScience,asks for two answers (minor),whitespace/spacing cleaned only,still present
+10541,10132,stemez-ComputerScience,no consistent answer,whitespace/spacing cleaned only,still present
+10581,10172,stemez-ComputerScience,no correct option,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+10703,10290,stemez-ComputerScience,two correct options,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+10709,10296,stemez-ComputerScience,no correct option,whitespace/spacing cleaned only,still present
+11353,10928,stemez-ElectronicCommunications,order swapped (minor),identical to MMLU-Pro,still present
+11410,10984,stemez-MachineDesign,missing data,whitespace/spacing cleaned only,still present
+11527,11100,stemez-ElectricalMachines,missing data (minor),whitespace/spacing cleaned only,still present
+11534,11107,stemez-HeatTransfer,no correct option,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+11747,11320,stemez-Thermodynamics,missing data,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+11755,11328,stemez-FluidMechanics,key not reproducible,whitespace/spacing cleaned only,still present
+11758,11331,stemez-FluidMechanics,no correct option,identical to MMLU-Pro,still present
+11849,11422,stemez-Electromagnetics,no correct option,identical to MMLU-Pro,still present
+11850,11423,stemez-Electromagnetics,missing data,whitespace/spacing cleaned only,still present
+11947,11519,stemez-MachineDesign,key not reproducible,"cosmetic edit only (hyphenation, option numbering, a comma)",still present
+11958,11530,stemez-ElectronicCommunications,no correct option,identical to MMLU-Pro,still present
+12085,11657,stemez-Electromagnetics,missing data,identical to MMLU-Pro,still present
+12157,11729,stemez-ElectricalMachines,key not reproducible,identical to MMLU-Pro,still present
+12171,11743,stemez-HeatTransfer,no correct option (minor),identical to MMLU-Pro,still present
+12176,11748,stemez-MachineDesign,no correct option,identical to MMLU-Pro,still present
+12223,11795,stemez-Electromagnetics,wrong key as printed,identical to MMLU-Pro,still present
