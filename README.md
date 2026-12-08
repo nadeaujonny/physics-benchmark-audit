@@ -22,6 +22,8 @@ Corrections for eight public physics and science benchmarks used to evaluate lan
 
 **Jais 3 "verified" benchmarks (added 2026-12-08):** the LLM-judge audit behind IFM's verified Arabic benchmarks removed 181 of our 205 ArabicMMLU errors (88%) but only 2 of our 87 MMLU-ProX errors. See [jais3-verified/](jais3-verified/); reported as [gen-eval-arabic#2](https://github.com/ifm-ai/gen-eval-arabic/issues/2).
 
+**All findings in one table (added 2026-12-08):** [errata/benchmark_errata.csv](errata/benchmark_errata.csv), 2,864 problems in 24 benchmarks, 1,998 of which change scoring, with a common schema.
+
 **Multilingual MMLU (added 2026-12-08):** all 141 MMLU problems we found are still in OpenAI's MMMLU (14 languages) and Cohere's Global-MMLU (42 languages) with the same keys; 5 are in Global-MMLU-Lite. See [mmlu-multilingual/](mmlu-multilingual/); reported as [simple-evals#143](https://github.com/openai/simple-evals/issues/143).
 
 **MMLU STEM subjects (added 2026-12-06):** 3,888 test questions of MMLU science, math, computing, medical and nutrition subjects read by hand, including every virology, anatomy, college-medicine, nutrition and clinical-knowledge item outside the Redux sample, and compared with MMLU-Redux 2.0: 87 problems Redux does not flag (41 wrong keys, 11 with no or two correct options, 35 other), e.g. a conceptual-physics item claiming ice slush makes water denser, an NMR item keyed to the reverse of its own statement, 14 + (−71) keyed 57, and ozone destruction keyed as a biotic factor. See [mmlu/](mmlu/); reported as [mmlu-redux#9](https://github.com/aryopg/mmlu-redux/issues/9).
