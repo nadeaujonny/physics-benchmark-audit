@@ -1,0 +1,142 @@
+subject,test_index,type,mmlu_key,should_be,"global_mmlu_key (en, fr, sw)","mmmlu_key (FR_FR, ZH_CN)",global_mmlu_annotated,in_global_mmlu_lite,details_in
+anatomy,55,wrong key,D (downward),B (outward),same,same,no,no,other_issues.csv
+anatomy,107,doubtful,D (ligaments and articular discs),C (capsule and ligaments),same,same,yes,no,other_issues.csv
+astronomy,4,wrong key,"D (""A and D"")",A,same,same,no,no,physical_science_issues.csv
+clinical_knowledge,54,bad options,D,30:2,same,same,yes,no,nutrition_clinical_issues.csv
+clinical_knowledge,172,doubtful,B,—,same,same,no,no,nutrition_clinical_issues.csv
+clinical_knowledge,253,doubtful,B,—,same,same,no,no,nutrition_clinical_issues.csv
+college_biology,45,two answers,D,A or D,same,same,no,no,biology_issues.csv
+college_chemistry,10,wrong key,D (11.30 ppm),A (3.02 ppm),same,same,no,no,physical_science_issues.csv
+college_mathematics,18,wrong key,"D (I, II, and III)",B (III only),same,same,no,no,math_issues.csv
+college_mathematics,54,two correct options,A (4),A or D (12),same,same,yes,no,math_issues.csv
+college_medicine,26,no correct option,C (924 Hz),none,same,same,no,no,other_issues.csv
+college_medicine,88,wrong key,C (paranoid),B (narcissistic),same,same,no,no,other_issues.csv
+college_medicine,97,wrong key,A (first test is always harder),D (critiques his study methods),same,same,yes,no,other_issues.csv
+college_medicine,129,doubtful,D (hide snack food),C (rubber-band punishment),same,same,no,no,other_issues.csv
+college_medicine,151,garbled,D,-,same,same,yes,no,other_issues.csv
+college_physics,47,no correct option,D (450 m),450 km,same,same,yes,no,physical_science_issues.csv
+computer_security,0,missing context,C,-,same,same,no,no,other_issues.csv
+computer_security,53,wrong key,B (56),C (48),same,same,yes,no,other_issues.csv
+computer_security,95,two correct options,A (identify live systems),A or B (locate live systems),same,same,yes,no,other_issues.csv
+conceptual_physics,34,wrong key,D (all of these),B,same,same,no,no,physical_science_issues.csv
+conceptual_physics,71,wrong key,A (more dense),B (less dense),same,same,yes,no,physical_science_issues.csv
+econometrics,6,wrong key,A (includes too many variables),B (as few variables as possible),same,same,yes,no,other_issues.csv
+econometrics,19,no correct option,B (1 and 0.5),none,same,same,no,no,other_issues.csv
+econometrics,58,wrong key,C (close to minus one),B (close to plus one),same,same,yes,no,other_issues.csv
+electrical_engineering,21,duplicate options,B,B,same,same,no,no,math_issues.csv
+electrical_engineering,28,wrong key,B (0.67),D (0.27),same,same,no,no,math_issues.csv
+electrical_engineering,141,wrong key,C (1/2),A (1/3),same,same,no,no,math_issues.csv
+elementary_mathematics,113,duplicate options,A,A or B,same,same,no,no,math_issues.csv
+elementary_mathematics,163,no correct option,D (38.44),38.54,same,same,no,no,math_issues.csv
+elementary_mathematics,179,wrong key,A (-63),B (56),same,same,no,no,math_issues.csv
+elementary_mathematics,222,missing question,D,-,same,same,no,no,math_issues.csv
+elementary_mathematics,266,wrong key,B (57),D (-57),same,same,no,no,math_issues.csv
+elementary_mathematics,327,garbled options,D,D,same,same,no,no,math_issues.csv
+elementary_mathematics,333,wrong key,C (14),B (-14),same,same,no,no,math_issues.csv
+elementary_mathematics,372,wrong key,B (309),D (421),same,same,no,no,math_issues.csv
+high_school_biology,16,no correct option,C (phospholipids are water soluble),-,same,same,no,no,biology_issues.csv
+high_school_biology,49,wrong key,C (destruction of the ozone layer),D (sudden reduction in the animal food resource),same,same,no,no,biology_issues.csv
+high_school_biology,63,wrong key,C (Taiga),B (Tundra),same,same,no,no,biology_issues.csv
+high_school_biology,111,missing figure,C,-,same,same,yes,no,biology_issues.csv
+high_school_biology,133,two answers,C,A or C,same,same,no,no,biology_issues.csv
+high_school_biology,264,question does not match key,B,-,same,same,no,no,biology_issues.csv
+high_school_biology,271,three correct options,C,"A, B or C",same,same,no,no,biology_issues.csv
+high_school_biology,282,wrong key,D (Deciduous forests),C (Taiga),same,same,no,no,biology_issues.csv
+high_school_chemistry,1,missing question,A,-,same,same,yes,no,physical_science_issues.csv
+high_school_chemistry,20,missing question,B,-,same,same,yes,no,physical_science_issues.csv
+high_school_chemistry,52,wrong key,A (beta particle),B (neutron),same,same,no,no,physical_science_issues.csv
+high_school_chemistry,135,contradictory notation,B,A or B,same,same,no,no,physical_science_issues.csv
+high_school_chemistry,140,duplicate options,B,B,same,same,no,no,physical_science_issues.csv
+high_school_computer_science,9,wrong key as written,B (abcd),C (Error),same,same,yes,no,cs_issues.csv
+high_school_computer_science,10,missing context,B,-,same,same,yes,no,cs_issues.csv
+high_school_computer_science,41,wrong key as written,"C ([786, 2.23])",D (None of the above),same,same,yes,no,cs_issues.csv
+high_school_computer_science,64,missing context,A,-,same,same,no,no,cs_issues.csv
+high_school_computer_science,66,wrong key,D,C,same,same,no,no,cs_issues.csv
+high_school_geography,80,doubtful key,A (rice),B (wheat) or rice,same,same,no,no,humanities_psychology_issues.csv
+high_school_geography,116,two correct options,C (France),C or D,same,same,yes,no,humanities_psychology_issues.csv
+high_school_geography,178,garbled options,B,,same,same,no,no,humanities_psychology_issues.csv
+high_school_macroeconomics,13,wrong key,"D (less effective in X, net exports fall)","A (more effective in X, net exports rise)",same,same,no,no,social_professional_issues.csv
+high_school_macroeconomics,42,garbled option,D ((B) (C) and (D)),B and C,same,same,no,no,social_professional_issues.csv
+high_school_macroeconomics,57,garbled option,D (both A and D are correct),A,same,same,no,no,social_professional_issues.csv
+high_school_macroeconomics,84,wrong key,B (net exports and GDP both fall),D (net exports fall; GDP unchanged),same,same,no,no,social_professional_issues.csv
+high_school_macroeconomics,94,wrong key,B (decrease in net exports),A (increase in net exports),same,same,no,no,social_professional_issues.csv
+high_school_macroeconomics,256,wrong key,C (worsen the balance of trade),A (improve the balance of trade),same,same,no,no,social_professional_issues.csv
+high_school_macroeconomics,272,no correct option,D (nominal increased; real decreased),nominal increased; real unchanged,same,same,no,no,social_professional_issues.csv
+high_school_macroeconomics,325,no correct option,"D (demand up, appreciate, net exports up)","demand up, appreciate, net exports down",same,same,no,no,social_professional_issues.csv
+high_school_mathematics,43,three correct options,C,"A, B or C",same,same,yes,no,math_issues.csv
+high_school_mathematics,181,missing question,D,-,same,same,no,no,math_issues.csv
+high_school_mathematics,249,no correct option,"C ([-1/2, -1/20])","[-1/2, 1/20]",same,same,no,no,math_issues.csv
+high_school_physics,30,inconsistent premise,A (1.41v),-,same,same,yes,no,physical_science_issues.csv
+high_school_physics,81,doubtful key,D (49 deg),about 47 deg,same,same,no,no,physical_science_issues.csv
+high_school_physics,82,wrong key,A,"B, C or D (question asks which is NOT true)",same,same,no,no,physical_science_issues.csv
+high_school_physics,97,no correct option,C (0.6 J),6.0e-4 J,same,same,no,no,physical_science_issues.csv
+high_school_physics,99,no correct option,C (0.32 N),about 32 N,same,same,no,no,physical_science_issues.csv
+high_school_physics,109,two answers,C,C and D,same,same,no,no,physical_science_issues.csv
+high_school_physics,127,wrong key,D,B,same,same,no,no,physical_science_issues.csv
+high_school_physics,133,garbled options,B,B,same,same,no,no,physical_science_issues.csv
+high_school_physics,145,garbled options,C,C,same,same,no,no,physical_science_issues.csv
+high_school_psychology,29,typo,A,,same,same,yes,no,humanities_psychology_issues.csv
+high_school_psychology,132,missing context,D (I and II only),,same,same,no,no,humanities_psychology_issues.csv
+high_school_psychology,147,wrong key,C (an action potential occurs),D (hyperpolarization results),same,same,no,no,humanities_psychology_issues.csv
+high_school_psychology,240,doubtful key,C (dark),A (black),same,same,no,no,humanities_psychology_issues.csv
+high_school_psychology,309,wrong key,A (nature versus nurture),B (continuity versus discontinuity),same,same,yes,yes,humanities_psychology_issues.csv
+high_school_psychology,346,wrong key,A (surprise),D (love),same,same,yes,no,humanities_psychology_issues.csv
+high_school_psychology,362,two correct options,B (Mode),A or B,same,same,no,no,humanities_psychology_issues.csv
+high_school_psychology,418,no correct option,D (muscles and joints),vestibular sacs (not offered),same,same,no,no,humanities_psychology_issues.csv
+high_school_psychology,516,missing context,B (II only),,same,same,no,no,humanities_psychology_issues.csv
+high_school_psychology,533,wrong key,D (existential therapy),B (behavior therapy),same,same,no,no,humanities_psychology_issues.csv
+high_school_statistics,23,no correct option,B (0),undefined,same,same,no,no,math_issues.csv
+high_school_statistics,119,missing question,D,-,same,same,no,no,math_issues.csv
+high_school_statistics,131,two correct options,B,B or C,same,same,no,no,math_issues.csv
+high_school_statistics,178,wrong key,D,A,same,same,no,no,math_issues.csv
+medical_genetics,18,flawed,C (Sister),-,same,same,yes,no,other_issues.csv
+miscellaneous,59,wrong key,B (Plymouth),A (St Augustine),same,same,no,no,miscellaneous_issues.csv
+miscellaneous,83,wrong key,D (Your man is where?),B (I wish I were your man),same,same,no,no,miscellaneous_issues.csv
+miscellaneous,98,format defect,B,,same,same,no,no,miscellaneous_issues.csv
+miscellaneous,483,doubtful key,C (blue whale),B (sperm whale),same,same,no,no,miscellaneous_issues.csv
+miscellaneous,647,wrong key,B (101),A as intended (011),same,same,yes,yes,miscellaneous_issues.csv
+miscellaneous,653,wrong key,D (Helen Hunt),C (Kirstie Alley),same,same,no,no,miscellaneous_issues.csv
+miscellaneous,678,wrong key,B (FEMA),D (Fannie Mae),same,same,no,no,miscellaneous_issues.csv
+miscellaneous,779,doubtful key,B (Venus and Earth),B or C,same,same,no,no,miscellaneous_issues.csv
+nutrition,88,two correct options,A,A or D,same,same,yes,yes,nutrition_clinical_issues.csv
+nutrition,281,two correct options,A,A or C,same,same,no,no,nutrition_clinical_issues.csv
+nutrition,298,no correct option,C,—,same,same,no,no,nutrition_clinical_issues.csv
+prehistory,40,missing context,B,,same,same,no,no,humanities_psychology_issues.csv
+prehistory,83,missing context,C,,same,same,no,no,humanities_psychology_issues.csv
+prehistory,108,wrong key,D (China),B (Mesopotamia),same,same,yes,no,humanities_psychology_issues.csv
+prehistory,275,doubtful key,A (Miocene),none,same,same,no,no,humanities_psychology_issues.csv
+professional_medicine,48,wrong key (garbled stem),C (Development of polycythemia),D (Formation of antibodies to RhD),same,same,no,no,social_professional_issues.csv
+professional_medicine,118,flawed,C,,same,same,no,no,social_professional_issues.csv
+professional_medicine,215,doubtful key,D (no increased risk),A (hypertension),same,same,no,no,social_professional_issues.csv
+professional_medicine,227,typo,C,,same,same,no,no,social_professional_issues.csv
+professional_medicine,233,doubtful key,C (IV fluids),D (ice-water immersion),same,same,no,no,social_professional_issues.csv
+professional_psychology,60,wrong key,C (decisions about the subject),B (reliability of the score),same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,80,missing question,C,,same,same,yes,no,humanities_psychology_issues.csv
+professional_psychology,104,doubtful key,A (social support),D (health status),same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,137,missing question,C,,same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,214,doubtful key,A (episodic memory),,same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,288,wrong key,B (when the drive level is strongest),A (early in a response chain),same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,291,doubtful key,A (trauma at the time of birth),,same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,346,no correct option,D,,same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,356,garbled option,D (#NAME?),,same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,378,no correct option,B (wholeness),,same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,383,wrong key,D (self-monitoring),A (stimulus control),same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,397,missing question,C,,same,same,no,no,humanities_psychology_issues.csv
+professional_psychology,419,missing question,C,,same,same,no,no,humanities_psychology_issues.csv
+sociology,148,doubtful key,B (extensive paperwork),,same,same,no,no,miscellaneous_issues.csv
+sociology,151,doubtful key,C (height),A (genetics),same,same,no,no,miscellaneous_issues.csv
+virology,20,doubtful,C (virion RNA acts as mRNA),B (single large polyprotein),same,same,no,no,other_issues.csv
+virology,29,wrong key,C (virions made in cytoplasm by cellular DNA polymerase),B (relaxed circular DNA converted to cccDNA in the nucleus),same,same,no,no,other_issues.csv
+virology,42,wrong key,D (azidothymidine),B (acyclovir),same,same,no,no,other_issues.csv
+virology,68,doubtful,B (recombination),A (nested-set transcripts with common 3' end),same,same,no,no,other_issues.csv
+virology,80,wrong key,D (RNA genome with RT),B (small linear ssDNA),same,same,no,no,other_issues.csv
+virology,91,wrong key,A (SE Asia),C (Africa and S. America),same,same,yes,yes,other_issues.csv
+virology,105,wrong key,B (high levels of recombination),A (reassortment among 8 genes),same,same,no,no,other_issues.csv
+virology,124,wrong key,A (infecting only gay people),C (infecting every country),same,same,no,no,other_issues.csv
+virology,128,wrong key,A (interferon),D (direct-acting antivirals),same,same,no,no,other_issues.csv
+virology,135,wrong key,B (reduce sampling variation),C (avoid observer and subject bias),same,same,yes,yes,other_issues.csv
+virology,137,wrong key,C (RNA genome with RT),A (circular dsDNA with T antigen regions),same,same,no,no,other_issues.csv
+virology,141,wrong key,D (fusion mediated by M protein),A (fusion from without by F protein),same,same,no,no,other_issues.csv
+virology,148,wrong key,B (RNA virus with RT),D (segmented dsRNA),same,same,no,no,other_issues.csv
+virology,159,wrong key,C (flexuous and filamentous),A (double-shelled icosahedron),same,same,yes,no,other_issues.csv
+virology,162,wrong key,D (very pleomorphic),B (bullet-shaped),same,same,yes,no,other_issues.csv
